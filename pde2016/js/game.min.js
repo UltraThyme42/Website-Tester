@@ -30979,7 +30979,7 @@ Ad.iosMembershipSuccess = function () {
 		}, LocalSave.saveWithMessage), this.game.prodigy.create.textButton(this.content, 150, 142, {
 			text: "Save to Online",
 			size: Prodigy.Control.TextButton.MED
-		}, function () { if (typeof FirebaseCore !== "undefined" && FirebaseCore.user) { FirebaseCore.pushSave(function (err) { if (err) this.game.prodigy.open.message("Failed to save online: " + (err && err.message || err), null, null, "Save to Online"); else this.game.prodigy.open.message("Your save has been pushed to online.", null, null, "Save to Online"); }.bind(this)); } else this.game.prodigy.open.message("You are not signed in online.", null, null, "Save to Online"); }.bind(this)), this.game.prodigy.create.textButton(this.content, 150, 190, {
+		}, function () { if (typeof FirebaseCore !== "undefined" && FirebaseCore.user) { FirebaseCore.pushSave(function (err) { if (err) this.game.prodigy.open.message("Save locally for now."); else this.game.prodigy.open.message("Your save has been pushed to online.", null, null, "Save to Online"); }.bind(this)); } else this.game.prodigy.open.message("You are not signed in online.", null, null, "Save to Online"); }.bind(this)), this.game.prodigy.create.textButton(this.content, 150, 190, {
 			text: "Load Locally",
 			size: Prodigy.Control.TextButton.MED
 		}, LocalSave.pickAndLoad), this.game.prodigy.create.textButton(this.content, 150, 238, {
