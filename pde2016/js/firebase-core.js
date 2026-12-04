@@ -662,20 +662,23 @@ FirebaseCore.pushSave = function (done) {
 		var cleanSave = FirebaseCore.toFirestoreData(save);
 		var saveSig = FirebaseCore._sigOf(cleanSave, ["savedAt", "updatedAt"]);
 		if (saveSig !== FirebaseCore._lastSaveSig) {
+			var targetPath = "saves/" + FirebaseCore.user.uid + "/versions/" + FirebaseCore.getSaveVersion();
+			FirebaseCore.debugLog("Pushing save to Firestore (" + targetPath + ")...");
 			FirebaseCore.saveDoc(FirebaseCore.user.uid).set(cleanSave).then(function () {
 				FirebaseCore._lastSaveSig = saveSig;
-				console.log("Cloud save pushed: " + (save.appearancedata && save.appearancedata.name) + " [" + FirebaseCore.getSaveVersion() + "]");
+				console.log("[FirebaseCore] Cloud save pushed: " + (save.appearancedata && save.appearancedata.name) + " [" + FirebaseCore.getSaveVersion() + "]");
 				done(null);
 			}, function (e) {
 				FirebaseCore._lastSaveSig = null;
-				console.log("Cloud save push failed: " + e);
+				console.error("[FirebaseCore] Cloud save push failed:", e);
 				done(e);
 			});
 		} else {
+			FirebaseCore.debugLog("Skipping cloud save push (save unchanged since last write).");
 			done(null);
 		}
 	} catch (e) {
-		console.log("Cloud save build/push failed: " + e);
+		console.error("[FirebaseCore] Cloud save build/push failed:", e);
 		done(e);
 		return;
 	}
@@ -689,13 +692,14 @@ FirebaseCore.pushSave = function (done) {
 				merge: !0
 			}).then(function () {
 				FirebaseCore._lastMember = isMember;
+				FirebaseCore.debugLog("Synced isMember=" + isMember + " to players/" + FirebaseCore.user.uid);
 			}, function (e) {
 				FirebaseCore._lastMember = null;
-				console.log("membership mirror failed: " + e)
+				console.log("[FirebaseCore] membership mirror failed: " + e);
 			});
 		}
 	} catch (e) {
-		console.log("membership mirror failed: " + e)
+		console.log("[FirebaseCore] membership mirror failed: " + e);
 	}
 	// Public mirror: other players (and the relay's leaderboard) read this.
 	// Contains nothing secret — it's the same data the game sends to battle peers.
