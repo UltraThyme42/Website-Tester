@@ -72,21 +72,37 @@ FirebaseCore.logFirebaseInfo = function () {
 FirebaseCore.init = function () {
 	if (FirebaseCore.initialized) return !0;
 	try {
-		if (typeof firebase === "undefined") return console.log("Firebase SDK failed to load."), !1;
-		if (!firebase.apps || 0 === firebase.apps.length) firebase.initializeApp(window.FIREBASE_CONFIG);
+		if (typeof firebase === "undefined") {
+			console.error("[FirebaseCore] Firebase SDK failed to load (window.firebase is undefined).");
+			return !1;
+		}
+		if (!window.FIREBASE_CONFIG) {
+			console.warn("[FirebaseCore] window.FIREBASE_CONFIG is missing or undefined!");
+		}
+		if (!firebase.apps || 0 === firebase.apps.length) {
+			FirebaseCore.debugLog("Initializing new Firebase app instance...");
+			firebase.initializeApp(window.FIREBASE_CONFIG);
+		} else {
+			FirebaseCore.debugLog("Reusing existing Firebase app instance:", firebase.apps[0].name);
+		}
 		FirebaseCore.initialized = !0;
-		return !0
+		FirebaseCore.logFirebaseInfo();
+		return !0;
 	} catch (e) {
-		return console.log("Firebase init failed: " + e), !1
+		console.error("[FirebaseCore] Firebase init failed:", e);
+		return !1;
 	}
 };
 
 FirebaseCore.getGame = function () {
 	try {
-		if (!FirebaseCore.game && typeof Phaser !== "undefined" && Phaser.GAMES && Phaser.GAMES.length) FirebaseCore.game = Phaser.GAMES[0];
-		return FirebaseCore.game
+		if (!FirebaseCore.game && typeof Phaser !== "undefined" && Phaser.GAMES && Phaser.GAMES.length) {
+			FirebaseCore.game = Phaser.GAMES[0];
+			FirebaseCore.debugLog("Attached to Phaser game instance (version: " + FirebaseCore.getSaveVersion() + ")");
+		}
+		return FirebaseCore.game;
 	} catch (e) {
-		return null
+		return null;
 	}
 };
 
@@ -121,10 +137,12 @@ FirebaseCore.usernameLower = function (name) {
 FirebaseCore.resolveUsername = function (name, done) {
 	if (!FirebaseCore.init()) return done({ code: "offline" });
 	var key = FirebaseCore.usernameLower(name);
+	FirebaseCore.debugLog("Resolving username handle in Firestore: usernames/" + key);
 	firebase.firestore().collection("usernames").doc(key).get().then(function (doc) {
+		FirebaseCore.debugLog("Username lookup result for '" + key + "':", doc.exists ? "found" : "not found");
 		done(null, doc.exists ? doc.data().email : null);
 	}, function (e) {
-		console.log("Username lookup failed: " + e);
+		console.error("[FirebaseCore] Username lookup failed:", e);
 		done({ code: "auth/username-lookup-failed" });
 	});
 };
@@ -135,9 +153,12 @@ FirebaseCore.resolveUsername = function (name, done) {
 FirebaseCore.isUsernameAvailable = function (name, done) {
 	if (!FirebaseCore.init()) return done(null);
 	var key = FirebaseCore.usernameLower(name);
+	FirebaseCore.debugLog("Checking availability of username: usernames/" + key);
 	firebase.firestore().collection("usernames").doc(key).get().then(function (doc) {
+		FirebaseCore.debugLog("Username '" + key + "' available:", !doc.exists);
 		done(!doc.exists);
-	}, function () {
+	}, function (e) {
+		FirebaseCore.debugLog("Username availability check inconclusive:", e && e.code);
 		done(null);
 	});
 };
@@ -148,6 +169,7 @@ FirebaseCore.claimUsername = function (user, username, done) {
 	var key = FirebaseCore.usernameLower(username),
 		ref = firebase.firestore().collection("usernames").doc(key),
 		display = FirebaseCore.normalizeUsername(username);
+	FirebaseCore.debugLog("Running transaction to claim username '" + display + "' (key: " + key + ") for uid: " + user.uid);
 	firebase.firestore().runTransaction(function (t) {
 		return t.get(ref).then(function (doc) {
 			if (doc.exists) throw { code: "auth/username-taken" };
@@ -159,14 +181,16 @@ FirebaseCore.claimUsername = function (user, username, done) {
 			});
 		});
 	}).then(function () {
+		FirebaseCore.debugLog("Successfully claimed username '" + display + "'");
 		firebase.firestore().collection("players").doc(user.uid).set({
 			usernameLower: key,
 			username: display
 		}, { merge: !0 }).catch(function (e) {
-			console.log("players username mirror failed: " + e);
+			console.log("[FirebaseCore] players username mirror failed: " + e);
 		});
 		done(null);
 	}, function (err) {
+		console.error("[FirebaseCore] claimUsername transaction failed:", err);
 		done(err && err.code ? err : { code: "auth/username-claim-failed" });
 	});
 };
@@ -176,64 +200,80 @@ FirebaseCore.syncDisplayName = function (name) {
 	if (!FirebaseCore.user) return;
 	var display = FirebaseCore.normalizeUsername(name);
 	if (!display) return;
+	FirebaseCore.debugLog("Syncing displayName to Auth & Firestore players/" + FirebaseCore.user.uid + ":", display);
 	var p = FirebaseCore.user.updateProfile({ displayName: display });
 	if (p && p.catch) p.catch(function (e) {
-		console.log("displayName update failed: " + e);
+		console.log("[FirebaseCore] displayName update failed: " + e);
 	});
 	firebase.firestore().collection("players").doc(FirebaseCore.user.uid).set({
 		username: display,
 		updatedAt: Date.now()
 	}, { merge: !0 }).catch(function (e) {
-		console.log("players display-name sync failed: " + e);
+		console.log("[FirebaseCore] players display-name sync failed: " + e);
 	});
 };
 
 FirebaseCore.auth = function (isSignUp, emailOrUsername, password, rawUsername, done) {
 	if (!FirebaseCore.init()) return done(new Error("offline"));
 	var input = FirebaseCore.normalizeUsername(emailOrUsername);
+	FirebaseCore.debugLog("Auth flow started:", {
+		mode: isSignUp ? "SIGN_UP" : "SIGN_IN",
+		identifier: input,
+		requestedUsername: isSignUp ? rawUsername : "(n/a)",
+		projectId: firebase.apps[0] && firebase.apps[0].options && firebase.apps[0].options.projectId
+	});
 	var finish = function (user) {
 		FirebaseCore.user = user;
+		FirebaseCore.debugLog("Auth succeeded! Signed-in user:", {
+			uid: user.uid,
+			email: user.email,
+			displayName: user.displayName,
+			emailVerified: user.emailVerified
+		});
 		// A different account may legitimately have a different save; never let
 		// the previous account's write signatures suppress this one's first save.
 		FirebaseCore.resetCloudDedupe();
 		FirebaseCore.ensurePlayerDoc(user).then(function () {
-			done(null)
+			done(null);
 		}, function () {
-			done(null) // doc creation is best-effort; auth already succeeded
-		})
+			done(null); // doc creation is best-effort; auth already succeeded
+		});
 	};
 	var fail = function (err) {
-		console.log("Firebase auth failed: " + (err && err.code));
-		done(err || new Error("auth"))
+		console.error("[FirebaseCore] Firebase auth failed:", err && err.code, err && err.message);
+		done(err || new Error("auth"));
 	};
 	if (isSignUp) {
 		var uname = FirebaseCore.normalizeUsername(rawUsername);
 		if (!FirebaseCore.isValidUsername(uname)) return done({ code: "auth/invalid-username" });
 		firebase.auth().createUserWithEmailAndPassword(input, password).then(function (cred) {
+			FirebaseCore.debugLog("Auth account created for uid:", cred.user.uid);
 			FirebaseCore.claimUsername(cred.user, uname, function (err) {
 				if (err && "auth/username-taken" === err.code) {
 					// The handle was claimed between our pre-check and now:
 					// roll back the just-created account so it can't squat the email.
+					FirebaseCore.debugLog("Username taken during sign-up; rolling back Auth user:", cred.user.uid);
 					var u = cred.user;
 					FirebaseCore.user = null;
 					u.delete().then(function () {
 						done(err);
 					}, function () {
-						console.log("Auth-account rollback after username-taken failed");
+						console.log("[FirebaseCore] Auth-account rollback after username-taken failed");
 						done(err);
 					});
-					return
+					return;
 				}
-				if (err) console.log("Username claim failed: " + (err && err.code));
-				finish(cred.user) // keep the account even if the claim failed; login by email still works
+				if (err) console.log("[FirebaseCore] Username claim failed: " + (err && err.code));
+				finish(cred.user); // keep the account even if the claim failed; login by email still works
 			});
 		}, fail);
-		return
+		return;
 	}
 	// Login: accept an email, or a username (resolved to its email first).
 	var signIn = function (email) {
+		FirebaseCore.debugLog("Signing in with email:", email);
 		firebase.auth().signInWithEmailAndPassword(email, password).then(function (cred) {
-			finish(cred.user)
+			finish(cred.user);
 		}, fail);
 	};
 	if (input.indexOf("@") >= 0) return signIn(input);
@@ -241,20 +281,25 @@ FirebaseCore.auth = function (isSignUp, emailOrUsername, password, rawUsername, 
 		if (err) return done(err);
 		if (!email) return done({ code: "auth/username-not-found" });
 		signIn(email);
-	})
+	});
 };
 
 FirebaseCore.ensurePlayerDoc = function (user) {
 	var ref = firebase.firestore().collection("players").doc(user.uid);
+	FirebaseCore.debugLog("Checking Firestore doc: players/" + user.uid);
 	return ref.get().then(function (doc) {
-		if (doc.exists) return null;
+		if (doc.exists) {
+			FirebaseCore.debugLog("Existing players doc found:", doc.data());
+			return null;
+		}
+		FirebaseCore.debugLog("Creating initial players doc for uid:", user.uid);
 		return ref.set({
 			isMember: !1,
 			createdAt: Date.now()
-		})
+		});
 	}, function (e) {
-		console.log("players doc check failed: " + e)
-	})
+		console.log("[FirebaseCore] players doc check failed: " + e);
+	});
 };
 
 FirebaseCore.describeError = function (err) {
@@ -286,7 +331,7 @@ FirebaseCore.describeError = function (err) {
 		case "auth/network-request-failed":
 			return "No connection to the online service. Check your internet.";
 		default:
-			return "Online service error (" + (code || "unknown") + "). See the browser console."
+			return "Online service error (" + (code || "unknown") + "). See the browser console.";
 	}
 };
 
@@ -311,16 +356,32 @@ FirebaseCore.legacySaveDoc = function (uid) {
 FirebaseCore.readCloudSave = function () {
 	var uid = FirebaseCore.user.uid;
 	var version = FirebaseCore.getSaveVersion();
+	var path = "saves/" + uid + "/versions/" + version;
+	FirebaseCore.debugLog("Reading cloud save from Firestore:", path);
 	return FirebaseCore.saveDoc(uid, version).get().then(function (doc) {
 		var d = doc.exists ? doc.data() : null;
-		if (d && d.appearancedata && d.data) return d;
+		if (d && d.appearancedata && d.data) {
+			FirebaseCore.debugLog("Loaded versioned cloud save (" + path + "):", {
+				wizardName: d.appearancedata.name,
+				updatedAt: d.updatedAt ? new Date(d.updatedAt).toISOString() : "unknown"
+			});
+			return d;
+		}
+		FirebaseCore.debugLog("No versioned save at " + path + ", checking legacy path: saves/" + uid);
 		// Backward compat: older clients stored one save at saves/{uid}.
 		// Only adopt it when it belongs to this game version (or has no version).
 		return FirebaseCore.legacySaveDoc(uid).get().then(function (legacyDoc) {
 			var ld = legacyDoc.exists ? legacyDoc.data() : null;
-			if (!ld || !ld.appearancedata || !ld.data) return null;
+			if (!ld || !ld.appearancedata || !ld.data) {
+				FirebaseCore.debugLog("No legacy cloud save found for uid:", uid);
+				return null;
+			}
 			var legacyVersion = ld.gameVersion ? String(ld.gameVersion) : null;
-			if (legacyVersion && legacyVersion !== String(version)) return null;
+			if (legacyVersion && legacyVersion !== String(version)) {
+				FirebaseCore.debugLog("Ignoring legacy cloud save due to version mismatch:", legacyVersion, "!==", version);
+				return null;
+			}
+			FirebaseCore.debugLog("Loaded legacy cloud save (saves/" + uid + ")");
 			return ld;
 		});
 	});
@@ -328,9 +389,12 @@ FirebaseCore.readCloudSave = function () {
 
 FirebaseCore.applySaveSafely = function (state, save) {
 	try {
-		return LocalSave.applySave(save) !== !1
+		var ok = LocalSave.applySave(save) !== !1;
+		FirebaseCore.debugLog("LocalSave.applySave result:", ok);
+		return ok;
 	} catch (e) {
-		return console.log("Save apply threw: " + e), !1
+		console.error("[FirebaseCore] Save apply threw:", e);
+		return !1;
 	}
 };
 
@@ -339,9 +403,10 @@ FirebaseCore.mostRecentLocalSave = function () {
 		keys = Object.keys(saves);
 	if (!keys.length) return null;
 	keys.sort(function (a, b) {
-		return (saves[b].savedAt || 0) - (saves[a].savedAt || 0)
+		return (saves[b].savedAt || 0) - (saves[a].savedAt || 0);
 	});
-	return saves[keys[0]]
+	FirebaseCore.debugLog("Found most recent local save key:", keys[0]);
+	return saves[keys[0]];
 };
 
 // Shown only on SIGN UP (not sign-in) when an offline/local save exists.
@@ -354,6 +419,7 @@ FirebaseCore.confirmMigrate = function (local) {
 // Fresh online character for the account. Pushes the fresh save to the cloud
 // unless skipPush is set (e.g. cloud read failed and we can't know its state).
 FirebaseCore.startFresh = function (state, skipPush) {
+	FirebaseCore.debugLog("Starting fresh online character (skipPush=" + !!skipPush + ")");
 	var P = state.game.prodigy;
 	P.player.username = state.username;
 	state.offlineModeLoad();
@@ -362,8 +428,8 @@ FirebaseCore.startFresh = function (state, skipPush) {
 		P.player.appearance.data.name = state.signupUsername;
 		FirebaseCore.syncDisplayName(state.signupUsername);
 	}
-	if (!skipPush) FirebaseCore.pushSave()
-	FirebaseCore.loadMail()
+	if (!skipPush) FirebaseCore.pushSave();
+	FirebaseCore.loadMail();
 };
 
 // Called by the Login state after a successful sign-in / sign-up.
@@ -371,6 +437,7 @@ FirebaseCore.startFresh = function (state, skipPush) {
 // On sign-up with an existing offline save, asks before migrating.
 FirebaseCore.handleAuth = function (state, isSignUp) {
 	var game = state.game;
+	FirebaseCore.debugLog("handleAuth invoked (isSignUp=" + !!isSignUp + ")");
 	state.error.setText("Loading your save..."), state.closeButton.visible = !1;
 	FirebaseCore.getGame();
 	FirebaseCore.readCloudSave().then(function (cloud) {
@@ -380,7 +447,7 @@ FirebaseCore.handleAuth = function (state, isSignUp) {
 				FirebaseCore.loadMail();
 				return void FirebaseCore.pushSave();
 			}
-			return state.setView("progress"), state.error.setText("Could not load your cloud save. It may be from a different version."), void (state.closeButton.visible = !0)
+			return state.setView("progress"), state.error.setText("Could not load your cloud save. It may be from a different version."), void (state.closeButton.visible = !0);
 		}
 		var local = FirebaseCore.mostRecentLocalSave();
 		if (local) {
@@ -390,18 +457,18 @@ FirebaseCore.handleAuth = function (state, isSignUp) {
 				FirebaseCore.loadMail();
 				return void FirebaseCore.pushSave();
 			}
-			return state.setView("progress"), state.error.setText("Could not load your local save."), void (state.closeButton.visible = !0)
+			return state.setView("progress"), state.error.setText("Could not load your local save."), void (state.closeButton.visible = !0);
 		}
-		FirebaseCore.startFresh(state)
+		FirebaseCore.startFresh(state);
 	}, function (e) {
-		console.log("Cloud save read failed: " + e);
+		console.error("[FirebaseCore] Cloud save read failed:", e);
 		var local = FirebaseCore.mostRecentLocalSave();
 		if (local) {
 			if (isSignUp && !FirebaseCore.confirmMigrate(local)) return void FirebaseCore.startFresh(state, !0);
-			if (FirebaseCore.applySaveSafely(state, local)) { FirebaseCore.loadMail(); return }
+			if (FirebaseCore.applySaveSafely(state, local)) { FirebaseCore.loadMail(); return; }
 		}
-		FirebaseCore.startFresh(state, !0)
-	})
+		FirebaseCore.startFresh(state, !0);
+	});
 };
 
 // Permanently delete the signed-in account and its cloud data.
@@ -413,9 +480,10 @@ FirebaseCore.deleteAccount = function (password, done) {
 	var user = FirebaseCore.user,
 		resolve = function () {
 			var cred = firebase.auth.EmailAuthProvider.credential(user.email, password);
-			return user.reauthenticateWithCredential(cred)
+			return user.reauthenticateWithCredential(cred);
 		};
 	if (!FirebaseCore.init()) return done({ code: "offline" });
+	FirebaseCore.debugLog("Starting account deletion sequence for uid:", user.uid);
 	var handle = null;
 	resolve().then(function () {
 		// Best-effort: remember the handle so we can release it after deletion.
@@ -434,17 +502,17 @@ FirebaseCore.deleteAccount = function (password, done) {
 			return db.collection("saves").doc(user.uid).delete().catch(function () {});
 		});
 	}).then(function () {
-		return firebase.firestore().collection("players").doc(user.uid).delete()
+		return firebase.firestore().collection("players").doc(user.uid).delete();
 	}).then(function () {
 		if (!handle) return null;
 		// Release the handle too; a miss here must not block account deletion.
 		return firebase.firestore().collection("usernames").doc(handle).delete().catch(function (e) {
-			console.log("Username handle cleanup failed: " + (e && e.code));
+			console.log("[FirebaseCore] Username handle cleanup failed: " + (e && e.code));
 		});
 	}).then(function () {
 		// Also wipe the public mirror and any undelivered mail.
 		return firebase.firestore().collection("publicPlayers").doc(user.uid).delete().catch(function (e) {
-			console.log("publicPlayers cleanup failed: " + (e && e.code));
+			console.log("[FirebaseCore] publicPlayers cleanup failed: " + (e && e.code));
 		});
 	}).then(function () {
 		return firebase.firestore().collection("mail").doc(user.uid).collection("items").get().then(function (snap) {
@@ -453,18 +521,19 @@ FirebaseCore.deleteAccount = function (password, done) {
 			snap.forEach(function (item) { batch.delete(item.ref); });
 			return batch.commit();
 		}).catch(function (e) {
-			console.log("mail cleanup failed: " + (e && e.code));
+			console.log("[FirebaseCore] mail cleanup failed: " + (e && e.code));
 		});
 	}).then(function () {
-		return user.delete()
+		return user.delete();
 	}).then(function () {
+		FirebaseCore.debugLog("Account deletion complete.");
 		FirebaseCore.user = null;
 		FirebaseCore.resetCloudDedupe();
-		done(null)
+		done(null);
 	}, function (err) {
-		console.log("Account deletion failed at some step: " + (err && err.code));
-		done(err || { code: "unknown" })
-	})
+		console.error("[FirebaseCore] Account deletion failed at some step:", err && err.code, err);
+		done(err || { code: "unknown" });
+	});
 };
 
 FirebaseCore.describeDeleteError = function (err) {
@@ -485,7 +554,7 @@ FirebaseCore.describeDeleteError = function (err) {
 		case "auth/network-request-failed":
 			return "No connection to the online service. Check your internet.";
 		default:
-			return "Could not delete your account (" + (code || "unknown") + "). Nothing was deleted — please try again."
+			return "Could not delete your account (" + (code || "unknown") + "). Nothing was deleted — please try again.";
 	}
 };
 
@@ -509,14 +578,14 @@ FirebaseCore.toFirestoreData = function (value, seen) {
 		out = new Array(value.length);
 		for (i = 0; i < value.length; i++) {
 			v = FirebaseCore.toFirestoreData(value[i], seen);
-			out[i] = v === undefined ? null : v
+			out[i] = v === undefined ? null : v;
 		}
 	} else {
 		out = {};
 		for (k in value) {
 			if (!Object.prototype.hasOwnProperty.call(value, k) || k === "__proto__") continue;
 			v = FirebaseCore.toFirestoreData(value[k], seen);
-			if (v !== undefined) out[k] = v
+			if (v !== undefined) out[k] = v;
 		}
 	}
 	seen.pop();
@@ -744,13 +813,14 @@ FirebaseCore.installSaveHook = function () {
 			try {
 				FirebaseCore.pushSave();
 			} catch (e) {
-				console.log("Cloud save hook failed: " + e);
+				console.log("[FirebaseCore] Cloud save hook failed: " + e);
 			}
 		}
-		return ok
+		return ok;
 	};
 	LocalSave.__firebaseWrapped = !0;
-	return !0
+	FirebaseCore.debugLog("Installed LocalSave.saveToBrowser cloud sync hook.");
+	return !0;
 };
 
 // ---- Multiplayer relay ------------------------------------------------------
@@ -763,12 +833,16 @@ FirebaseCore._tokenTimer = null;
 // cached token if a refresh fails, so credentials never go stale-empty.
 FirebaseCore.getFreshToken = function (cb) {
 	if (!FirebaseCore.user) return cb(null, null);
+	FirebaseCore.debugLog("Requesting fresh Firebase ID token for relay authentication...");
 	FirebaseCore.user.getIdToken(!0).then(function (token) {
+		FirebaseCore.debugLog("Fetched fresh ID token (length: " + (token ? token.length : 0) + ")");
 		cb(null, token);
 	}, function () {
+		FirebaseCore.debugLog("Forced token refresh failed, falling back to cached ID token...");
 		FirebaseCore.user.getIdToken().then(function (token) {
 			cb(null, token);
 		}, function (e) {
+			console.error("[FirebaseCore] Failed to obtain ID token:", e);
 			cb(e);
 		});
 	});
@@ -780,6 +854,11 @@ FirebaseCore.refreshNetworkCredentials = function (game) {
 	if (!net || !net.api || !FirebaseCore.user) return;
 	net.api.userID = FirebaseCore.user.uid;
 	if (game && game.prodigy && game.prodigy.player) game.prodigy.player.userID = FirebaseCore.user.uid;
+	FirebaseCore.debugLog("Configured ApiClient credentials:", {
+		userID: net.api.userID,
+		apiUrl: net.api.url || "(default)",
+		relayUrl: window.PRODIGY_RELAY_URL || "(not set)"
+	});
 	var apply = function (n) {
 		FirebaseCore.getFreshToken(function (err, token) {
 			if (token) n.api.uniqueKey = token;
@@ -804,6 +883,7 @@ FirebaseCore.getPublicPlayer = function (uid, fields, cb) {
 		cb(out);
 	};
 	if (!FirebaseCore.init() || !uid) return done(null);
+	FirebaseCore.debugLog("Fetching publicPlayers/" + uid, fields ? "(fields: " + fields.join(", ") + ")" : "(all fields)");
 	firebase.firestore().collection("publicPlayers").doc(String(uid)).get().then(function (doc) {
 		var d = doc.exists && doc.data() ? doc.data() : null;
 		if (d && fields && fields.length) {
@@ -817,25 +897,12 @@ FirebaseCore.getPublicPlayer = function (uid, fields, cb) {
 			done(d);
 		}
 	}, function (e) {
-		console.log("publicPlayers read failed: " + (e && e.code));
+		console.log("[FirebaseCore] publicPlayers read failed: " + (e && e.code));
 		done(null);
 	});
 };
 
 // Turn on the retail multiplayer code paths for a signed-in player.
-//
-// The revival logs in through Firebase and joins a world through the relay, so
-// the legacy `network.login()` never runs — and that call is the only place
-// that ever sets `network.loggedIn`. The retail client gates everything
-// multiplayer on it: zone switching (which drives presence), chat, player
-// movement updates and the PVP handshake all check canUseMP(), which requires
-// loggedIn. Without it the world is single-player even though the socket is
-// connected.
-//
-// The legacy progress endpoints behind network.updateCharacter() don't exist
-// on the relay (Firestore owns the save), so they are answered locally. That
-// keeps the 1s check-in loop quiet and prevents its "update failed → log the
-// player off" countdown from firing mid-game.
 FirebaseCore.enableOnlineMultiplayer = function (game) {
 	try {
 		var net = game && game.prodigy && game.prodigy.network;
@@ -844,17 +911,18 @@ FirebaseCore.enableOnlineMultiplayer = function (game) {
 		if (!api.__relayStubbed) {
 			var ok = function (callbacks) {
 				if (callbacks && typeof callbacks["200"] === "function") callbacks["200"]();
-				return !0
+				return !0;
 			};
 			api.updateCharacter = ok;
 			api.updateUser = ok;
 			api.saveAnswer = ok;
 			api.updateUserAbility = ok;
 			api.__relayStubbed = !0;
+			FirebaseCore.debugLog("Stubbed legacy ApiClient progress endpoints for Firestore-backed mode.");
 		}
 		net.loggedIn = !0;
 	} catch (e) {
-		console.log("enableOnlineMultiplayer failed: " + e);
+		console.log("[FirebaseCore] enableOnlineMultiplayer failed: " + e);
 	}
 };
 
@@ -866,6 +934,132 @@ FirebaseCore.patchCharData = function (game) {
 		FirebaseCore.getPublicPlayer(uid, fields, cb);
 	};
 	net.__charDataPatched = !0;
+	FirebaseCore.debugLog("Patched network.getCharData to read from Firestore publicPlayers.");
+};
+
+// Query Firestore publicPlayers directly for the Arena leaderboard so it works
+// even when the external relay blocks CORS from GitHub Pages or is asleep.
+FirebaseCore.getFirestoreLeaderboard = function (limitCount, cb) {
+	cb = typeof cb === "function" ? cb : function () {};
+	if (!FirebaseCore.init()) return cb([]);
+	var max = Number(limitCount) || 30;
+	FirebaseCore.debugLog("Fetching PVP leaderboard directly from Firestore publicPlayers (limit=" + max + ")");
+	firebase.firestore().collection("publicPlayers")
+		.orderBy("arenaScore", "desc")
+		.limit(max)
+		.get()
+		.then(function (snap) {
+			var rows = [];
+			var rank = 1;
+			snap.forEach(function (doc) {
+				var d = doc.data() || {};
+				rows.push({
+					userID: doc.id,
+					rank: rank++,
+					score: d.arenaScore || 0,
+					stars: d.arenaScore || 0,
+					level: d.level || 1,
+					isMember: !!d.isMember,
+					name: (d.appearance && d.appearance.name) || "Wizard",
+					appearance: d.appearance || {},
+					equipment: d.equipment || {}
+				});
+			});
+			FirebaseCore.debugLog("Loaded " + rows.length + " leaderboard entries from Firestore.");
+			cb(rows);
+		}, function (err) {
+			console.warn("[FirebaseCore] Firestore leaderboard query failed:", err);
+			cb([]);
+		});
+};
+
+FirebaseCore.patchLeaderboard = function (game) {
+	try {
+		var net = game && game.prodigy && game.prodigy.network;
+		if (!net || net.__leaderboardPatched) return;
+		var handleLeaderboard = function () {
+			var args = Array.prototype.slice.call(arguments);
+			var cb = null;
+			var limit = 30;
+			for (var i = 0; i < args.length; i++) {
+				if (typeof args[i] === "function") { cb = args[i]; break; }
+				if (typeof args[i] === "number" && args[i] > 0 && args[i] <= 100) limit = args[i];
+			}
+			FirebaseCore.getFirestoreLeaderboard(limit, function (rows) {
+				if (cb) cb(rows);
+			});
+		};
+		if (typeof net.getLeaderboard === "function") net.getLeaderboard = handleLeaderboard;
+		if (net.api && typeof net.api.getLeaderboard === "function") net.api.getLeaderboard = handleLeaderboard;
+		net.__leaderboardPatched = !0;
+		FirebaseCore.debugLog("Patched leaderboard endpoint to use Firestore publicPlayers.");
+	} catch (e) {
+		console.log("[FirebaseCore] patchLeaderboard failed: " + e);
+	}
+};
+
+// Guard ArenaLeaderboard.loadWizardsComplete against undefined/mismatched response shapes
+// and intercept jQuery $.ajax calls to /leaderboard-api/ so they resolve cleanly via Firestore.
+FirebaseCore.patchArenaLeaderboardUI = function () {
+	try {
+		if (typeof Prodigy !== "undefined" && Prodigy.Container && Prodigy.Container.ArenaLeaderboard) {
+			var proto = Prodigy.Container.ArenaLeaderboard.prototype;
+			if (proto && typeof proto.loadWizardsComplete === "function" && !proto.__safeWrapped) {
+				var origComplete = proto.loadWizardsComplete;
+				proto.loadWizardsComplete = function (res) {
+					var normalized = res;
+					if (!normalized) {
+						normalized = { wizards: [] };
+					} else if (Array.isArray(normalized)) {
+						// Relay returns a plain array [...], while some client builds expect { wizards: [...] }
+						normalized = { wizards: normalized };
+					} else if (!Array.isArray(normalized.wizards)) {
+						normalized.wizards = [];
+					}
+					return origComplete.call(this, normalized);
+				};
+				proto.__safeWrapped = !0;
+				FirebaseCore.debugLog("Wrapped ArenaLeaderboard.prototype.loadWizardsComplete for safe payload handling.");
+			}
+		}
+
+		// Also intercept jQuery $.ajax calls to /leaderboard-api/ so CORS/Render sleep never breaks the UI
+		if (typeof window.$ !== "undefined" && typeof window.$.ajax === "function" && !window.$.__leaderboardAjaxPatched) {
+			var origAjax = window.$.ajax;
+			window.$.ajax = function (url, options) {
+				var opts = typeof url === "object" ? url : (options || {});
+				var reqUrl = typeof url === "string" ? url : (opts.url || "");
+				if (reqUrl && reqUrl.indexOf("/leaderboard-api/") !== -1) {
+					FirebaseCore.debugLog("Intercepted $.ajax leaderboard request:", reqUrl);
+					var dfd = window.$.Deferred ? window.$.Deferred() : null;
+					FirebaseCore.getFirestoreLeaderboard(30, function (rows) {
+						var formatted = rows.map(function (r, idx) {
+							return {
+								place: idx + 1,
+								userID: r.userID,
+								appearance: r.appearance || {},
+								equipment: r.equipment || {},
+								data: r.data || {},
+								isMember: r.isMember ? 1 : 0
+							};
+						});
+						// Provide both object property and array compatibility
+						var payload = formatted;
+						payload.wizards = formatted;
+						if (typeof opts.success === "function") opts.success(payload, "success", {});
+						if (typeof opts.complete === "function") opts.complete({}, "success");
+						if (dfd) dfd.resolve(payload, "success", {});
+					});
+					return dfd ? dfd.promise() : { done: function () { return this; }, fail: function () { return this; } };
+				}
+				return origAjax.apply(this, arguments);
+			};
+			window.$.__leaderboardAjaxPatched = !0;
+			FirebaseCore.debugLog("Intercepted jQuery $.ajax for /leaderboard-api/ routes.");
+		}
+	} catch (e) {
+		console.log("[FirebaseCore] patchArenaLeaderboardUI failed: " + e);
+	}
 };
 
 // Rewire the character screen's "next" button and the world picker so that
@@ -881,7 +1075,7 @@ FirebaseCore.patchGameClasses = function () {
 			var origOffline = cs.offlineMode;
 			cs.offlineMode = function () {
 				if (window.FirebaseCore && FirebaseCore.user && FirebaseCore.afterOnlineLogin) {
-					try { this.close(); } catch (e) { console.log("charSelect close failed: " + e); }
+					try { this.close(); } catch (e) { console.log("[FirebaseCore] charSelect close failed: " + e); }
 					FirebaseCore.afterOnlineLogin(this.game);
 					return;
 				}
@@ -895,16 +1089,20 @@ FirebaseCore.patchGameClasses = function () {
 				try {
 					if (this.callback) this.callback(e, t, i);
 				} catch (err) {
-					console.log("world chosen callback failed: " + err);
+					console.log("[FirebaseCore] world chosen callback failed: " + err);
 				}
 				return Prodigy.Control.Menu.prototype.close.call(this);
 			};
 			sv.__prodigyClosePatched = !0;
 		}
-		if (cs && sv) FirebaseCore._classesPatched = !0;
+		if (cs && sv) {
+			FirebaseCore._classesPatched = !0;
+			FirebaseCore.debugLog("Patched Prodigy.Menu.CharSelect & Prodigy.Menu.Server.");
+		}
+		FirebaseCore.patchArenaLeaderboardUI();
 		return !0;
 	} catch (e) {
-		console.log("patchGameClasses failed: " + e);
+		console.log("[FirebaseCore] patchGameClasses failed: " + e);
 		return !1;
 	}
 };
@@ -915,12 +1113,16 @@ FirebaseCore.afterOnlineLogin = function (game) {
 		if (!FirebaseCore.user) return;
 		game = game || FirebaseCore.getGame();
 		if (!game || !game.prodigy) return;
+		FirebaseCore.debugLog("Proceeding to online world list (relay: " + (window.PRODIGY_RELAY_URL || "default") + ")...");
 		FirebaseCore.refreshNetworkCredentials(game);
 		FirebaseCore.enableOnlineMultiplayer(game);
 		FirebaseCore.patchCharData(game);
+		FirebaseCore.patchLeaderboard(game);
+		FirebaseCore.patchArenaLeaderboardUI();
 		FirebaseCore.patchGameClasses();
 		var net = game.prodigy.network;
 		net.getWorldList(function (list) {
+			FirebaseCore.debugLog("World list received from relay:", list ? list.length + " worlds" : "empty");
 			if (list && list.length) {
 				game.prodigy.open.server(list, function (e, t, i) {
 					FirebaseCore.worldChosen(game, e, t, i);
@@ -928,12 +1130,13 @@ FirebaseCore.afterOnlineLogin = function (game) {
 			} else {
 				FirebaseCore.relayDownFallback(game);
 			}
-		}, function () {
+		}, function (err) {
+			console.warn("[FirebaseCore] getWorldList failed:", err);
 			FirebaseCore.relayDownFallback(game);
 		});
 	} catch (e) {
-		console.log("afterOnlineLogin failed: " + e);
-		try { FirebaseCore.relayDownFallback(game); } catch (e2) { console.log("relay fallback failed: " + e2); }
+		console.error("[FirebaseCore] afterOnlineLogin failed:", e);
+		try { FirebaseCore.relayDownFallback(game); } catch (e2) { console.log("[FirebaseCore] relay fallback failed: " + e2); }
 	}
 };
 
@@ -981,6 +1184,7 @@ FirebaseCore.worldChosen = function (game, e, t, i) {
 // The relay is unreachable (or waking): warn the player and fall back to
 // offline play so they are never stuck on a login screen.
 FirebaseCore.relayDownFallback = function (game) {
+	FirebaseCore.debugLog("Triggering relayDownFallback (relay unreachable).");
 	try {
 		var openOffline = function () {
 			FirebaseCore.worldChosen(game, !0, !1, !1);
@@ -989,8 +1193,8 @@ FirebaseCore.relayDownFallback = function (game) {
 			"The multiplayer worlds can't be reached right now. The free server may be waking up — try again in a minute.\n\nYou can keep playing offline; your progress syncs next time you sign in.",
 			openOffline, "star", "multiplayer unavailable");
 	} catch (e) {
-		console.log("relay fallback message failed: " + e);
-		try { game.state.start("Intro"); } catch (e2) { console.log("intro start failed: " + e2); }
+		console.log("[FirebaseCore] relay fallback message failed: " + e);
+		try { game.state.start("Intro"); } catch (e2) { console.log("[FirebaseCore] intro start failed: " + e2); }
 	}
 };
 
@@ -999,8 +1203,14 @@ FirebaseCore.loadMail = function () {
 	if (!FirebaseCore.user || !FirebaseCore.init()) return;
 	var game = FirebaseCore.getGame();
 	if (!game || !game.prodigy || !game.prodigy.mail) return;
+	var mailPath = "mail/" + FirebaseCore.user.uid + "/items";
+	FirebaseCore.debugLog("Checking offline mail queue at:", mailPath);
 	firebase.firestore().collection("mail").doc(FirebaseCore.user.uid).collection("items").get().then(function (snap) {
-		if (!snap || snap.empty) return null;
+		if (!snap || snap.empty) {
+			FirebaseCore.debugLog("No pending offline mail.");
+			return null;
+		}
+		FirebaseCore.debugLog("Delivering " + snap.size + " offline mail item(s)...");
 		var batch = firebase.firestore().batch();
 		snap.forEach(function (doc) {
 			var d = doc.data();
@@ -1013,14 +1223,25 @@ FirebaseCore.loadMail = function () {
 			try {
 				game.prodigy.mail.add(msg);
 			} catch (e) {
-				console.log("mail add failed: " + e);
+				console.log("[FirebaseCore] mail add failed: " + e);
 			}
 			batch.delete(doc.ref);
 		});
 		return batch.commit();
 	}).catch(function (e) {
-		console.log("mail load failed: " + (e && e.code));
+		console.log("[FirebaseCore] mail load failed: " + (e && e.code));
 	});
+};
+
+// Helper you can run anytime in the browser console: FirebaseCore.inspect()
+FirebaseCore.inspect = function () {
+	FirebaseCore.logFirebaseInfo();
+	console.log("[FirebaseCore] Current Auth User:", FirebaseCore.user ? {
+		uid: FirebaseCore.user.uid,
+		email: FirebaseCore.user.email,
+		displayName: FirebaseCore.user.displayName
+	} : null);
+	return FirebaseCore.user;
 };
 
 // local save is defined by game.min.js, which loads before this file
