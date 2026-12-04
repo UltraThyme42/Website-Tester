@@ -124,7 +124,7 @@ function ApiClient(e, t) {
 				reconnection: !1,
 				transports: ["websocket", "xhr-polling", "jsonp-polling", "htmlfile"],
 				secure: u,
-				query: "userId=" + p + "&worldId=" + e + "&userToken=" + g + "&zone=" + t
+				query: "userId=" + p + "&worldId=" + e + "&userToken=" + g + "&zone=" + t + "&version=" + encodeURIComponent((window.Phaser && Phaser.GAMES && Phaser.GAMES[0] && Phaser.GAMES[0].prodigy && Phaser.GAMES[0].prodigy.version) || "unknown")
 			};
 			l.socket = io.connect(c.url.multiplayer, m), l.socket.on("connect", function () {
 				console.log("client connected")
@@ -150,7 +150,8 @@ function ApiClient(e, t) {
 	}, this.getWorldList = function (e) {
 		var t = n(e, ["200"], "get world list");
 		if (t) {
-			var i = "v1/worlds",
+			var _ver = (window.Phaser && Phaser.GAMES && Phaser.GAMES[0] && Phaser.GAMES[0].prodigy && Phaser.GAMES[0].prodigy.version) || "unknown";
+			var i = "v1/worlds?version=" + encodeURIComponent(_ver),
 				s = c.root + i;
 			return a("get", s, {}, t, "getWorldList", {
 				ignoreHeaders: !0
@@ -1584,7 +1585,7 @@ Prodigy.extends = function (e, t, i) {
 		},
 		map: {
 			type: "atlas",
-			base: "images/",
+			base: "https://ao28th28thedev.github.io/Ao28th28thedev/oldprodigy/pde1500/assets/images/general-map/6/general-",
 			url: "map.png",
 			json: "map.json"
 		},
@@ -30991,9 +30992,6 @@ Ad.iosMembershipSuccess = function () {
 			text: "Watch Intro",
 			size: Prodigy.Control.TextButton.MED
 		}, this.openIntro.bind(this)), this.game.prodigy.create.textButton(this.content, 150, 125, {
-			text: "Switch Gender",
-			size: Prodigy.Control.TextButton.MED
-		}, this.toggleGender.bind(this)), this.game.prodigy.create.textButton(this.content, 150, 200, {
 			text: "Toggle Member",
 			size: Prodigy.Control.TextButton.MED
 		}, this.toggleMember.bind(this))
@@ -31132,135 +31130,292 @@ Ad.iosMembershipSuccess = function () {
 	goTo: function (e) {
 		"Dorm" === e ? (this.game.state.states[e].player = this.game.prodigy.player, this.game.state.start(e)) : "Portal" === e ? HexEvent.click(this.game, "portal") : e.indexOf("-") > 0 ? this.game.prodigy.world.teleport(e) : this.game.state.start(e) 
 	}
+}), Prodigy.Menu.WorldMap = function(e, t) {
+	this.game = e, Prodigy.RenderMenu.call(this, e, t, 0, 0, e.prodigy.textureMenu), this.create()
+}, Prodigy.extends(Prodigy.Menu.WorldMap, Prodigy.RenderMenu, {
+	constructor: Prodigy.Menu.WorldMap,
+	create: function() {
+		this.addTransparent(), this.b = this.game.prodigy.create.panel(this, 180, 60, 23, 15, "stat"), this.b.setRenderState(!0), this.content = this.game.prodigy.create.element(this, this.b.x, this.b.y), this.game.prodigy.create.button(this, 1060, 50, "icons", "close", this.close.bind(this)), Prodigy.RenderMenu.prototype.create.call(this), this.startLoad(["map"], this.showContent.bind(this))
+	},
+	showContent: function() {
+		this.b.add(this.game.prodigy.create.sprite(-180, -60, "map", "map")), this.process();
+		for (var e = 0; e < Prodigy.Menu.WorldMap.BTNS.length; e++) {
+			var t = Prodigy.Menu.WorldMap.BTNS[e],
+				i = !1;
+			if (Util.isDefined(t.item) && !this.game.prodigy.player.backpack.hasItem(t.item.type, t.item.ID) && (i = !0), Util.isDefined(t.animatedSprites)) var a = this.game.prodigy.create.button(this.content, 20 + t.x, 20 + t.y, "map", t.map, this.openLocation.bind(this, t, i), t.animatedSprites, t.animatedSpritePos);
+			else var a = this.game.prodigy.create.button(this.content, 20 + t.x, 20 + t.y, "map", t.map, this.openLocation.bind(this, t, i));
+		}
+		var r = this.game.prodigy.player;
+		if (1 > r.tutorial.getMenuValue(14)) {
+			r.tutorial.setMenuValue(14, 0, 1);
+			var o = this.game.prodigy.dialogue.create();
+			o.setText(18), o.start("noot")
+		}
+	},
+	openLocation: function(e, t) {
+		t ? this.game.prodigy.open.message(e.lock, null, e.icon, e.name) : this.game.prodigy.open.confirm(e.msg + " \n\nDo you want to travel here?", this.goTo.bind(this, e.target, e.clickEventName), null, e.icon, e.name)
+	},
+	goTo: function(e, t) {
+		"Dorm" === e ? (this.game.state.states[e].player = this.game.prodigy.player, this.game.state.start(e)) : "Portal" === e ? HexEvent.click(this.game, "portal") : e.indexOf("-") > 0 ? this.game.prodigy.world.teleport(e) : this.game.state.start(e) 
+	}
 }), Prodigy.Menu.WorldMap.BTNS = [{
 	name: "Firefly Forest",
-	x: 184,
-	y: 269,
+	x: 20,
+	y: 200,
 	map: "btn-firefly",
 	icon: "key/3",
 	target: "forest-C8",
 	msg: "Help Flora reclaim her forest from pesky monsters, thieves and a sleeping giant. Learn earth spells and earn the Firefly Gem!",
-	lock: "You must complete the tutorial before you unlock this zone!"
+	iconX: 466,
+	iconY: 419,
+	isNew: function(e) {
+		return !Util.isDefined(e.prodigy.player.state.get("zone-forest"))
+	}
 }, {
 	name: "Shiverchill Mountains",
-	x: 12,
-	y: 76,
+	x: 157,
+	y: 50,
 	map: "btn-shiverchill",
 	icon: "key/4",
 	target: "shiverchill-A10",
 	msg: "Bok needs your help! His mountain is frozen over, and only a wizard can help reclaim his throne! Learn ice spells and earn the Shiverchill Gem!",
-	lock: "You must complete Firefly Forest before you unlock this zone!",
-	item: {
-		type: "key",
-		ID: 3
+	iconX: 340,
+	iconY: 260,
+	isNew: function(e) {
+		return !Util.isDefined(e.prodigy.player.state.get("zone-shiverchill"))
 	}
 }, {
 	name: "Skywatch",
-	x: 141,
-	y: 16,
+	x: 907,
+	y: 91,
 	map: "btn-skywatch",
 	icon: "zone-air",
 	target: "skywatch-A1",
-	msg: "Benni and Broccolina are in need of a wizard just like you! Learn air spells and defeat a powerful boss!",
-	lock: "You must complete Shiverchill Mountains before you unlock this zone!",
-	item: {
-		type: "key",
-		ID: 4
+	msg: "Benni and Broccolina are in need of a wizard just like you! Learn storm spells and defeat a powerful boss!",
+	iconX: 562,
+	iconY: 163,
+	isNew: function(e) {
+		return !Util.isDefined(e.prodigy.player.state.get("zone-skywatch"))
 	}
 }, {
-	name: "Firefly Forest",
-	x: 360,
-	y: 300,
-	map: "btn-portal",
-	icon: "zone/earth",
-	target: "Forest",
-	msg: "Flora is in need of a wizard just like you! Learn earth spells and defeat a powerful boss!",
-	lock: "You must complete the tutorial before you unlock this zone!"
-}, {
-	name: "Shiverchill Mountain",
-	x: 480,
-	y: 250,
-	map: "btn-portal",
-	icon: "zone-ice",
-	target: "mountain-0",
-	msg: "Bok is in need of a wizard just like you! Learn ice spells and defeat a powerful boss!",
-	lock: "You must complete the tutorial before you unlock this zone!"
-}, {
 	name: "Dyno Dig Oasis",
-	x: 43,
-	y: 347,
+	x: 450,
+	y: -50,
 	map: "btn-dyno",
 	icon: "fossil/5",
-	target: "dyno-A0",
+	target: "dino-A0",
 	msg: "Professor Scoog is in need of a wizard just like you! Encounter extinct monsters and dig up fossils!",
-	lock: "You must complete the tutorial before you unlock this zone!"
+	iconX: 287,
+	iconY: 481,
+	isNew: function(e) {
+		try {
+			return !Util.isDefined(e.prodigy.player.quests.data[6])
+		} catch (t) {
+			return !0
+		}
+	}
 }, {
-	name: "Skywatch",
-	x: 650,
+	name: "Epics Subspace",
+	x: -150,
+	y: -70,
+	map: "btn-portal-old",
+	target: "toyzone-B2",
+	msg: "A mysterious portal that leads to the realm of the fabled Epics, the most powerful pets in history!",
+	iconX: 940,
+	iconY: 150,
+	animatedSprites: [],
+	animatedSpritePos: {
+		x: 319999999,
+		y: -1699999999
+	},
+	isNew: function(e) {
+		try {
+			return !Util.isDefined(e.prodigy.player.state.get("zone-toyzone-0"))
+		} catch (t) {
+			return !0
+		}
+	}
+}, {
+	name: "Bonfire Spire",
+	x: 640,
 	y: 20,
-	map: "btn-portal",
-	icon: "zone-air",
-	target: "Cloud",
-	msg: "Cumulo is in need of a wizard just like you! Learn storm spells and defeat a powerful boss!"
-}, {
-	name: "Bonfire Spire",
-	x: 546,
-	y: 86,
-	map: "btn-bonfire",
-	icon: "zone-fire",
-	target: "Volcano",
-	msg: "Chef Mugs is in need of a wizard just like you! Learn fire spells and defeat a powerful boss!",
-	lock: "You must complete the tutorial before you unlock this zone!"
-}, {
-	name: "Barnacle Cove",
-	x: 717,
-	y: 102,
-	map: "btn-pirate",
-	icon: "zone-water",
-	target: "Pirate",
-	msg: "Captain Eve is in need of a wizard just like you! Learn water spells and defeat a powerful boss!",
-	lock: "You must complete the tutorial before you unlock this zone!"
-}, {
-	name: "Dark Tower",
-	x: 598,
-	y: 242,
-	map: "btn-tower",
-	icon: "wizard",
-	target: "TowerBase",
-	msg: "The Dark Tower is home to Mira, who has a challenge for wizards like you! Climb to the top and earn a powerful prize!",
-	lock: "You must complete the tutorial before you unlock this zone!"
-}, {
-	name: "Lamplight Town",
-	x: 300,
-	y: 401,
-	map: "btn-town",
-	icon: "dorm/44",
-	target: "lamplight-B1",
-	msg: "Home of the famous Academy, the town has all sorts of wonderful things for wizards to do!",
-	lock: "You must complete the tutorial before you unlock this zone!"
-}, {
-	name: "Bonfire Spire",
-	x: 343,
-	y: 134,
 	map: "btn-bonfire",
 	icon: "zone-fire",
 	target: "bonfire_spire-B1",
 	msg: "Slurpy is in need of a wizard just like you! Help him learn how to cook, and master the element of fire!",
-	lock: "You must complete Skywatch before you unlock this zone!"
+	iconX: 836,
+	iconY: 232,
+	isNew: function(e) {
+		return !Util.isDefined(e.prodigy.player.state.get("zone-bonfire_spire"))
+	}
 }, {
-	name: "Your House",
-	x: 200,
-	y: 498,
-	map: "btn-house",
-	target: "Dorm",
-	msg: "This is your house! Customize it any way you like, and show it off to your friends!"
+	name: "Barnacle Cove",
+	x: 500,
+	y: 500,
+	map: "btn-pirate",
+	icon: "zone-water",
+	target: "pirate-0",
+	msg: "Captain Eve is in need of a wizard just like you! Learn water spells and defeat a powerful boss!",
+	iconX: 1004,
+	iconY: 289,
+	isNew: function(e) {
+		try {
+			return !Util.isDefined(e.prodigy.player.quests.data[4])
+		} catch (t) {
+			return !0
+		}
+	}
+}, {
+	name: "Dark Tower",
+	x: 907,
+	y: 400,
+	map: "btn-tower",
+	icon: "wizard",
+	target: "tower-0",
+	msg: "The Dark Tower is home to Mira, who has a challenge for wizards like you! Climb to the top and earn a powerful prize!",
+	iconX: 886,
+	iconY: 483,
+	isNew: function(e) {
+		return 0 === e.prodigy.player.getTowerProgress()
+	}
+}, {
+	name: "Lamplight Town",
+	x: 550,
+	y: 200,
+	map: "btn-town",
+	icon: {
+		ID: 44,
+		type: "dorm"
+	},
+	target: "lamplight-B1",
+	msg: "Home of the famous Academy, the town has all sorts of wonderful things for wizards to do!",
+	iconX: 641,
+	iconY: 558,
+	isNew: function(e) {
+		return !Util.isDefined(e.prodigy.player.state.get("zone-lamplight"))
+	}
+}, {
+	name: "Bonfire Spire",
+	x: 720,
+	y: 20,
+	map: "btn-bonfire",
+	icon: "zone-fire",
+	target: "Volcano",
+	msg: "Chef Mugs is in need of a wizard just like you! Learn fire spells and defeat a powerful boss!",
+	iconX: 1004,
+	iconY: 289,
+	isNew: function(e) {
+		try {
+			return !Util.isDefined(e.prodigy.player.quests.data[4])
+		} catch (t) {
+			return !0
+		}
+	}
+}, {
+	name: "Shiverchill Mountain",
+	x: 80,
+	y: 50,
+	map: "btn-shiverchill",
+	icon: "zone-ice",
+	target: "Mountain",
+	msg: "Bok & Slip are in need of a wizard just like you! Learn ice spells and defeat a powerful boss!",
+	iconX: 1004,
+	iconY: 289,
+	isNew: function(e) {
+		try {
+			return !Util.isDefined(e.prodigy.player.quests.data[4])
+		} catch (t) {
+			return !0
+		}
+	}
+}, {
+	name: "Skywatch",
+	x: 807,
+	y: 91,
+	map: "btn-skywatch",
+	icon: "zone-cloud",
+	target: "Cloud",
+	msg: "Cumulo is in need of a wizard just like you! Learn storm spells and defeat a powerful boss!",
+	iconX: 1004,
+	iconY: 289,
+	isNew: function(e) {
+		try {
+			return !Util.isDefined(e.prodigy.player.quests.data[4])
+		} catch (t) {
+			return !0
+		}
+	}
+}, {
+	name: "Lamplight Academy",
+	x: 400,
+	y: 100,
+	map: "btn-academy",
+	target: "academy-0",
+	msg: "This is 2014-2015's Academy."
 }, {
 	name: "Clockwork Town",
-	x: 736,
-	y: 280,
+	x: 650,
+	y: 390,
 	map: "btn-tech",
 	target: "tech-0",
-	msg: "Get your techno-groove on in this ancient machine city!"
+	msg: "Boombox has a tournament each day, and is looking for wizards to compete! Adopt a robot and teach it to dance, too!"
+}, {
+	name: "Firefly Forest",
+	x: 100,
+	y: 200,
+	map: "btn-firefly",
+	target: "Forest",
+	msg: "Flora is in need of a wizard just like you! Learn earth spells and defeat a powerful boss!",
+	iconX: 1004,
+	iconY: 289,
+	isNew: function(e) {
+		try {
+			return !Util.isDefined(e.prodigy.player.quests.data[4])
+		} catch (t) {
+			return !0
+		}
+	}
+}, {
+	name: "Your House",
+	x: 300,
+	y: 200,
+	map: "btn-house",
+	target: "Dorm",
+	msg: "This is your house! Customize it any way you like, and show it off to your friends!",
+	iconX: 420,
+	iconY: 558,
+	isNew: function(e) {
+		var t = e.prodigy.world.getZone("house"),
+			i = t.getState("hasClickedHouseIcon"),
+			a = !Util.isDefined(i) || !i || !t.isBreadcrumbComplete("moving", "worldMapHouse");
+		return e.prodigy.player.hasCompletedTutorial() && a
+	}
+}, {
+	name: "The Lost Island",
+	x: -100,
+	y: 500,
+	map: "btn-portal",
+	target: "activity_zone-B3",
+	msg: "A mysterious island has appeared, and adorable critters on it need your help! Who knows what adventures await you here?",
+	iconX: 1008,
+	iconY: 394,
+	isNew: function(e) {
+		return !Util.isDefined(e.prodigy.player.state.get("zone-activity_zone"))
+	}
+}, {
+	name: "Lamplight Docks",
+	x: 400,
+	y: 340,
+	map: "btn-academy",
+	target: "docks-0",
+	msg: "This used to be a place for the tutorial."
+}, {
+	name: "Coliseum",
+	x: 100,
+	y: 340,
+	map: "btn-portal",
+	target: "town-2",
+	msg: "Feel like challenging the best of the best? Defeat powerful wizards in duels and earn great rewards!"
 }], Prodigy.Menu.Character = function (e, t, i) {
 	this.player = i, Prodigy.RenderMenu.call(this, e, t, 0, 0, e.prodigy.textureMenu), this.create()
 }, Prodigy.extends(Prodigy.Menu.Character, Prodigy.RenderMenu, {
@@ -34040,7 +34195,9 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 			text: "FREE"
 		}, this.buy.bind(this)), this.renameBtn = this.game.prodigy.create.textButton(this.data, 74, 365, {
 			text: "Rename"
-		}, this.renameWizard.bind(this)), this.gold = this.game.prodigy.create.font(this, 50, 655, "[gold] " + this.game.prodigy.player.getGold(!0), {
+		}, this.renameWizard.bind(this)), this.toggleGender.Btn, this.game.prodigy.create.textButton(this.data, 74, -75, {
+			text: "Gender"
+		}, this.toggleGender.bind(this)), this.gold = this.game.prodigy.create.font(this, 50, 655, "[gold] " + this.game.prodigy.player.getGold(!0), {
 			size: 40
 		});
 		var e = [{
@@ -34173,7 +34330,16 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 	},
 	completePurchase: function () {
 		this.player.appearance.setHairStyle(this.playerCopy.appearance.getHairStyle()), this.player.appearance.setHairColor(this.playerCopy.appearance.getHairColor()), this.player.appearance.setEyeColor(this.playerCopy.appearance.getEyeColor()), this.player.appearance.setSkinColor(this.playerCopy.appearance.getSkinColor()), this.player.appearanceChanged = !0, this.close()
-	}
+	},
+	toggleGender: function() {
+        let gender = this.game.prodigy.player.appearance.getGender();
+        if (gender === "male") {
+            this.game.prodigy.player.appearance.setGender("female");
+        } else {
+            this.game.prodigy.player.appearance.setGender("male");
+        }
+		this.game.prodigy.open.message("Your wizard's gender has been set to " + this.game.prodigy.player.appearance.getGender() + "."), this.player.appearanceChanged = !0
+    }
 }), Prodigy.Menu.Coliseum = function (e, t, i) {
 	this.player = i, Prodigy.Control.Menu.call(this, e, t, 8), this.setup()
 }, Prodigy.extends(Prodigy.Menu.Coliseum, Prodigy.Control.Menu, {
@@ -38606,17 +38772,16 @@ var Screen = function () {
 			var i = this.game.prodigy.create.panel(this.background, 10, 630, 10, 2, "banner");
 			this.createAccountButton = this.game.prodigy.create.textButton(i, 50, 13, {
 				size: Prodigy.Control.TextButton.MED,
-				icon: "next",
-				text: "new user"
-			}, this.createAccount.bind(this)), this.game.prodigy.create.font(this.background, this.game.world.centerX - 200, 690, "" + this.game.prodigy.version, {
+				text: "Discord"
+			}, this.game.prodigy.network.openWebsite.bind(this.game.prodigy.network, "discord.gg/5GVRVhydXE")), this.game.prodigy.create.font(this.background, this.game.world.centerX - 200, 690, "" + this.game.prodigy.version, {
 				width: 400,
 				align: "center"
 			});
 			var i = this.game.prodigy.create.panel(this.background, 870, 630, 10, 2, "banner");
 			this.game.prodigy.create.textButton(i, 50, 13, {
 				size: Prodigy.Control.TextButton.MED,
-				text: "visit website"
-			}, this.game.prodigy.network.openWebsite.bind(this.game.prodigy.network, "www.prodigygame.com")), this.showHome(), this.checkForAdmin()
+				text: "Yapin"
+			}, this.game.prodigy.network.openWebsite.bind(this.game.prodigy.network, "yapin.gg/invite/Kx9dNfrYtS")), this.showHome(), this.checkForAdmin()
 		}, e.prototype.checkForAdmin = function () {
 			if ("admin" === Util.getUrlVariable("accessType")) {
 				var e = Util.getUrlVariable("userID"),
@@ -38685,6 +38850,9 @@ var Screen = function () {
 			};
 			this.offlineMode();
 		}, e.prototype.offlineMode = function () {
+			this.game.prodigy.open.charSelect();
+			this.showLogin(!1), this.progressBox.visible = !1
+		}, e.prototype.Discord = function () {
 			this.game.prodigy.open.charSelect();
 			this.showLogin(!1), this.progressBox.visible = !1
 		}, e.prototype.loadCharacter = function(e, t) {
@@ -48573,11 +48741,7 @@ var Forest = function () {
 	}, e
 }();
 Forest.STORE = {
-	name: "Firefly Outfitters",
-	atlas: "store-forest",
-	pages: [{
-		maleTag: "male",
-		femaleTag: "female",
+		name: "Firefly Outfitters",
 		items: [{
 			ID: 33,
 			type: "hat"
@@ -48587,14 +48751,10 @@ Forest.STORE = {
 		}, {
 			ID: 29,
 			type: "outfit"
-		}]
-	}, {
-		tag: "pet",
-		items: [{
+		}, {
 			ID: 36,
 			type: "pet"
 		}]
-	}]
 }, Forest.AUDIO = [{
 	tag: "voice-8",
 	s: 0,
@@ -49388,17 +49548,7 @@ var Mountain = function() {
 		WalkableScreen.prototype.screenSetup.call(this), this.path.addCallback(3, this.toForest.bind(this)), new Prodigy.Container.QuestNPC(this.game, this.content, 1120, 530, e.DATA, {
 			name: "Bok and Slip",
 			atlas: "bok"
-		}), this.createStoreNPC(1409999999, 300999999999, e.STORE);
-		for (var t = 0; 30 > t; t++) {
-			var i = this.game.prodigy.create.sprite(99999999, 999999999, "icons", "sparkle");
-			this.background.add(i), i.anchor.setTo(.5, .5), i.scale.x = i.scale.y = .1, i.x = 1032 + Math.floor(-20 + 40 * Math.random()), i.y = 234, i.alpha = 1, i.angle = Math.floor(360 * Math.random()), this.game.add.tween(i).to({
-				y: 0,
-				alpha: 0
-			}, 4e3, Phaser.Easing.Linear.None, !1, 0, 1e3, !1).delay(100 * t).start(), this.game.add.tween(i.scale).to({
-				x: .75,
-				y: .75
-			}, 4e3, Phaser.Easing.Linear.None, !1, 0, 1e3, !1).delay(100 * t).start()
-		}
+		}), this.createStoreNPC(140, 300, e.STORE);
 		var s = [{
 			pre: "Ice Carver ",
 			req: [{
@@ -49454,11 +49604,7 @@ var Mountain = function() {
 	}, e
 }();
 Mountain.STORE = {
-	name: "Snowday Sales",
-	atlas: "store-mountain",
-	pages: [{
-		maleTag: "male",
-		femaleTag: "female",
+		name: "Snowday Sales",
 		items: [{
 			ID: 37,
 			type: "hat"
@@ -49468,14 +49614,10 @@ Mountain.STORE = {
 		}, {
 			ID: 33,
 			type: "outfit"
-		}]
-	}, {
-		tag: "pet",
-		items: [{
+		}, {
 			ID: 50,
 			type: "pet"
 		}]
-	}]
 }, Mountain.AUDIO = [{
 	tag: "voice-1",
 	s: 0,
@@ -52484,7 +52626,7 @@ var Cloud = function() {
 			}],
 			fail: "You need to buy the Skywatch set to unlock!"
 		}, {
-			post: " the Skyfolk",
+			pre: "Super ",
 			req: [{
 				rtype: "quest",
 				zone: 3,
