@@ -19,6 +19,55 @@ var FirebaseCore = function () {};
 FirebaseCore.game = null;
 FirebaseCore.user = null;
 FirebaseCore.initialized = !1;
+FirebaseCore.DEBUG = !0;
+
+FirebaseCore.debugLog = function () {
+	if (!FirebaseCore.DEBUG) return;
+	var args = Array.prototype.slice.call(arguments);
+	args.unshift("[FirebaseCore]");
+	console.log.apply(console, args);
+};
+
+FirebaseCore.debugGroup = function (title, details) {
+	if (!FirebaseCore.DEBUG) return;
+	if (console.groupCollapsed) {
+		console.groupCollapsed("[FirebaseCore] " + title);
+		if (details !== undefined) console.log(details);
+		console.groupEnd();
+	} else {
+		console.log("[FirebaseCore] " + title, details !== undefined ? details : "");
+	}
+};
+
+FirebaseCore.logFirebaseInfo = function () {
+	try {
+		var app = firebase.apps && firebase.apps[0];
+		var opts = (app && app.options) || window.FIREBASE_CONFIG || {};
+		var maskedKey = opts.apiKey
+			? String(opts.apiKey).slice(0, 8) + "..." + String(opts.apiKey).slice(-4)
+			: "(none)";
+		var info = {
+			sdkVersion: firebase.SDK_VERSION || "unknown",
+			appName: app ? app.name : "(uninitialized)",
+			projectId: opts.projectId || "(missing)",
+			authDomain: opts.authDomain || "(missing)",
+			databaseURL: opts.databaseURL || "(none)",
+			storageBucket: opts.storageBucket || "(none)",
+			messagingSenderId: opts.messagingSenderId || "(none)",
+			appId: opts.appId || "(none)",
+			apiKey: maskedKey,
+			relayUrl: window.PRODIGY_RELAY_URL || "(not set)",
+			saveVersion: FirebaseCore.getSaveVersion()
+		};
+		console.group("[FirebaseCore] Active Firebase & Relay Configuration");
+		console.table ? console.table(info) : console.log(info);
+		console.groupEnd();
+		return info;
+	} catch (e) {
+		console.log("[FirebaseCore] Failed to inspect Firebase config:", e);
+		return null;
+	}
+};
 
 FirebaseCore.init = function () {
 	if (FirebaseCore.initialized) return !0;
