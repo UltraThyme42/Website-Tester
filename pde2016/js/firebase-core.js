@@ -719,14 +719,15 @@ FirebaseCore.pushSave = function (done) {
 					merge: !0
 				}).then(function () {
 					FirebaseCore._lastPublicSig = pubSig;
+					FirebaseCore.debugLog("Synced publicPlayers/" + FirebaseCore.user.uid + " (level=" + pub.level + ")");
 				}, function (e) {
 					FirebaseCore._lastPublicSig = null;
-					console.log("publicPlayers mirror failed: " + (e && e.code))
+					console.log("[FirebaseCore] publicPlayers mirror failed: " + (e && e.code));
 				});
 			}
 		}
 	} catch (e) {
-		console.log("publicPlayers mirror failed: " + e)
+		console.log("[FirebaseCore] publicPlayers mirror failed: " + e);
 	}
 };
 
