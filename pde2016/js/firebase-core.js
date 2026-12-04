@@ -937,6 +937,7 @@ FirebaseCore.afterOnlineLogin = function (game) {
 // was used; everything else means a world was (or wasn't) joined and the
 // game should simply start.
 FirebaseCore.worldChosen = function (game, e, t, i) {
+	FirebaseCore.debugLog("World picker closed:", { playOffline: !!e, worldSelected: !!t, backPressed: !!i });
 	try {
 		if (i || (t && !e)) {
 			game.prodigy.open.charSelect();
@@ -951,24 +952,25 @@ FirebaseCore.worldChosen = function (game, e, t, i) {
 					if (net.socket && typeof net.socket.disconnect === "function") net.socket.disconnect();
 				}
 			} catch (e3) {
-				console.log("offline cleanup failed: " + e3);
+				console.log("[FirebaseCore] offline cleanup failed: " + e3);
 			}
 		} else {
 			FirebaseCore.enableOnlineMultiplayer(game);
 		}
 		var zone = game.prodigy.player && game.prodigy.player.data && game.prodigy.player.data.zone;
 		if (zone && String(zone).indexOf("-") > 0) {
+			FirebaseCore.debugLog("Teleporting directly to saved zone:", zone);
 			try {
 				game.prodigy.world.teleport(zone);
 				return;
 			} catch (e2) {
-				console.log("world teleport failed: " + e2);
+				console.log("[FirebaseCore] world teleport failed: " + e2);
 			}
 		}
 		game.state.start("Intro");
 	} catch (e) {
-		console.log("worldChosen failed: " + e);
-		try { game.state.start("Intro"); } catch (e2) { console.log("intro start failed: " + e2); }
+		console.log("[FirebaseCore] worldChosen failed: " + e);
+		try { game.state.start("Intro"); } catch (e2) { console.log("[FirebaseCore] intro start failed: " + e2); }
 	}
 };
 
