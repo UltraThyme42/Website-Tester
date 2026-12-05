@@ -7,8 +7,5 @@ Old Prodigy is for historical purposes.
 
 You can now see other players!
 
-# Versions that will no longer be updated
-pde1500
-
 # NOTE ON PDE2016
 Only people 13 years or older can access online mode.
