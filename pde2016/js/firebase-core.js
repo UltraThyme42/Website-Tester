@@ -879,7 +879,14 @@ FirebaseCore.getPublicPlayer = function (uid, fields, cb) {
 	cb = typeof cb === "function" ? cb : function () {};
 	var done = function (entry) {
 		var out = {};
-		if (entry) out[uid] = entry;
+		if (entry) {
+			entry.userID = uid;
+			if (!entry.appearance) entry.appearance = {};
+			if (!entry.equipment) entry.equipment = {};
+			if (!entry.data) entry.data = {};
+			out[uid] = entry;
+		}
+		FirebaseCore.debugLog("getCharData resolved for uid=" + uid + ":", entry ? "found" : "missing");
 		cb(out);
 	};
 	if (!FirebaseCore.init() || !uid) return done(null);
@@ -1120,19 +1127,32 @@ FirebaseCore.afterOnlineLogin = function (game) {
 		FirebaseCore.patchLeaderboard(game);
 		FirebaseCore.patchArenaLeaderboardUI();
 		FirebaseCore.patchGameClasses();
-		var net = game.prodigy.network;
-		net.getWorldList(function (list) {
-			FirebaseCore.debugLog("World list received from relay:", list ? list.length + " worlds" : "empty");
-			if (list && list.length) {
-				game.prodigy.open.server(list, function (e, t, i) {
-					FirebaseCore.worldChosen(game, e, t, i);
-				});
-			} else {
-				FirebaseCore.relayDownFallback(game);
+
+		// Ensure uniqueKey (Firebase ID token) is ready BEFORE the user can click a world
+		// so joinMultiplayerServer never sends a null userToken to the relay.
+		FirebaseCore.getFreshToken(function (err, token) {
+			var net = game.prodigy.network;
+			if (token && net && net.api) {
+				net.api.userID = FirebaseCore.user.uid;
+				net.api.uniqueKey = token;
 			}
-		}, function (err) {
-			console.warn("[FirebaseCore] getWorldList failed:", err);
-			FirebaseCore.relayDownFallback(game);
+			// Push publicPlayers mirror immediately so other players in the zone can see us
+			FirebaseCore._lastPublicSig = null;
+			FirebaseCore.pushSave();
+
+			net.getWorldList(function (list) {
+				FirebaseCore.debugLog("World list received from relay:", list ? list.length + " worlds" : "empty");
+				if (list && list.length) {
+					game.prodigy.open.server(list, function (e, t, i) {
+						FirebaseCore.worldChosen(game, e, t, i);
+					});
+				} else {
+					FirebaseCore.relayDownFallback(game);
+				}
+			}, function (err2) {
+				console.warn("[FirebaseCore] getWorldList failed:", err2);
+				FirebaseCore.relayDownFallback(game);
+			});
 		});
 	} catch (e) {
 		console.error("[FirebaseCore] afterOnlineLogin failed:", e);
@@ -1163,6 +1183,9 @@ FirebaseCore.worldChosen = function (game, e, t, i) {
 			}
 		} else {
 			FirebaseCore.enableOnlineMultiplayer(game);
+			// Refresh publicPlayers doc upon entering a multiplayer world
+			FirebaseCore._lastPublicSig = null;
+			FirebaseCore.pushSave();
 		}
 		var zone = game.prodigy.player && game.prodigy.player.data && game.prodigy.player.data.zone;
 		if (zone && String(zone).indexOf("-") > 0) {
