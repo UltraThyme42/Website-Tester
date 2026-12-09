@@ -1,399 +1,702 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Old Prodigy/Prodidows Insider Program</title>
-  <link rel="stylesheet" href="styles.css" />
-  <style>
-    /* Custom Fonts (assuming these are available or fall back gracefully) */
-    @font-face {
-      font-family: "BrianneTod";
-      src: local("BrianneTod"), url("path-to-brianne-tod.woff") format("woff"); /* Replace with actual path */
-      /* Add other font properties as needed */
-    }
+  <title>Old Prodigy / Prodidows Insider Program</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts (Fredoka for playful game-like headers, Inter for clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Load Lucide Icons for crisp vector UI icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
-    @font-face {
-      font-family: "Pipe Dream";
-      src: local("Pipe Dream"), url("path-to-pipe-dream.woff") format("woff"); /* Replace with actual path */
-      /* Add other font properties as needed */
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Fredoka', 'BrianneTod', 'Pipe Dream', 'cursive', 'sans-serif'],
+          },
+          colors: {
+            prodigy: {
+              blue: '#0066cc',
+              darkBlue: '#004080',
+              gold: '#ffaa00',
+              goldHover: '#e69500',
+              sky: '#e6f2ff',
+              slate: '#0f172a'
+            }
+          }
+        }
+      }
     }
-
-    body {
-      font-family: "BrianneTod", "Pipe Dream", Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f0f4f8;
-      color: #333;
-    }
-
-    header {
-      background-color: #0066cc;
-      color: #fff;
-      padding: 20px 0;
-      text-align: center;
-    }
-
-    h1 {
-        font-size: 2.5em; /* Make the title stand out a bit more */
-        margin-bottom: 5px;
-    }
-
-    nav {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-top: 10px;
-    }
-
-    nav a,
-    .dropdown .dropbtn {
-      color: #fff;
-      text-decoration: none;
-      padding: 10px 15px;
-      border-radius: 5px;
-      background: none;
-      border: none;
-      cursor: pointer;
-      font-size: 1rem;
-      transition: background-color 0.3s ease;
-    }
-
-    nav a:hover,
-    .dropdown:hover .dropbtn {
-      background-color: #004d99;
-    }
-
-    .dropdown {
-      position: relative;
-      display: inline-block;
-    }
-
-    .dropdown-content {
-      display: none;
-      position: absolute;
-      background-color: #0066cc;
-      min-width: 180px; /* Slightly wider for longer version names */
-      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Darker shadow */
-      z-index: 10; /* Ensure dropdown is on top */
-      left: 50%;
-      transform: translateX(-50%); /* Center the dropdown under the button */
-      border-radius: 5px;
-      overflow: hidden; /* For clean rounded corners */
-      padding: 5px 0; /* Internal padding */
-    }
-
-    .dropdown-content a {
-      color: #fff;
-      padding: 10px 15px;
-      display: block;
-      text-decoration: none;
-      white-space: nowrap; /* Prevent version names from wrapping */
-    }
-
-    .dropdown-content a:hover {
-      background-color: #004d99;
-    }
-
-    .dropdown:hover .dropdown-content {
-      display: block;
-    }
-
-    main {
-      padding: 50px 20px;
-      max-width: 900px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    section {
-      margin-bottom: 40px;
-      padding: 20px;
-      background-color: #ffffff;
-      border-radius: 8px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    }
-
-    h2 {
-      color: #0066cc;
-      margin-bottom: 15px;
-      border-bottom: 2px solid #0066cc;
-      padding-bottom: 5px;
-      display: inline-block;
-    }
-
-    .icon-container {
-        display: flex;
-        justify-content: space-around;
-        gap: 20px;
-        flex-wrap: wrap;
-    }
-
-    .feature-item {
-        flex-basis: 30%; /* Approx 3 items per row */
-        min-width: 200px;
-        margin: 10px 0;
-    }
-
-    .icon {
-      font-size: 50px;
-      color: #0066cc;
-      margin: 10px 0;
-      transition: transform 0.3s ease;
-    }
-
-    .feature-item:hover .icon {
-        transform: scale(1.1);
-    }
-
-    .cta-button {
-      display: inline-block;
-      background-color: #ff9900; /* Distinct color for main CTA */
-      color: #333;
-      padding: 12px 25px;
-      border-radius: 5px;
-      text-decoration: none;
-      margin: 10px;
-      font-weight: bold;
-      font-size: 1.1rem;
-      border: none;
-      cursor: pointer;
-      transition: background-color 0.3s ease, transform 0.1s ease;
-    }
-
-    .cta-button:hover {
-      background-color: #cc7a00;
-      transform: translateY(-2px);
-    }
-
-    .secondary-button {
-        display: inline-block;
-        background-color: #0066cc; /* Blue for the secondary button */
-        color: #fff;
-        padding: 10px 20px;
-        border-radius: 5px;
-        text-decoration: none;
-        margin: 10px;
-        font-size: 1rem;
-        border: none;
-        cursor: pointer;
-        transition: background-color 0.3s ease;
-    }
-
-    .secondary-button:hover {
-        background-color: #004d99;
-    }
-
-    footer {
-      background-color: #333;
-      color: #fff;
-      text-align: center;
-      padding: 20px 0;
-      margin-top: 60px;
-    }
-
-    footer a {
-      color: #fff;
-      text-decoration: none;
-      transition: color 0.3s ease;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-      color: #ff9900; /* Hover color for footer links */
-    }
-    
-    /* Modal styles */
-    .modal-overlay {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: rgba(0, 0, 0, 0.7);
-        display: none; /* Hidden by default */
-        justify-content: center;
-        align-items: center;
-        z-index: 1000;
-    }
-
-    .modal-content {
-        background: white;
-        padding: 30px;
-        border-radius: 10px;
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
-        max-width: 90%;
-        width: 400px;
-        text-align: center;
-        animation: fadeIn 0.3s ease-out;
-    }
-
-    .modal-content h3 {
-        color: #ff9900;
-        margin-bottom: 15px;
-        font-size: 1.5rem;
-    }
-
-    .modal-content p {
-        margin-bottom: 20px;
-        color: #555;
-    }
-
-    .modal-close-btn {
-        background-color: #0066cc;
-        color: white;
-        padding: 8px 20px;
-        border: none;
-        border-radius: 5px;
-        cursor: pointer;
-        transition: background-color 0.3s ease;
-    }
-
-    .modal-close-btn:hover {
-        background-color: #004d99;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(-20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
+  </script>
 </head>
-<body>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-prodigy-gold selection:text-slate-900 flex flex-col min-h-screen">
 
-  <header>
-    <h1>Welcome to the Old Prodigy/Prodidows Insider Program</h1>
-    <p>Your portal to early access builds and exclusive tests.</p>
-    <nav>
-      <a href="index.html">Home</a>
-      <div class="dropdown">
-        <button class="dropbtn">Versions ▼</button>
-        <div class="dropdown-content">
-          <!-- New Version Link with JavaScript function -->
-          <a href="pde1352/?mods=WalkSpeed,FastGameSpeed,ClassicFaces">PDE 1.35.2</a>
-          <a href="pde1.51.0/index.html">PDE 1.51.0</a>
-          <a href="pde202X/index.html">PDE 202X</a>
-          <a href="pde1252/index.html">PDE 1.25.2</a>
-          <a href="pde1500/?mods=WalkSpeed,FastGameSpeed,ClassicFaces">PDE1500</a>
-          <a href="pde/index.html">PDE</a>
-          <a href="pde2019/index.html">PDE2019</a>
-          <a href="pdemar2016/index.html">PDE 1.24.0</a>
-          <a href="pde1221/index.html">PDE 1.22.1</a>
-          <a href="pde1700/index.html?mods=WalkSpeed,FastGameSpeed,ImitationTitan">PDE1700</a>
-          <a href="prodigyde/index.html?mods=WalkSpeed,FastGameSpeed">PDE 1.10.0</a>
-          <a href="pde2015/index.html?mods=WalkSpeed,FastGameSpeed">PDE2015</a>
-          <a href="pde2016/index.html?mods=WalkSpeed,FastGameSpeed">PDE 1.30.0</a>
-          <a href="1-18-2/index.html?mods=WalkSpeed,FastGameSpeed">PDE1812</a>
-          <a href="oldprodigyde/index.html?mods=FastGameSpeed">PDE1.16.5</a>
-          <a href="1-39-0/index.html?mods=FastGameSpeed">1.39.0</a>
-        </div>
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-gradient-to-r from-prodigy-darkBlue via-prodigy-blue to-blue-600 text-white shadow-lg border-b border-blue-400/30 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo & Title -->
+        <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-amber-400 text-slate-900 flex items-center justify-center shadow-md group-hover:scale-105 group-hover:rotate-3 transition-transform">
+            <i data-lucide="sparkles" class="w-6 h-6 stroke-[2.5]"></i>
+          </div>
+          <div>
+            <span class="font-display text-lg sm:text-xl font-bold tracking-wide block leading-tight">
+              Old Prodigy
+            </span>
+            <span class="text-xs text-blue-200 font-medium tracking-wider uppercase block">
+              Prodidows Insider Hub
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-2">
+          <a href="index.html" class="px-3.5 py-2 rounded-xl bg-white/15 text-white font-medium text-sm transition hover:bg-white/25">
+            Home
+          </a>
+
+          <!-- Interactive Versions Dropdown -->
+          <div class="relative" id="navDropdownContainer">
+            <button id="navDropdownBtn" type="button" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition focus:outline-none">
+              <span>Quick Versions</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200" id="navDropdownChevron"></i>
+            </button>
+
+            <!-- Dropdown Menu -->
+            <div id="navDropdownMenu" class="hidden absolute right-0 mt-2 w-72 bg-white rounded-2xl shadow-2xl border border-slate-200 py-2 text-slate-800 z-50 max-h-96 overflow-y-auto">
+              <div class="px-4 py-2 border-b border-slate-100 flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Select Build</span>
+                <span class="text-xs bg-blue-100 text-prodigy-blue font-semibold px-2 py-0.5 rounded-full" id="dropdownCountBadge">16 Builds</span>
+              </div>
+              <div id="dropdownLinksList" class="divide-y divide-slate-50">
+                <!-- Populated dynamically via JS -->
+              </div>
+            </div>
+          </div>
+
+          <a href="mods.html" class="px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition flex items-center gap-1.5">
+            <i data-lucide="wrench" class="w-4 h-4"></i>
+            <span>Mods</span>
+          </a>
+          <a href="prodidows.html" class="px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition flex items-center gap-1.5">
+            <i data-lucide="monitor" class="w-4 h-4"></i>
+            <span>Prodidows</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white transition focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6" id="mobileMenuIcon"></i>
+        </button>
       </div>
-      <a href="mods.html">Mods</a>
-      <a href="prodidows.html">Prodidows</a>
-    </nav>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-prodigy-darkBlue border-t border-blue-400/20 px-4 pt-3 pb-5 space-y-2 shadow-inner">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl bg-white/15 text-white font-semibold">Home</a>
+      <a href="#version-explorer" onclick="closeMobileMenu()" class="block px-4 py-2.5 rounded-xl text-blue-100 hover:bg-white/10 font-medium">Browse All Versions</a>
+      <a href="mods.html" class="block px-4 py-2.5 rounded-xl text-blue-100 hover:bg-white/10 font-medium">Mods Directory</a>
+      <a href="prodidows.html" class="block px-4 py-2.5 rounded-xl text-blue-100 hover:bg-white/10 font-medium">Prodidows OS</a>
+    </div>
   </header>
 
-  <main>
-    <section>
-      <h2>About This Site</h2>
-      <p>This is your gateway to the latest Old Prodigy or Prodidows versions before the public release. Join now to test and experience early builds of the game!</p>
-    </section>
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-prodigy-blue via-blue-700 to-slate-900 text-white pt-12 pb-20 sm:pt-16 sm:pb-24 px-4">
+    <!-- Subtle decorative background circles -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-blue-400/20 blur-3xl rounded-full pointer-events-none"></div>
 
-    <section>
-      <h2>Why Join?</h2>
-      <div class="icon-container">
-        <div class="feature-item">
-            <div class="icon">🎮</div>
-            <p>Get **early access** to upcoming features and game modes.</p>
+    <div class="relative max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-amber-300 text-xs sm:text-sm font-semibold mb-6 backdrop-blur-sm">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Insider Testing Environment Active</span>
+      </div>
+
+      <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-5 drop-shadow-sm">
+        Old Prodigy &amp; Prodidows <span class="text-amber-400">Insider Program</span>
+      </h1>
+
+      <p class="text-blue-100 text-base sm:text-xl max-w-2xl mx-auto mb-8 leading-relaxed">
+        Your portal to early access builds, classic eras, and exclusive mod tests before public release. Step back into nostalgia or test experimental features.
+      </p>
+
+      <!-- Hero CTA Buttons -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <button onclick="pickRandomVersion()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-amber-400 hover:bg-amber-300 active:scale-[0.98] text-slate-900 font-display font-bold text-lg px-7 py-3.5 rounded-2xl shadow-lg shadow-amber-500/25 transition-all cursor-pointer">
+          <i data-lucide="shuffle" class="w-5 h-5 stroke-[2.5]"></i>
+          <span>Pick A Version For Me</span>
+        </button>
+
+        <a href="#version-explorer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold text-base px-7 py-3.5 rounded-2xl backdrop-blur-sm transition-all">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+          <span>Explore All 16 Builds</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 -mt-10 relative z-10 space-y-12 pb-16">
+
+    <!-- Feature Highlights Cards -->
+    <section aria-label="Why Join Insider Program" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl p-6 sm:p-7 shadow-md border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition-all">
+        <div class="w-12 h-12 rounded-2xl bg-blue-100 text-prodigy-blue flex items-center justify-center mb-4">
+          <i data-lucide="gamepad-2" class="w-6 h-6"></i>
         </div>
-        <div class="feature-item">
-            <div class="icon">🔧</div>
-            <p>Be part of the **testing team** and help improve the game with feedback.</p>
+        <h2 class="font-display text-xl font-bold text-slate-900 mb-2">Early Access Builds</h2>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Get <strong class="text-slate-800">early access</strong> to restored classic eras, experimental game modes, and pre-release Prodidows builds.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl p-6 sm:p-7 shadow-md border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition-all">
+        <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4">
+          <i data-lucide="sliders" class="w-6 h-6"></i>
         </div>
-        <div class="feature-item">
-            <div class="icon">💾</div>
-            <p>Save your character progress and enjoy **continuous updates**. (Coming soon!)</p>
+        <h2 class="font-display text-xl font-bold text-slate-900 mb-2">Built-In Mod Testing</h2>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Be part of the <strong class="text-slate-800">testing team</strong> with pre-configured mods like WalkSpeed, FastGameSpeed, ClassicFaces, and ImitationTitan.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl p-6 sm:p-7 shadow-md border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition-all relative overflow-hidden">
+        <span class="absolute top-4 right-4 text-[11px] font-bold uppercase tracking-wider bg-purple-100 text-purple-700 px-2.5 py-1 rounded-full">
+          Coming Soon
+        </span>
+        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4">
+          <i data-lucide="save" class="w-6 h-6"></i>
         </div>
+        <h2 class="font-display text-xl font-bold text-slate-900 mb-2">Cloud Save Sync</h2>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Save your wizard character progress across versions and enjoy <strong class="text-slate-800">continuous updates</strong> seamlessly.
+        </p>
       </div>
     </section>
 
-    <section>
-      <h2>Get Started</h2>
-      <p>Ready to jump into the latest Insider builds? Select a version below or let us pick one for you!</p>
-      <a href="#versions-dropdown-anchor" class="secondary-button">See All Versions</a>
+    <!-- Interactive Version Explorer & Mod Launcher -->
+    <section id="version-explorer" class="bg-white rounded-3xl shadow-md border border-slate-200/80 p-6 sm:p-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 flex items-center gap-2.5">
+            <i data-lucide="rocket" class="w-7 h-7 text-prodigy-blue"></i>
+            <span>Insider Build Explorer</span>
+          </h2>
+          <p class="text-slate-500 text-sm mt-1">
+            Search versions, filter by era or mods, or customize your launch flags before jumping in.
+          </p>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <div class="relative">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input
+              type="text"
+              id="versionSearchInput"
+              placeholder="Search PDE 1.35.2, 2015..."
+              class="w-full sm:w-64 pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-prodigy-blue focus:border-transparent bg-slate-50"
+            />
+          </div>
+
+          <select
+            id="eraFilterSelect"
+            aria-label="Filter versions by category"
+            class="px-4 py-2.5 rounded-xl border border-slate-200 text-sm font-medium text-slate-700 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-prodigy-blue"
+          >
+            <option value="all">All Builds (16)</option>
+            <option value="modded">Pre-Modded Builds</option>
+            <option value="classic">Classic Era (1.10 – 1.39)</option>
+            <option value="modern">Modern / 202X &amp; 1.50+</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Custom Mod Override Bar -->
+      <div class="my-6 p-4 rounded-2xl bg-blue-50/70 border border-blue-100 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="p-2 rounded-xl bg-prodigy-blue text-white shrink-0 mt-0.5 sm:mt-0">
+            <i data-lucide="wand-2" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <span class="text-sm font-bold text-slate-900 block">Custom URL Mod Injector</span>
+            <span class="text-xs text-slate-600">Toggle mods below to automatically append <code class="bg-white px-1.5 py-0.5 rounded border border-blue-200 text-prodigy-blue">?mods=...</code> when launching any build.</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2" id="customModToggles">
+          <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 cursor-pointer hover:border-prodigy-blue select-none transition">
+            <input type="checkbox" value="WalkSpeed" class="mod-checkbox rounded text-prodigy-blue focus:ring-prodigy-blue">
+            <span>WalkSpeed</span>
+          </label>
+          <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 cursor-pointer hover:border-prodigy-blue select-none transition">
+            <input type="checkbox" value="FastGameSpeed" class="mod-checkbox rounded text-prodigy-blue focus:ring-prodigy-blue">
+            <span>FastGameSpeed</span>
+          </label>
+          <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 cursor-pointer hover:border-prodigy-blue select-none transition">
+            <input type="checkbox" value="ClassicFaces" class="mod-checkbox rounded text-prodigy-blue focus:ring-prodigy-blue">
+            <span>ClassicFaces</span>
+          </label>
+          <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 cursor-pointer hover:border-prodigy-blue select-none transition">
+            <input type="checkbox" value="ImitationTitan" class="mod-checkbox rounded text-prodigy-blue focus:ring-prodigy-blue">
+            <span>ImitationTitan</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Versions Grid -->
+      <div id="versionsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="emptySearchState" class="hidden text-center py-12">
+        <div class="w-14 h-14 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+          <i data-lucide="search-x" class="w-7 h-7"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-slate-800">No matching builds found</h3>
+        <p class="text-sm text-slate-500 mt-1">Try clearing your search filter or resetting the era dropdown.</p>
+        <button onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-xl bg-prodigy-blue text-white text-sm font-semibold hover:bg-prodigy-darkBlue transition">
+          Reset Filters
+        </button>
+      </div>
     </section>
 
-    <section>
-      <h2>Feeling Lucky?</h2>
-      <p>Click the button below to randomly jump into one of our active Insider builds.</p>
-      <button class="cta-button" onclick="pickRandomVersion()">Pick A Version For Me</button>
-    </section>
+    <!-- About & Navigation Footer Card -->
+    <section class="bg-gradient-to-r from-slate-800 to-slate-900 rounded-3xl p-6 sm:p-8 text-white shadow-lg flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="space-y-2 text-center md:text-left max-w-xl">
+        <h2 class="font-display text-2xl font-bold text-amber-400">About This Testing Environment</h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+          This hub serves as the gateway to archived Old Prodigy builds and Prodidows releases. Want to return to the main project portal or explore standalone tools?
+        </p>
+      </div>
 
-    <section>
-        <h2>Go Back</h2>
-        <a href="https://ultrathyme42.github.io/OldProdigy/" class="secondary-button">Go back to homepage</a>
+      <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+        <a href="https://ultrathyme42.github.io/OldProdigy/" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-slate-900 font-semibold text-sm hover:bg-slate-100 transition shadow">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>Back to Main Homepage</span>
+        </a>
+        <a href="prodidows.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 font-semibold text-sm transition">
+          <i data-lucide="app-window" class="w-4 h-4"></i>
+          <span>Launch Prodidows</span>
+        </a>
+      </div>
     </section>
 
   </main>
 
-  <footer>
-    <p>Old Prodigy/Prodidows Insider Program | <a href="contact.html">Contact Us</a></p>
-    <p>Note: This is an unreleased testing environment.</p>
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-8 px-4 border-t border-slate-800 mt-auto">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-bold text-white">Old Prodigy / Prodidows Insider Program</span>
+        <span class="hidden sm:inline text-slate-600">•</span>
+        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-0.5 rounded-full">Unreleased Testing Build</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="mods.html" class="hover:text-amber-400 transition">Mods</a>
+        <a href="prodidows.html" class="hover:text-amber-400 transition">Prodidows</a>
+        <a href="contact.html" class="hover:text-amber-400 transition">Contact Us</a>
+      </div>
+    </div>
   </footer>
 
-  <!-- Custom Modal HTML -->
-  <div id="comingSoonModal" class="modal-overlay">
-      <div class="modal-content">
-          <h3 id="modalVersionTitle"></h3>
-          <p>This version is currently in heavy development and not yet available for Insider testing. Check back soon for updates!</p>
-          <button class="modal-close-btn" onclick="closeComingSoon()">Got It!</button>
+  <!-- Custom Coming Soon / Launch Preview Modal -->
+  <div id="comingSoonModal" class="fixed inset-0 bg-slate-950/75 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 sm:p-8 text-center border border-slate-100 transform transition-all">
+      <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mx-auto mb-4">
+        <i data-lucide="construction" class="w-7 h-7"></i>
       </div>
+      <h3 id="modalVersionTitle" class="font-display text-2xl font-bold text-slate-900 mb-2">Version Notice</h3>
+      <p id="modalVersionBody" class="text-slate-600 text-sm leading-relaxed mb-6">
+        This version is currently in heavy development and not yet available for Insider testing. Check back soon for updates!
+      </p>
+      <button onclick="closeComingSoon()" class="w-full py-3 rounded-xl bg-prodigy-blue hover:bg-prodigy-darkBlue text-white font-semibold transition cursor-pointer">
+        Got It!
+      </button>
+    </div>
   </div>
 
-<script>
-  function pickRandomVersion() {
-    const versions = [
-      "pde1.51.0/index.html",
-      "pde1252/index.html",
-      "pde1500/?mods=WalkSpeed,FastGameSpeed,ClassicFaces",
-      "1-18-2/?mods=WalkSpeed,FastGameSpeed,ClassicFaces",
-      "pde/index.html",
-      "pde1700/index.html?mods=WalkSpeed,FastGameSpeed,ImitationTitan",
-      "pde2015/index.html?mods=WalkSpeed,FastGameSpeed"
-    ];
-    const random = versions[Math.floor(Math.random() * versions.length)];
-    window.location.href = random;
-  }
+  <!-- Toast Notification for Random Pick / Launch -->
+  <div id="launchToast" class="fixed bottom-5 right-5 bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 transform translate-y-24 opacity-0 transition-all duration-300 z-50">
+    <div class="w-8 h-8 rounded-xl bg-amber-400 text-slate-900 flex items-center justify-center shrink-0">
+      <i data-lucide="rocket" class="w-4 h-4"></i>
+    </div>
+    <div>
+      <p class="text-xs text-slate-400 font-medium">Launching Build...</p>
+      <p id="toastVersionName" class="text-sm font-bold text-white">PDE 1.51.0</p>
+    </div>
+  </div>
 
-  // Function to show the custom "Coming Soon" modal
-  function showComingSoon(versionName) {
-      document.getElementById('modalVersionTitle').textContent = versionName + ' - Coming Soon!';
-      document.getElementById('comingSoonModal').style.display = 'flex';
-  }
-
-  // Function to close the custom "Coming Soon" modal
-  function closeComingSoon() {
-      document.getElementById('comingSoonModal').style.display = 'none';
-  }
-
-  // Anchor to help direct users to the dropdown when clicking the 'See All Versions' button
-  document.querySelector('a[href="#versions-dropdown-anchor"]').addEventListener('click', function(e) {
-    e.preventDefault();
-    const dropdownButton = document.querySelector('.dropdown .dropbtn');
-    if (dropdownButton) {
-        dropdownButton.focus(); // Focus the button to potentially trigger the dropdown
-        // Optionally add a visual cue that the dropdown is open
-    }
-  });
-
-  // Close modal when clicking outside of it
-  document.getElementById('comingSoonModal').addEventListener('click', function(e) {
-      if (e.target === this) {
-          closeComingSoon();
+  <script>
+    // Complete structured dataset of all builds from your original portal
+    const insiderBuilds = [
+      {
+        name: "PDE 1.35.2",
+        url: "pde1352/?mods=WalkSpeed,FastGameSpeed,ClassicFaces",
+        basePath: "pde1352/",
+        era: "classic",
+        tag: "Classic Era",
+        defaultMods: ["WalkSpeed", "FastGameSpeed", "ClassicFaces"],
+        featuredRandom: false
+      },
+      {
+        name: "PDE 1.51.0",
+        url: "pde1.51.0/index.html",
+        basePath: "pde1.51.0/index.html",
+        era: "modern",
+        tag: "1.50+ Build",
+        defaultMods: [],
+        featuredRandom: true
+      },
+      {
+        name: "PDE 202X",
+        url: "pde202X/index.html",
+        basePath: "pde202X/index.html",
+        era: "modern",
+        tag: "Modern Era",
+        defaultMods: [],
+        featuredRandom: false
+      },
+      {
+        name: "PDE 1.25.2",
+        url: "pde1252/index.html",
+        basePath: "pde1252/index.html",
+        era: "classic",
+        tag: "Classic Era",
+        defaultMods: [],
+        featuredRandom: true
+      },
+      {
+        name: "PDE1500",
+        url: "pde1500/?mods=WalkSpeed,FastGameSpeed,ClassicFaces",
+        basePath: "pde1500/",
+        era: "modern",
+        tag: "1.50+ Build",
+        defaultMods: ["WalkSpeed", "FastGameSpeed", "ClassicFaces"],
+        featuredRandom: true
+      },
+      {
+        name: "PDE",
+        url: "pde/index.html",
+        basePath: "pde/index.html",
+        era: "classic",
+        tag: "Core Build",
+        defaultMods: [],
+        featuredRandom: true
+      },
+      {
+        name: "PDE2019",
+        url: "pde2019/index.html",
+        basePath: "pde2019/index.html",
+        era: "modern",
+        tag: "2019 Era",
+        defaultMods: [],
+        featuredRandom: false
+      },
+      {
+        name: "PDE 1.24.0",
+        url: "pdemar2016/index.html",
+        basePath: "pdemar2016/index.html",
+        era: "classic",
+        tag: "Mar 2016",
+        defaultMods: [],
+        featuredRandom: false
+      },
+      {
+        name: "PDE 1.22.1",
+        url: "pde1221/index.html",
+        basePath: "pde1221/index.html",
+        era: "classic",
+        tag: "Classic Era",
+        defaultMods: [],
+        featuredRandom: false
+      },
+      {
+        name: "PDE1700",
+        url: "pde1700/index.html?mods=WalkSpeed,FastGameSpeed,ImitationTitan",
+        basePath: "pde1700/index.html",
+        era: "modern",
+        tag: "Titan Build",
+        defaultMods: ["WalkSpeed", "FastGameSpeed", "ImitationTitan"],
+        featuredRandom: true
+      },
+      {
+        name: "PDE 1.10.0",
+        url: "prodigyde/index.html?mods=WalkSpeed,FastGameSpeed",
+        basePath: "prodigyde/index.html",
+        era: "classic",
+        tag: "Early Classic",
+        defaultMods: ["WalkSpeed", "FastGameSpeed"],
+        featuredRandom: false
+      },
+      {
+        name: "PDE2015",
+        url: "pde2015/index.html?mods=WalkSpeed,FastGameSpeed",
+        basePath: "pde2015/index.html",
+        era: "classic",
+        tag: "2015 Era",
+        defaultMods: ["WalkSpeed", "FastGameSpeed"],
+        featuredRandom: true
+      },
+      {
+        name: "PDE 1.30.0",
+        url: "pde2016/index.html?mods=WalkSpeed,FastGameSpeed",
+        basePath: "pde2016/index.html",
+        era: "classic",
+        tag: "2016 Era",
+        defaultMods: ["WalkSpeed", "FastGameSpeed"],
+        featuredRandom: false
+      },
+      {
+        name: "PDE1812",
+        url: "1-18-2/index.html?mods=WalkSpeed,FastGameSpeed",
+        basePath: "1-18-2/index.html",
+        era: "classic",
+        tag: "1.18.2 Build",
+        defaultMods: ["WalkSpeed", "FastGameSpeed"],
+        featuredRandom: true
+      },
+      {
+        name: "PDE1.16.5",
+        url: "oldprodigyde/index.html?mods=FastGameSpeed",
+        basePath: "oldprodigyde/index.html",
+        era: "classic",
+        tag: "1.16.5 Build",
+        defaultMods: ["FastGameSpeed"],
+        featuredRandom: false
+      },
+      {
+        name: "1.39.0",
+        url: "1-39-0/index.html?mods=FastGameSpeed",
+        basePath: "1-39-0/index.html",
+        era: "classic",
+        tag: "1.39 Era",
+        defaultMods: ["FastGameSpeed"],
+        featuredRandom: false
       }
-  });
-</script>
+    ];
 
+    // Helper: Get currently checked custom override mods
+    function getSelectedCustomMods() {
+      const checkboxes = document.querySelectorAll('.mod-checkbox:checked');
+      return Array.from(checkboxes).map(cb => cb.value);
+    }
+
+    // Helper: Compute final URL taking custom mod overrides into account
+    function computeBuildUrl(build) {
+      const customMods = getSelectedCustomMods();
+      if (customMods.length > 0) {
+        return `${build.basePath}?mods=${customMods.join(',')}`;
+      }
+      return build.url;
+    }
+
+    // Render Navbar Dropdown Items
+    function renderDropdown() {
+      const list = document.getElementById('dropdownLinksList');
+      list.innerHTML = insiderBuilds.map(build => `
+        <a href="${build.url}" class="flex items-center justify-between px-4 py-2.5 text-sm hover:bg-blue-50 hover:text-prodigy-blue transition group">
+          <span class="font-semibold">${build.name}</span>
+          <span class="text-[11px] px-2 py-0.5 rounded-md bg-slate-100 text-slate-500 group-hover:bg-blue-100 group-hover:text-prodigy-blue">
+            ${build.tag}
+          </span>
+        </a>
+      `).join('');
+    }
+
+    // Render Main Explorer Grid
+    function renderVersionsGrid() {
+      const grid = document.getElementById('versionsGrid');
+      const emptyState = document.getElementById('emptySearchState');
+      const searchQuery = document.getElementById('versionSearchInput').value.toLowerCase().trim();
+      const eraFilter = document.getElementById('eraFilterSelect').value;
+      const customMods = getSelectedCustomMods();
+
+      const filtered = insiderBuilds.filter(build => {
+        const matchesSearch =
+          build.name.toLowerCase().includes(searchQuery) ||
+          build.tag.toLowerCase().includes(searchQuery) ||
+          build.defaultMods.some(m => m.toLowerCase().includes(searchQuery));
+
+        if (!matchesSearch) return false;
+
+        if (eraFilter === 'modded') return build.defaultMods.length > 0;
+        if (eraFilter === 'classic') return build.era === 'classic';
+        if (eraFilter === 'modern') return build.era === 'modern';
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      grid.innerHTML = filtered.map(build => {
+        const finalUrl = computeBuildUrl(build);
+        const activeMods = customMods.length > 0 ? customMods : build.defaultMods;
+        const isOverridden = customMods.length > 0;
+
+        const modBadges = activeMods.length > 0
+          ? activeMods.map(mod => `
+              <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-medium ${isOverridden ? 'bg-amber-100 text-amber-800' : 'bg-blue-50 text-prodigy-blue'}">
+                ${mod}
+              </span>
+            `).join('')
+          : `<span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 text-slate-500">Vanilla / No Preset Mods</span>`;
+
+        return `
+          <div class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/50 hover:bg-white p-5 hover:shadow-lg hover:border-prodigy-blue/40 transition-all">
+            <div>
+              <div class="flex items-start justify-between gap-2 mb-3">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-0.5">${build.tag}</span>
+                  <h3 class="font-display text-xl font-bold text-slate-900 group-hover:text-prodigy-blue transition-colors">
+                    ${build.name}
+                  </h3>
+                </div>
+                ${build.featuredRandom ? `
+                  <span title="Included in Randomizer Pool" class="p-1.5 rounded-lg bg-amber-100 text-amber-600">
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                  </span>
+                ` : ''}
+              </div>
+
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                ${modBadges}
+              </div>
+            </div>
+
+            <a
+              href="${finalUrl}"
+              onclick="showLaunchToast('${build.name}')"
+              class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-prodigy-blue hover:bg-prodigy-darkBlue text-white font-semibold text-sm transition shadow-sm"
+            >
+              <span>Launch Build</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        `;
+      }).join('');
+
+      // Re-initialize Lucide icons for newly injected HTML
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    // Random Version Picker (preserves your curated randomizer pool + respects custom mod toggles)
+    function pickRandomVersion() {
+      const randomPool = insiderBuilds.filter(b => b.featuredRandom);
+      const selected = randomPool[Math.floor(Math.random() * randomPool.length)];
+      const targetUrl = computeBuildUrl(selected);
+
+      showLaunchToast(selected.name);
+      setTimeout(() => {
+        window.location.href = targetUrl;
+      }, 450);
+    }
+
+    // Visual Toast feedback before navigating
+    function showLaunchToast(versionName) {
+      const toast = document.getElementById('launchToast');
+      document.getElementById('toastVersionName').textContent = versionName;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+    }
+
+    // Reset Search & Era Filters
+    function resetFilters() {
+      document.getElementById('versionSearchInput').value = '';
+      document.getElementById('eraFilterSelect').value = 'all';
+      renderVersionsGrid();
+    }
+
+    // Modal Functions (preserved for your future Coming Soon versions)
+    function showComingSoon(versionName) {
+      document.getElementById('modalVersionTitle').textContent = `${versionName} - Coming Soon!`;
+      const modal = document.getElementById('comingSoonModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeComingSoon() {
+      const modal = document.getElementById('comingSoonModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Dropdown Toggle Logic (Click & Accessible)
+    const navDropdownBtn = document.getElementById('navDropdownBtn');
+    const navDropdownMenu = document.getElementById('navDropdownMenu');
+    const navDropdownChevron = document.getElementById('navDropdownChevron');
+
+    navDropdownBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isHidden = navDropdownMenu.classList.contains('hidden');
+      navDropdownMenu.classList.toggle('hidden', !isHidden);
+      navDropdownChevron.classList.toggle('rotate-180', isHidden);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!document.getElementById('navDropdownContainer').contains(e.target)) {
+        navDropdownMenu.classList.add('hidden');
+        navDropdownChevron.classList.remove('rotate-180');
+      }
+    });
+
+    // Mobile Menu Toggle Logic
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+    }
+
+    // Close modal on outside click or Escape key
+    document.getElementById('comingSoonModal').addEventListener('click', function(e) {
+      if (e.target === this) closeComingSoon();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeComingSoon();
+        navDropdownMenu.classList.add('hidden');
+        navDropdownChevron.classList.remove('rotate-180');
+      }
+    });
+
+    // Attach filter & mod checkbox listeners
+    document.getElementById('versionSearchInput').addEventListener('input', renderVersionsGrid);
+    document.getElementById('eraFilterSelect').addEventListener('change', renderVersionsGrid);
+    document.querySelectorAll('.mod-checkbox').forEach(cb => {
+      cb.addEventListener('change', renderVersionsGrid);
+    });
+
+    // Initialize Page
+    window.addEventListener('DOMContentLoaded', () => {
+      renderDropdown();
+      renderVersionsGrid();
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    });
+  </script>
 </body>
 </html>
