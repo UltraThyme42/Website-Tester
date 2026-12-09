@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 - Lost in the Academy | Old Prodigy / Prodidows Insider</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts (Fredoka for playful game-like headers, Inter for clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Load Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Fredoka', 'BrianneTod', 'Pipe Dream', 'cursive', 'sans-serif'],
+          },
+          colors: {
+            prodigy: {
+              blue: '#0066cc',
+              darkBlue: '#004080',
+              gold: '#ffaa00',
+              goldHover: '#e69500',
+              sky: '#e6f2ff',
+              slate: '#0f172a'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-prodigy-gold selection:text-slate-900 flex flex-col min-h-screen">
+
+  <!-- Top Navigation Bar (Consistent with index.html) -->
+  <header class="sticky top-0 z-40 bg-gradient-to-r from-prodigy-darkBlue via-prodigy-blue to-blue-600 text-white shadow-lg border-b border-blue-400/30 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo & Title -->
+        <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-amber-400 text-slate-900 flex items-center justify-center shadow-md group-hover:scale-105 group-hover:rotate-3 transition-transform">
+            <i data-lucide="sparkles" class="w-6 h-6 stroke-[2.5]"></i>
+          </div>
+          <div>
+            <span class="font-display text-lg sm:text-xl font-bold tracking-wide block leading-tight">
+              Old Prodigy
+            </span>
+            <span class="text-xs text-blue-200 font-medium tracking-wider uppercase block">
+              Prodidows Insider Hub
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-2">
+          <a href="index.html" class="px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition flex items-center gap-1.5">
+            <i data-lucide="home" class="w-4 h-4"></i>
+            <span>Home</span>
+          </a>
+          <a href="mods.html" class="px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition flex items-center gap-1.5">
+            <i data-lucide="wrench" class="w-4 h-4"></i>
+            <span>Mods</span>
+          </a>
+          <a href="prodidows.html" class="px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition flex items-center gap-1.5">
+            <i data-lucide="monitor" class="w-4 h-4"></i>
+            <span>Prodidows</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Home Button -->
+        <a href="index.html" class="md:hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-sm font-semibold transition">
+          <i data-lucide="home" class="w-4 h-4"></i>
+          <span>Home</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main 404 Content -->
+  <main class="flex-grow flex items-center justify-center px-4 py-12 sm:py-16 relative overflow-hidden">
+    <!-- Subtle ambient glow -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-blue-500/10 blur-3xl rounded-full pointer-events-none"></div>
+
+    <div class="max-w-2xl w-full relative z-10">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 p-7 sm:p-10 text-center">
+
+        <!-- Status Pill -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100 border border-amber-200 text-amber-800 text-xs font-bold uppercase tracking-wider mb-6">
+          <i data-lucide="compass" class="w-4 h-4 text-amber-600"></i>
+          <span>Error 404 • Astral Rift Detected</span>
+        </div>
+
+        <!-- Giant Styled 404 Display -->
+        <div class="relative inline-block mb-3">
+          <h1 class="font-display text-7xl sm:text-8xl font-bold tracking-tight bg-gradient-to-br from-prodigy-blue via-blue-600 to-indigo-700 bg-clip-text text-transparent select-none">
+            404
+          </h1>
+          <div class="w-11 h-11 rounded-2xl bg-amber-400 text-slate-900 flex items-center justify-center shadow-lg -rotate-12 absolute -top-2 -right-7 border-2 border-white">
+            <i data-lucide="wand-2" class="w-5 h-5 stroke-[2.5]"></i>
+          </div>
+        </div>
+
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 mb-3">
+          This Build Vanished Into Thin Air!
+        </h2>
+
+        <p class="text-slate-600 text-sm sm:text-base max-w-lg mx-auto leading-relaxed mb-4">
+          The Insider version, mod page, or portal path you tried to visit doesn't exist or may have been moved during an update.
+        </p>
+
+        <!-- Dynamic Requested Path Box -->
+        <div id="requestedPathBox" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-100 border border-slate-200 text-xs text-slate-600 font-mono mb-8 max-w-full overflow-x-auto">
+          <i data-lucide="link-2-off" class="w-3.5 h-3.5 text-rose-500 shrink-0"></i>
+          <span id="requestedPathText" class="truncate">/unknown-path</span>
+        </div>
+
+        <!-- Primary Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-8">
+          <a href="index.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-prodigy-blue hover:bg-prodigy-darkBlue text-white font-semibold text-sm sm:text-base px-6 py-3.5 rounded-2xl shadow-md shadow-blue-600/20 transition-all">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            <span>Return to Insider Hub</span>
+          </a>
+
+          <button onclick="pickRandomVersion()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 active:scale-[0.98] text-slate-900 font-display font-bold text-sm sm:text-base px-6 py-3.5 rounded-2xl shadow-md shadow-amber-500/20 transition-all cursor-pointer">
+            <i data-lucide="shuffle" class="w-4 h-4 stroke-[2.5]"></i>
+            <span>Teleport to Random Build</span>
+          </button>
+        </div>
+
+        <!-- Quick Build Jump Search -->
+        <div class="pt-6 border-t border-slate-100 text-left">
+          <label for="quickJumpInput" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5 text-center sm:text-left">
+            Looking for a specific Insider build? Jump right in:
+          </label>
+          <div class="relative">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input
+              type="text"
+              id="quickJumpInput"
+              placeholder="Type a version (e.g., PDE 1.35.2, 2015, 1.51.0)..."
+              class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:outline-none focus:ring-2 focus:ring-prodigy-blue focus:bg-white transition"
+            />
+          </div>
+
+          <!-- Filtered Quick Links -->
+          <div id="quickJumpResults" class="mt-3 flex flex-wrap gap-2 justify-center sm:justify-start">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-6 px-4 border-t border-slate-800 mt-auto">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-bold text-white">Old Prodigy / Prodidows Insider Program</span>
+        <span class="hidden sm:inline text-slate-600">•</span>
+        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-0.5 rounded-full">404 Recovery Portal</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-amber-400 transition">Home</a>
+        <a href="mods.html" class="hover:text-amber-400 transition">Mods</a>
+        <a href="prodidows.html" class="hover:text-amber-400 transition">Prodidows</a>
+        <a href="contact.html" class="hover:text-amber-400 transition">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Launch Toast -->
+  <div id="launchToast" class="fixed bottom-5 right-5 bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 transform translate-y-24 opacity-0 transition-all duration-300 z-50">
+    <div class="w-8 h-8 rounded-xl bg-amber-400 text-slate-900 flex items-center justify-center shrink-0">
+      <i data-lucide="rocket" class="w-4 h-4"></i>
+    </div>
+    <div>
+      <p class="text-xs text-slate-400 font-medium">Teleporting to Build...</p>
+      <p id="toastVersionName" class="text-sm font-bold text-white">PDE 1.51.0</p>
+    </div>
+  </div>
+
+  <script>
+    // Active Insider Builds directory for quick 404 recovery
+    const insiderBuilds = [
+      { name: "PDE 1.35.2", url: "pde1352/?mods=WalkSpeed,FastGameSpeed,ClassicFaces", featured: false },
+      { name: "PDE 1.51.0", url: "pde1.51.0/index.html", featured: true },
+      { name: "PDE 202X", url: "pde202X/index.html", featured: false },
+      { name: "PDE 1.25.2", url: "pde1252/index.html", featured: true },
+      { name: "PDE1500", url: "pde1500/?mods=WalkSpeed,FastGameSpeed,ClassicFaces", featured: true },
+      { name: "PDE", url: "pde/index.html", featured: true },
+      { name: "PDE2019", url: "pde2019/index.html", featured: false },
+      { name: "PDE 1.24.0", url: "pdemar2016/index.html", featured: false },
+      { name: "PDE 1.22.1", url: "pde1221/index.html", featured: false },
+      { name: "PDE1700", url: "pde1700/index.html?mods=WalkSpeed,FastGameSpeed,ImitationTitan", featured: true },
+      { name: "PDE 1.10.0", url: "prodigyde/index.html?mods=WalkSpeed,FastGameSpeed", featured: false },
+      { name: "PDE2015", url: "pde2015/index.html?mods=WalkSpeed,FastGameSpeed", featured: true },
+      { name: "PDE 1.30.0", url: "pde2016/index.html?mods=WalkSpeed,FastGameSpeed", featured: false },
+      { name: "PDE1812", url: "1-18-2/index.html?mods=WalkSpeed,FastGameSpeed", featured: true },
+      { name: "PDE1.16.5", url: "oldprodigyde/index.html?mods=FastGameSpeed", featured: false },
+      { name: "1.39.0", url: "1-39-0/index.html?mods=FastGameSpeed", featured: false }
+    ];
+
+    // Display the broken path the user attempted to visit
+    function displayAttemptedPath() {
+      const pathElement = document.getElementById('requestedPathText');
+      const currentPath = window.location.pathname + window.location.search;
+      if (currentPath && currentPath !== '/') {
+        pathElement.textContent = currentPath;
+      } else {
+        pathElement.textContent = '/missing-insider-build';
+      }
+    }
+
+    // Render quick-jump build chips
+    function renderQuickJump(filter = '') {
+      const container = document.getElementById('quickJumpResults');
+      const query = filter.toLowerCase().trim();
+
+      const matches = query
+        ? insiderBuilds.filter(b => b.name.toLowerCase().includes(query) || b.url.toLowerCase().includes(query))
+        : insiderBuilds.slice(0, 6);
+
+      if (matches.length === 0) {
+        container.innerHTML = `<span class="text-xs text-slate-400 py-1">No matching builds found. Try another version number.</span>`;
+        return;
+      }
+
+      container.innerHTML = matches.map(build => `
+        <a
+          href="${build.url}"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-prodigy-blue text-slate-700 hover:text-white text-xs font-semibold transition"
+        >
+          <span>${build.name}</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+      `).join('');
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    // Teleport to a random featured build
+    function pickRandomVersion() {
+      const pool = insiderBuilds.filter(b => b.featured);
+      const selected = pool[Math.floor(Math.random() * pool.length)];
+
+      const toast = document.getElementById('launchToast');
+      document.getElementById('toastVersionName').textContent = selected.name;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+
+      setTimeout(() => {
+        window.location.href = selected.url;
+      }, 450);
+    }
+
+    document.getElementById('quickJumpInput').addEventListener('input', (e) => {
+      renderQuickJump(e.target.value);
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      displayAttemptedPath();
+      renderQuickJump();
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
