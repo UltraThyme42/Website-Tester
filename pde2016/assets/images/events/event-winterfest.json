@@ -120,6 +120,14 @@
 			"sourceSize": { "w": 46, "h": 54 },
 			"pivot": { "x": 0.5, "y": 0.5 }
 		},
+		"present2": {
+			"frame": { "x": 14, "y": 1259, "w": 52, "h": 56 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 56 },
+			"sourceSize": { "w": 52, "h": 56 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
 		"event-sign-16": {
 			"frame": { "x": 2, "y": 2, "w": 76, "h": 99 },
 			"rotated": false,
@@ -207,6 +215,38 @@
 			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 110 },
 			"sourceSize": { "w": 76, "h": 110 },
 			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"store": {
+			"frame": { "x": 2, "y": 1317, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"store-t": {
+			"frame": { "x": 2, "y": 1421, "w": 76, "h": 48 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 48 },
+			"sourceSize": { "w": 76, "h": 48 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"store-tr": {
+			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"store-tb": {
+			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
 		}
 	},
 	"meta": {
@@ -214,7 +254,7 @@
 		"version": "1.0",
 		"image": "event-winterfest.png",
 		"format": "RGBA8888",
-		"size": { "w": 80, "h": 1259 },
+		"size": { "w": 80, "h": 1575 },
 		"scale": "1",
 		"smartupdate": "$TexturePacker:SmartUpdate:b004be0b3de1ef1f7dc06961d1a60f5a:8f294e8a5b979a1068707e4cec13c13f:0387e83ed53cbe287e3a8afc86ce6317$"
 	}
