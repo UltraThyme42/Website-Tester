@@ -247,6 +247,54 @@
 			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
 			"sourceSize": { "w": 76, "h": 102 },
 			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"reindeer2": {
+			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"snowman1": {
+			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"stockings3": {
+			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"stockings4": {
+			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"snowman2": {
+			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
+		},
+		"snowman3": {
+			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
+			"sourceSize": { "w": 76, "h": 102 },
+			"pivot": { "x": 0.5, "y": 0.5 }
 		}
 	},
 	"meta": {
