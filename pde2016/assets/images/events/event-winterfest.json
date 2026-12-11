@@ -1,261 +1,161 @@
+{"frames": {
+
+"candycanepole1.png":
 {
-	"frames": {
-		"event-sign-1": {
-			"frame": { "x": 2, "y": 2, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-2": {
-			"frame": { "x": 2, "y": 2, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-3": {
-			"frame": { "x": 2, "y": 204, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-4": {
-			"frame": { "x": 2, "y": 204, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-5": {
-			"frame": { "x": 2, "y": 2, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-6": {
-			"frame": { "x": 2, "y": 2, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-7": {
-			"frame": { "x": 2, "y": 305, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-8": {
-			"frame": { "x": 2, "y": 305, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-9": {
-			"frame": { "x": 2, "y": 103, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-10": {
-			"frame": { "x": 2, "y": 103, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-11": {
-			"frame": { "x": 2, "y": 406, "w": 76, "h": 98 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 1, "y": 1, "w": 76, "h": 98 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-12": {
-			"frame": { "x": 2, "y": 406, "w": 76, "h": 98 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 0, "y": 2, "w": 76, "h": 98 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-13": {
-			"frame": { "x": 2, "y": 2, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 5, "y": 0, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-14": {
-			"frame": { "x": 2, "y": 2, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 9, "y": 1, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"present": {
-			"frame": { "x": 17, "y": 1203, "w": 46, "h": 54 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 46, "h": 54 },
-			"sourceSize": { "w": 46, "h": 54 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"present2": {
-			"frame": { "x": 14, "y": 1259, "w": 52, "h": 56 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 52, "h": 56 },
-			"sourceSize": { "w": 52, "h": 56 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"event-sign-16": {
-			"frame": { "x": 2, "y": 2, "w": 76, "h": 99 },
-			"rotated": false,
-			"trimmed": true,
-			"spriteSourceSize": { "x": 9, "y": 1, "w": 76, "h": 99 },
-			"sourceSize": { "w": 86, "h": 99 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"snowpile1": {
-			"frame": { "x": 2, "y": 507, "w": 76, "h": 40 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 40 },
-			"sourceSize": { "w": 76, "h": 40 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"snowpile2": {
-			"frame": { "x": 2, "y": 549, "w": 76, "h": 50 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 50 },
-			"sourceSize": { "w": 76, "h": 50 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"snowpile3": {
-			"frame": { "x": 2, "y": 601, "w": 76, "h": 60 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 60 },
-			"sourceSize": { "w": 76, "h": 60 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"wreath1": {
-			"frame": { "x": 2, "y": 663, "w": 64, "h": 64 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 64, "h": 64 },
-			"sourceSize": { "w": 64, "h": 64 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"candycanepole1": {
-			"frame": { "x": 2, "y": 729, "w": 48, "h": 96 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 48, "h": 96 },
-			"sourceSize": { "w": 48, "h": 96 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"candycanepole2": {
-			"frame": { "x": 2, "y": 729, "w": 48, "h": 96 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 48, "h": 96 },
-			"sourceSize": { "w": 48, "h": 96 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"candycanepole3": {
-			"frame": { "x": 2, "y": 827, "w": 76, "h": 84 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 84 },
-			"sourceSize": { "w": 76, "h": 84 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"sleigh": {
-			"frame": { "x": 2, "y": 913, "w": 76, "h": 64 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 64 },
-			"sourceSize": { "w": 76, "h": 64 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"winterfesttree-base": {
-			"frame": { "x": 2, "y": 979, "w": 76, "h": 110 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 110 },
-			"sourceSize": { "w": 76, "h": 110 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"winterfesttree-lights1": {
-			"frame": { "x": 2, "y": 1091, "w": 76, "h": 110 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 110 },
-			"sourceSize": { "w": 76, "h": 110 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"store": {
-			"frame": { "x": 2, "y": 1317, "w": 76, "h": 102 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
-			"sourceSize": { "w": 76, "h": 102 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"store-t": {
-			"frame": { "x": 2, "y": 1421, "w": 76, "h": 48 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 48 },
-			"sourceSize": { "w": 76, "h": 48 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"store-tr": {
-			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
-			"sourceSize": { "w": 76, "h": 102 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		},
-		"store-tb": {
-			"frame": { "x": 2, "y": 1471, "w": 76, "h": 102 },
-			"rotated": false,
-			"trimmed": false,
-			"spriteSourceSize": { "x": 0, "y": 0, "w": 76, "h": 102 },
-			"sourceSize": { "w": 76, "h": 102 },
-			"pivot": { "x": 0.5, "y": 0.5 }
-		}
-	},
-	"meta": {
-		"app": "Gemini",
-		"version": "1.0",
-		"image": "event-winterfest.png",
-		"format": "RGBA8888",
-		"size": { "w": 80, "h": 1575 },
-		"scale": "1",
-		"smartupdate": "$TexturePacker:SmartUpdate:b004be0b3de1ef1f7dc06961d1a60f5a:8f294e8a5b979a1068707e4cec13c13f:0387e83ed53cbe287e3a8afc86ce6317$"
-	}
+	"frame": {"x":103,"y":435,"w":23,"h":52},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":52},
+	"sourceSize": {"w":23,"h":52}
+},
+"candycanepole2.png":
+{
+	"frame": {"x":72,"y":335,"w":52,"h":43},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":52,"h":43},
+	"sourceSize": {"w":52,"h":43}
+},
+"event-sign-1.png":
+{
+	"frame": {"x":1,"y":194,"w":91,"h":69},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":69},
+	"sourceSize": {"w":91,"h":69}
+},
+"event-sign-2.png":
+{
+	"frame": {"x":1,"y":287,"w":91,"h":69},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":69},
+	"sourceSize": {"w":91,"h":69}
+},
+"event-sign-3.png":
+{
+	"frame": {"x":1,"y":101,"w":91,"h":76},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":76},
+	"sourceSize": {"w":91,"h":76}
+},
+"event-sign-4.png":
+{
+	"frame": {"x":79,"y":101,"w":91,"h":41},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":41},
+	"sourceSize": {"w":91,"h":41}
+},
+"event-sign-5.png":
+{
+	"frame": {"x":1,"y":380,"w":91,"h":63},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":91,"h":63},
+	"sourceSize": {"w":91,"h":63}
+},
+"present.png":
+{
+	"frame": {"x":86,"y":51,"w":36,"h":35},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":36,"h":35},
+	"sourceSize": {"w":36,"h":35}
+},
+"present2.png":
+{
+	"frame": {"x":1,"y":555,"w":47,"h":34},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":47,"h":34},
+	"sourceSize": {"w":47,"h":34}
+},
+"sleigh.png":
+{
+	"frame": {"x":72,"y":253,"w":80,"h":48},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":80,"h":48},
+	"sourceSize": {"w":80,"h":48}
+},
+"snowpile1.png":
+{
+	"frame": {"x":103,"y":489,"w":58,"h":18},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":18},
+	"sourceSize": {"w":58,"h":18}
+},
+"snowpile2.png":
+{
+	"frame": {"x":50,"y":555,"w":75,"h":27},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":75,"h":27},
+	"sourceSize": {"w":75,"h":27}
+},
+"snowpile3.png":
+{
+	"frame": {"x":70,"y":435,"w":92,"h":31},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":92,"h":31},
+	"sourceSize": {"w":92,"h":31}
+},
+"store-t.png":
+{
+	"frame": {"x":1,"y":1,"w":83,"h":98},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":83,"h":98},
+	"sourceSize": {"w":83,"h":98}
+},
+"store.png":
+{
+	"frame": {"x":1,"y":473,"w":80,"h":67},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":80,"h":67},
+	"sourceSize": {"w":80,"h":67}
+},
+"winterfesttree-base.png":
+{
+	"frame": {"x":72,"y":194,"w":57,"h":54},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":57,"h":54},
+	"sourceSize": {"w":57,"h":54}
+},
+"winterfesttree-lights1.png":
+{
+	"frame": {"x":66,"y":380,"w":58,"h":53},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":53},
+	"sourceSize": {"w":58,"h":53}
+},
+"wreath1.png":
+{
+	"frame": {"x":86,"y":1,"w":48,"h":40},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":48,"h":40},
+	"sourceSize": {"w":48,"h":40}
+}},
+"animations": {
+	"candycanepole": ["candycanepole1.png","candycanepole2.png"],
+	"event-sign": ["event-sign-1.png","event-sign-2.png","event-sign-3.png","event-sign-4.png","event-sign-5.png"],
+	"snowpile": ["snowpile1.png","snowpile2.png","snowpile3.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "spritesheet.png",
+	"format": "RGBA8888",
+	"size": {"w":127,"h":590},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:f41157f71f3aea5320a79089ab713487:f63eb1b5921f38260c070c362545e318:729adc6043343cfda41c447ce8f464d6$"
+}
 }
