@@ -8,7 +8,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "face_1":
 {
 	"frame": {"x":2,"y":2,"w":196,"h":180},
@@ -17,7 +17,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "face_2":
 {
 	"frame": {"x":2,"y":2,"w":196,"h":180},
@@ -26,7 +26,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "face_3":
 {
 	"frame": {"x":2,"y":2,"w":196,"h":180},
@@ -35,7 +35,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "face_4":
 {
 	"frame": {"x":2,"y":2,"w":196,"h":180},
@@ -44,7 +44,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}}
+}
 "meta": {
 	"app": "http://www.codeandweb.com/texturepacker",
 	"version": "1.0",
