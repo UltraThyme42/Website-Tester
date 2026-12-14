@@ -3478,7 +3478,7 @@
 {
 	"frame": {"x":593,"y":294,"w":70,"h":70},
 	"rotated": false,
-	"trimmed": false,
+	"trimmed": true,
 	"spriteSourceSize": {"x":5,"y":5,"w":70,"h":70},
 	"sourceSize": {"w":80,"h":80},
 	"pivot": {"x":0.5,"y":0.5}
