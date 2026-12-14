@@ -3479,8 +3479,8 @@
 	"frame": {"x":593,"y":294,"w":70,"h":70},
 	"rotated": false,
 	"trimmed": false,
-	"spriteSourceSize": {"x":10,"y":10,"w":70,"h":70},
-	"sourceSize": {"w":70,"h":70},
+	"spriteSourceSize": {"x":5,"y":5,"w":70,"h":70},
+	"sourceSize": {"w":80,"h":80},
 	"pivot": {"x":0.5,"y":0.5}
 },
 "sound-off":
