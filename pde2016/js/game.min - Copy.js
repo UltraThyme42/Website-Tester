@@ -1639,7 +1639,7 @@ Prodigy.extends = function (e, t, i) {
 		},
 		core: {
 			type: "atlas",
-			base: "https://prodigy.entraptadoeztech.nya.je/oldprodigy/1-30-0/assets/images/",
+			base: "https://ultrathyme42.github.io/Website-Tester/pde2016/assets/images/",
 			url: "core.png",
 			json: "core.json"
 		},
@@ -2560,7 +2560,7 @@ Prodigy.extends = function (e, t, i) {
 		},
 		icons: {
 			type: "atlas",
-			base: "https://prodigy.entraptadoeztech.nya.je/oldprodigy/1-30-0/assets/images/",
+			base: "https://ao28th28thedev.github.io/prodidows/1-50-0/assets/images/general-icons/42/general-",
 			url: "icons.png",
 			json: "icons.json"
 		},
@@ -9377,6 +9377,114 @@ Prodigy.extends = function (e, t, i) {
 			w: 2048,
 			h: 256
 		},
+		"normal-weapon-82": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "82.png",
+			x: 122,
+			y: 78,
+			w: 113,
+			h: 147
+		},
+		"normal-weapon-83": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "83.png",
+			x: 138,
+			y: 131,
+			w: 68,
+			h: 68
+		},
+		"normal-weapon-84": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "84.png",
+			x: 134,
+			y: 127,
+			w: 77,
+			h: 77
+		},
+		"normal-weapon-85": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "85.png",
+			x: 132,
+			y: 131,
+			w: 75,
+			h: 75
+		},
+		"normal-weapon-86": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "86.png",
+			x: 132,
+			y: 131,
+			w: 74,
+			h: 73
+		},
+		"normal-weapon-87": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "87.png",
+			x: 130,
+			y: 76,
+			w: 95,
+			h: 147
+		},
+		"normal-weapon-88": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "88.png",
+			x: 145,
+			y: 127,
+			w: 65,
+			h: 65
+		},
+		"normal-weapon-89": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "89.png",
+			x: 142,
+			y: 64,
+			w: 95,
+			h: 137
+		},
+		"normal-weapon-9": {
+			type: "spritesheet",
+			base: d,
+			url: "9.png",
+			x: 142,
+			y: 136,
+			w: 59,
+			h: 59
+		},
+		"normal-weapon-90": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "90.png",
+			x: 148,
+			y: 130,
+			w: 58,
+			h: 64
+		},
+		"normal-weapon-91": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/player/normal/weapons/",
+			url: "91.png",
+			x: 145,
+			y: 128,
+			w: 61,
+			h: 61
+        },
+        "normal-weapon-92": {
+            type: "spritesheet",
+            base: "https://ao28th28thedev.github.io/prodidows/1-10-0/assets/images/player/normal/weapons/",
+            url: "92.png",
+            x: 129,
+            y: 142,
+            w: 60,
+            h: 60
+        },
 		"normal-weapon-9": {
 			type: "spritesheet",
 			base: d,
@@ -19705,6 +19813,7 @@ Items.getItemData = function (e, t) {
 		name: "Trialmaster's Garb",
 		member: 1,
 		rarity: 4,
+		drop: 1,		
 		flavorText: "Only the trial masters of past and present were given these robes and are forbidden to take them off. How did you get them?",
 		effects: [83]
 	}, {
@@ -20303,9 +20412,10 @@ Items.getItemData = function (e, t) {
 		ID: 47,
 		name: "The Master of Trials",
 		member: 0,
-		rarity: 3,
+		rarity: 4,
+		drop: 1,
 		flavorText: "To be held only by the Trial Masters, its powers are the stuff of legends. How did you get it?",
-		effects: [81]
+		effects: [84]
 	}, {
 		ID: 48,
 		name: "Winter Bell",
@@ -20544,6 +20654,98 @@ Items.getItemData = function (e, t) {
 		rarity: 2,
 		flavorText: "This is the primary tool used by the Candle Knights. Like the helmet, the light on this candle can never be extinguished.",
 		effects: [32]
+	}, {
+		ID: 82,
+		name: "Big Hex Conductor",
+		member: 0,
+		rarity: 2,
+		drop: 1,
+		flavorText: "This was made by Big Hex himself!",
+		effects: [81]
+	}, {
+		ID: 83,
+		name: "Arctursus Power Rod",
+		member: 0,
+		rarity: 2,
+		drop: 1,
+		flavorText: "This rod was forged by the Warden that gave Arctursus his frost gauntlets.",
+		effects: [81]
+	}, {
+		ID: 84,
+		name: "Florafox Wand",
+		member: 0,
+		rarity: 2,
+		drop: 1,
+		flavorText: "This wand was grown in the same garden as Florafox. It is said to hold the same plant-healing magic that Florafox can create.",
+		effects: [81]
+	}, {
+		ID: 85,
+		name: "Diveodile Sea Staff",
+		member: 0,
+		rarity: 2,
+		drop: 1,
+		flavorText: "This staff was crafted by townsfolk that lived on the eastern shore of the island, in the hopes that it would help them protect their waters as Diveodile did.",
+		effects: [81]
+	}, {
+		ID: 86,
+		name: "Magmischief Fire Rod",
+		member: 0,
+		rarity: 2,
+		drop: 1,
+		flavorText: "The rod was fashioned out of a stalagmite made of magma in a deep, hidden cave in Bonfire Spire.",
+		effects: [81]
+	}, {
+		ID: 87,
+		name: "Crystal staff",
+		member: 0,
+		rarity: 1,
+		drop: 1,
+		flavorText: "A staff made of crystal!",
+		effects: [81],
+		memberAd: 0
+	}, {
+		ID: 88,
+		name: "Fairy Sword",
+		member: 1,
+		rarity: 2,
+		drop: 1,
+		flavorText: "This magical blade was created by fairies for other creatures who defend their forest.",
+		effects: [32]
+	}, {
+		ID: 89,
+		name: "Veggie Rod",
+		member: 1,
+		rarity: 2,
+		drop: 1,
+		flavorText: "A wacky old wizard thought that vegetables had some hidden magical power, and so they created this staff. Maybe they were right?",
+		effects: [32],
+		memberAd: 0
+	}, {
+		ID: 90,
+		name: "Umbrella",
+		member: 0,
+		rarity: 1,
+		drop: 1,
+		flavorText: "Whack enemies and protect yourself from rain!",
+		effects: [81],
+		memberAd: 0
+	}, {
+		ID: 91,
+		name: "Wingblade",
+		member: 1,
+		rarity: 2,
+		drop: 1,
+		flavorText: "Legend says these swords belonged to the Sky Knights who fought on the backs of Pegasi a long time ago.",
+		effects: [32],
+		memberAd: 0
+	}, {
+		ID: 92,
+		name: "Trialmaster's Training Stick",
+		member: 1,
+		rarity: 4,
+		drop: 1,
+		flavorText: "This is a Training Wand for the Trialmasters.",
+		effects: [85]
 	}],
 	boots: [{
 		ID: 1,
@@ -21042,6 +21244,7 @@ Items.getItemData = function (e, t) {
 		type: "",
 		member: 1,
 		rarity: 4,
+		drop: 1,		
 		flavorText: "This ceremonial circlet is exceedingly rare and grants wisdom to those who wear it. Who would give it up?",
 		effects: [83]
 	}, {
@@ -30018,7 +30221,7 @@ var State = function () {
 				if (this.data.hasOwnProperty(t)) {
 					var i = Items.getItemData(t, this.data[t]);
 					if (Util.isDefined(i) && Util.isDefined(i.effects))
-						for (var a = 0; a < i.effects.length; a++)(30 === i.effects[a] || 31 === i.effects[a] || 32 === i.effects[a] || 81 === i.effects[a]) && (e = Prodigy.AffixManager.data[i.effects[a]].value)
+						for (var a = 0; a < i.effects.length; a++)(30 === i.effects[a] || 31 === i.effects[a] || 32 === i.effects[a] || 81 === i.effects[a] || 84 === i.effects[a] || 85 === i.effects[a]) && (e = Prodigy.AffixManager.data[i.effects[a]].value)
 				} return e
 		}, e.prototype.getEquipment = function (e) {
 			return !Util.isDefined(this.data[e]) || this.data[e] <= 0 ? null : this.data[e]
@@ -38733,8 +38936,12 @@ var Screen = function () {
 			this.isConnecting = !1, this.isProcessed = !0
 		}, e.prototype.update = function () {
 			Phaser.State.prototype.update.call(this), this.complete || this.checkLoaded(), !this.complete && this.isProcessed && ((new Date).getTime() - this.startTime) / 1e3 >= 3 && (this.screenSetup(), this.overlay.removeAll(!0), this.complete = !0), this.complete && this.screenUpdate()
-		}, e.prototype.addSoundButton = function () {
-			return
+        }, e.prototype.addSoundButton = function() {
+			var e = function (e) {
+					"sound-on" === e.frameName ? (e.frameName = "sound-off", this.game.prodigy.audio.setMute(!0)) : "sound-off" === e.frameName && (e.frameName = "sound-on", this.game.prodigy.audio.setMute(!1))
+				},
+				t = this.game.prodigy.create.sprite(10, 630, "core", "sound-on");
+			this.game.prodigy.audio.getBGMVolume() <= 0 && this.game.prodigy.audio.getSFXVolume() <= 0 && (t.frameName = "sound-off"), this.menus.add(t), t.inputEnabled = !0, t.events.onInputDown.add(e.bind(this, t), this)
 		}, e.prototype.screenSetup = function () {
 			this.game.prodigy.network.setZone(this), this.showMenu && (this.menuBar = new Prodigy.Menu.MenuBar(this.game, this.menus, this.menuDisabled))
 		}, e.prototype.screenUpdate = function () {
@@ -39075,7 +39282,7 @@ var Screen = function () {
 			} catch (t) {}
 			this.dataQueue = null
 		}, e.prototype.create = function (e, t) {
-			this.saveTag = t, e = e || [], e = e.concat([this.screenName, "icons-membership", this.bgm]), e = e.concat(Prodigy.Container.PlayerContainer.getAssets(this.game.prodigy.player, 1)), e = e.concat(this.assets), e = e.concat(this.game.prodigy.skin.assets(this)), Screen.prototype.create.call(this, e), this.fromQuest = !1, Util.isDefined(t) && this.game.prodigy.player.setZone(t), this.game.prodigy.player.saveEnabled = !0, this.path = new Pathfinder(this.area), this.createBots();
+			this.noSoundButton || this.addSoundButton(), this.saveTag = t, e = e || [], e = e.concat([this.screenName, "icons-membership", this.bgm]), e = e.concat(Prodigy.Container.PlayerContainer.getAssets(this.game.prodigy.player, 1)), e = e.concat(this.assets), e = e.concat(this.game.prodigy.skin.assets(this)), Screen.prototype.create.call(this, e), this.fromQuest = !1, Util.isDefined(t) && this.game.prodigy.player.setZone(t), this.game.prodigy.player.saveEnabled = !0, this.path = new Pathfinder(this.area), this.createBots();
 		}, e.prototype.createBackground = function () {
 			this.bg = this.game.prodigy.create.sprite(0, 0, this.screenName, "bg"), this.bg.inputEnabled = !0, this.bg.events.onInputDown.add(this.listener.bind(this), this), this.background.add(this.bg)
 		}, e.prototype.screenSetup = function (e, t) {
@@ -54491,7 +54698,7 @@ TechZone.STORE = {
 	s: 6,
 	d: 1
 }], TechZone.DATA = {
-	ID: 3,
+	ID: 9,
 	tag: "TechZone",
 	zoneName: "zone-tech",
 	atlas: "zone-tech",
@@ -54552,7 +54759,7 @@ TechZone.STORE = {
 		}]
 	},
 	dialogue: [{
-		face: 2,
+		face: 0,
 		anim: 2,
 		text: "A good job. You are a model W12-4RD.",
 		audio: TechZone.AUDIO[1]
@@ -54562,67 +54769,67 @@ TechZone.STORE = {
 		text: "Set your automators to maximum accomplishment? (are you ready?)",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 4,
 		text: "Greetings, coggle. Are you here to enter the Robolympics?",
 		audio: TechZone.AUDIO[0]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 4,
 		text: "If so, what kind of robot are you?",
 		audio: TechZone.AUDIO[0]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "...",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "You're a wizard, you say? Interesting. I though they stopped making the W12-4RD model coggle. You're a relic!",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "Whatever you are, welcome to the TECH CITY!",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "You look confused, W12-4RD. No matter. Defeat some coggles for me, and I will explain everything.",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "You are strong for a W12-4RD. Strong enough for the Robolympics.",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "I used to run the Wheel of Wonder service, but not anymore. Wheeler took over for me.",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "Well, since you helped me out, I will only charge you one LAK.",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "You do not have even ONE LAK? Very well. Defeat some ???, they often carry them.",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "You are now officially in the Tech Zone, the greatest competition for robots on the island!",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "The coggles (robots) live here in the TECH CITY, and hold the tournament every year. And the strongest coggle wins the GRAND PRIZE!",
 		audio: TechZone.AUDIO[1]
 	}, {
-		face: 4,
+		face: 0,
 		anim: 0,
 		text: "You will have many challenges to face. The first starts now - defeat whatever you face.",
 		audio: TechZone.AUDIO[1]
@@ -54685,6 +54892,10 @@ TechZone.STORE = {
 			type: "pet",
 			ID: 56,
 			N: 3
+		}],
+		reward: [{
+			type: "gold",
+			N: 250
 		}]
 	}, {
 		coords: [225, 60],
@@ -54765,11 +54976,15 @@ TechZone.STORE = {
 		req: [{
 			type: "boss",
 			N: 1
+		}],
+		reward: [{
+			type: "gold",
+			N: 250
 		}]
 	}, {
 		coords: [335, 110],
 		name: "The Birds",
-		desc: "Cumulo needs you to go defeat birds, 'cause they're messin' up the place!",
+		desc: "M. Stache needs you to go defeat birds, 'cause they're messin' up the place!",
 		start: [14, 20, 21],
 		during: [],
 		complete: [0],
@@ -54796,7 +55011,7 @@ TechZone.STORE = {
 	}, {
 		coords: [335, 190],
 		name: "Bird is the Word",
-		desc: "According to Cumulo, squawks are the worst. Go defeat them!",
+		desc: "According to M. Stache, squawks are the worst. Go defeat them!",
 		start: [22],
 		during: [],
 		complete: [0],
@@ -54838,6 +55053,10 @@ TechZone.STORE = {
 			type: "pet",
 			ID: 42,
 			N: 1
+		}],
+		reward: [{
+			type: "gold",
+			N: 250
 		}]
 	}, {
 		coords: [335, 300],
@@ -54946,6 +55165,10 @@ TechZone.STORE = {
 			type: "pet",
 			ID: 21,
 			N: 1
+		}],
+		reward: [{
+			type: "gold",
+			N: 250
 		}]
 	}, {
 		coords: [0, 225],
@@ -55032,6 +55255,10 @@ TechZone.STORE = {
 		req: [{
 			type: "boss",
 			N: 1
+		}],
+		reward: [{
+			type: "gold",
+			N: 1500
 		}]
 	}]
 };
@@ -55987,10 +56214,10 @@ Dorm.ZONE_ID = 8, Dorm.BG_STORE = [{
 };
 var Battle = function () {
 		function e(e) {
-			Screen.call(this, e, "Wizard Battle!", "battle", "battle"), this.area = "", this.teamA = new Array, this.teamB = new Array, this.runAwayCallback = null, this.victoryCallback = null, this.defeatCallback = null
+			Screen.call(this, e, "CHALLENGE!", "battle", "battle"), this.area = "", this.teamA = new Array, this.teamB = new Array, this.runAwayCallback = null, this.victoryCallback = null, this.defeatCallback = null
 		}
 		return e.prototype = Object.create(Screen.prototype), e.prototype.create = function () {
-			this.game.prodigy.network.setZone(this), Screen.prototype.create.call(this, this.game.prodigy.battle.getAssets(this.screenName, this.teamA, this.teamB)), this.game.prodigy.player.saveEnabled = !1
+			this.game.prodigy.network.setZone(this), Screen.prototype.create.call(this, this.game.prodigy.battle.getAssets(this.screenName, this.teamA, this.teamB)), this.game.prodigy.player.saveEnabled = !1, this.addSoundButton()
 		}, e.prototype.screenSetup = function () {
 			this.bg = this.game.prodigy.create.sprite(0, 0, this.screenName), this.background.add(this.bg), this.heartsA = new Prodigy.Container.Hearts(this.game, this.background, 30, -150, null), this.heartsB = new Prodigy.Container.Hearts(this.game, this.background, 784, -150, null, !0), this.teams = new Array, this.teams.push(new Team(this.game, this.content, this.teamA, !0, -200, 550, 250, 550, this.heartsA)), this.teams.push(new Team(this.game, this.content, this.teamB, !1, 1480, 550, 1030, 550, this.heartsB)), this.addSoundButton(), 1 != Util.getUrlVariable("iosApp") && this.game.prodigy.audio.playBGM("bgm-battle", !0, !0), this.startCombat()
 		}, e.prototype.screenUpdate = function () {
@@ -56221,7 +56448,7 @@ var Battle = function () {
 	CombatManager = function () {
 		function e(e, t) {
 			this.game = e, this.battleScreen = t, this.bounty = this.battleScreen.mods.bounty, Util.isDefined(this.battleScreen.mods.encounter) && (this.nickname = this.battleScreen.mods.encounter[0].nickname), this.content = t.content, this.menus = t.menus, this.background = t.background, this.teams = t.teams, this.teams[0].movePlayerIn(null, this.teams[0].current), this.teams[1].movePlayerIn(null, this.teams[1].current), this.turn = 0, this.firstQuestion = !0;
-			var i = "Wizard Battle!";
+			var i = "CHALLENGE!";
 			this.teams[1].isBoss() && (i = "Boss Time!"), this.battleScreen.mods.intro && (i = this.battleScreen.mods.intro), this.game.prodigy.effects.flashText(i, this.playerTurn.bind(this))
 		}
 		return e.prototype.processEvents = function (e) {
@@ -59138,7 +59365,7 @@ var Pathfinder = function () {
 	}, e
 }();
 Prodigy.GameObj = function (e) {
-	this.version = "version 1.30.0", this.version_definitive = "Definitive Edition version 1.0.3", this.player = new Player, this.assets = new Prodigy.Assets, this.load = new Prodigy.Loader(e), this.graphics = new Prodigy.Controller.GraphicsController(e), this.audio = new Prodigy.Controller.AudioController(e), this.mail = new Prodigy.MailController(e), this.battle = new Prodigy.Controller.BattleController(e), this.pvp = new Prodigy.Controller.PVPController(e), this.achievements = new Prodigy.Controller.AchievementController(e), this.open = new Prodigy.MenuFactory(e), this.effects = new Prodigy.EffectFactory(e), this.event = new Prodigy.EventFactory(e), this.dialogue = new Prodigy.DialogueFactory(e), this.education = new ExternalFactory(e), this.skin = new Prodigy.SkinFactory(e), this.create = new Prodigy.Factory.AdvGameObjectFactory(e), this.animation = new Prodigy.GenAnimation(e), this.chat = new Prodigy.ChatManager(e), this.network = new NetworkManager(e), this.bounty = new Prodigy.BountyManager(e), this.affixes = new Prodigy.AffixManager(e), this.attacks = new Prodigy.Attacks(e), this.messageListener = new Prodigy.Listener.MessageListener(e), this.world = new Prodigy.World(e), this.canvas = null, this.bmd = new Phaser.BitmapData(e, null, 1280, 720), this.math = Prodigy.Math, this.dialogues = new Prodigy.Dialogues, this.hints = new Prodigy.Hints, this.debug = new Prodigy.Debug(e), console.log("%c %c %c Prodigy " + this.version + " | patch 0 %c %c ", "background: #555", "background: #333", "background: #111; color: #eeeeee", "background: #333", "background: #555")
+	this.version = "version 1.30.0", this.version_definitive = "Definitive Edition version 1.0.4", this.player = new Player, this.assets = new Prodigy.Assets, this.load = new Prodigy.Loader(e), this.graphics = new Prodigy.Controller.GraphicsController(e), this.audio = new Prodigy.Controller.AudioController(e), this.mail = new Prodigy.MailController(e), this.battle = new Prodigy.Controller.BattleController(e), this.pvp = new Prodigy.Controller.PVPController(e), this.achievements = new Prodigy.Controller.AchievementController(e), this.open = new Prodigy.MenuFactory(e), this.effects = new Prodigy.EffectFactory(e), this.event = new Prodigy.EventFactory(e), this.dialogue = new Prodigy.DialogueFactory(e), this.education = new ExternalFactory(e), this.skin = new Prodigy.SkinFactory(e), this.create = new Prodigy.Factory.AdvGameObjectFactory(e), this.animation = new Prodigy.GenAnimation(e), this.chat = new Prodigy.ChatManager(e), this.network = new NetworkManager(e), this.bounty = new Prodigy.BountyManager(e), this.affixes = new Prodigy.AffixManager(e), this.attacks = new Prodigy.Attacks(e), this.messageListener = new Prodigy.Listener.MessageListener(e), this.world = new Prodigy.World(e), this.canvas = null, this.bmd = new Phaser.BitmapData(e, null, 1280, 720), this.math = Prodigy.Math, this.dialogues = new Prodigy.Dialogues, this.hints = new Prodigy.Hints, this.debug = new Prodigy.Debug(e), console.log("%c %c %c Prodigy " + this.version + " | patch 0 %c %c ", "background: #555", "background: #333", "background: #111; color: #eeeeee", "background: #333", "background: #555")
 }, Prodigy.GameObj.prototype = {
 	constructor: Prodigy.GameObj,
 	init: function (e) {
@@ -59910,6 +60137,12 @@ Prodigy.GameObj = function (e) {
 }, {
 	type: "hearts",
 	value: 10
+}, {
+	type: "damage",
+	value: 6
+}, {
+	type: "damage",
+	value: 24
 }], Prodigy.SeededRandomGenerator = function (e) {
 	this.seed = e, this.cur_seed = e
 }, Prodigy.SeededRandomGenerator.prototype = {

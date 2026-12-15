@@ -46,7 +46,7 @@
 	"pivot": {"x":0.5,"y":0.5}
 }},
 "meta": {
-	"app": "none",
+	"app": "http://www.codeandweb.com/texturepacker",
 	"version": "1.0",
 	"image": "npc-face-stache.png",
 	"format": "RGBA8888",
