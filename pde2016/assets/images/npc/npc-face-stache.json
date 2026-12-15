@@ -8,7 +8,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "face_1":
 {
 	"frame": {"x":2,"y":2,"w":196,"h":180},
@@ -17,7 +17,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "face_2":
 {
 	"frame": {"x":2,"y":2,"w":196,"h":180},
@@ -26,7 +26,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "face_3":
 {
 	"frame": {"x":2,"y":2,"w":196,"h":180},
@@ -35,7 +35,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "face_4":
 {
 	"frame": {"x":2,"y":2,"w":196,"h":180},
@@ -44,7 +44,7 @@
 	"spriteSourceSize": {"x":0,"y":0,"w":196,"h":180},
 	"sourceSize": {"w":196,"h":180},
 	"pivot": {"x":0.5,"y":0.5}
-}},
+},
 "meta": {
 	"app": "none",
 	"version": "1.0",
@@ -53,5 +53,5 @@
 	"size": {"w":200,"h":184},
 	"scale": "1",
 	"smartupdate": "$TexturePacker:SmartUpdate:98da7ccef56a3feabda697dac15f6ead:605046469613529333217187304bef8e:ecfdbd929db9e3718461a26d4048b5e1$"
-}
+},
 }
