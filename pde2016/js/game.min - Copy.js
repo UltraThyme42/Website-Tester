@@ -1813,6 +1813,11 @@ Prodigy.extends = function (e, t, i) {
 			base: y,
 			url: "voice-0.mp3"
 		},
+		"voice-1": {
+			type: "sfx",
+			base: "https://daboss7173.github.io/oldprodigy/1-11-0/assets/audio/voice/",
+			url: "voice-1.mp3"
+		},
 		"voice-2": {
 			type: "sfx",
 			base: y,
@@ -1842,6 +1847,11 @@ Prodigy.extends = function (e, t, i) {
 			type: "sfx",
 			base: y,
 			url: "voice-7.mp3"
+		},
+		"voice-8": {
+			type: "sfx",
+			base: "https://cdn.prodigygame.com/game/assets/audio/voice/",
+			url: "voice-8.mp3"
 		},
 		"voice-8-1": {
 			type: "sfx",
@@ -2560,7 +2570,7 @@ Prodigy.extends = function (e, t, i) {
 		},
 		icons: {
 			type: "atlas",
-			base: "https://ao28th28thedev.github.io/prodidows/1-50-0/assets/images/general-icons/42/general-",
+			base: "https://ultrathyme42.github.io/Website-Tester/pde2016/assets/images/general-",
 			url: "icons.png",
 			json: "icons.json"
 		},
@@ -16847,14 +16857,10 @@ Prodigy.extends = function (e, t, i) {
 			d: 4
 		}
 	}, {
-		text: "There's the healstone! When you're low on health, just click it to heal you and your pets!",
+		text: "Defeat 3 Saplettes to complete the quest.",
 		face: 2,
-		anim: 4,
-		audio: {
-			tag: "voice-10-22",
-			s: 0,
-			d: 5
-		}
+		anim: 4
+// No Noot's voice for this one yet.
 	}, {
 		text: "There are the Sprikes! In battle, monsters drop items, and some items are used for quests!",
 		face: 2,
@@ -17436,29 +17442,15 @@ Prodigy.extends = function (e, t, i) {
 			d: 2
 		}
 	}, {
-		text: "After a few battles, your hearts get low and you need to heal.",
-		face: 2,
-		audio: {
-			tag: "voice-8-3",
-			s: 0,
-			d: 4
-		}
+		text: "After each and every battle, your hearts will be full.",
+		face: 2
 	}, {
-		text: "Follow the path and find a HEALSTONE - a magical gem that can heal your team!",
-		face: 5,
-		audio: {
-			tag: "voice-8-3",
-			s: 4,
-			d: 6
-		}
+		text: "Follow the path and find the Saplettes!",
+		face: 5
 	}, {
-		text: "And while you're there, challenge some Saplettes for your next trial!",
-		face: 3,
-		audio: {
-			tag: "voice-8-3",
-			s: 10,
-			d: 5
-		}
+		text: "And while you're there, challenge them for your next trial!",
+		face: 3
+// There is no voice for those 3 lines because I'm putting Auto-Heal in the game and I don't sound like Flora. :(
 	}, {
 		text: "To become a true Prodigy, you must learn spells! And the best way to learn new spells is by helping people!",
 		face: 4,
@@ -19508,7 +19500,9 @@ Prodigy.extends = function (e, t, i) {
 	}, {
 		text: "Lost on a quest? Follow the white hand to your next goal!"
 	}, {
-		text: "When you're low on hearts, find a healstone to heal you and your pets!"
+		text: "Subscribe to UltraThyme100 on YouTube and join our Discord, Yapin, and Stoat servers to support us!"
+	}, {
+		text: "If you equip something, go to another zone or a battle to get healed." // Auto-Heal is gonna be a thing!
 	}, {
 		text: "Want to change your team? Open the Pet Menu from the Main Menu."
 	}, {
@@ -19550,11 +19544,7 @@ Prodigy.extends = function (e, t, i) {
 	}, {
 		text: "Can't beat a boss or another wizard? Level up your team and try again!"
 	}, {
-		text: "Practice makes perfect! If you get a question wrong, try using a hint for the next one!"
-	}, {
 		text: "The Wardens have been gone for a long, long time. Nobody seems to know where they went..."
-	}, {
-		text: "The Academy in Lamplight Town floats in the sky, just out of reach."
 	}, {
 		text: "Merchants are found all over the island. Some offer new items, others offer quests!"
 	}, {
@@ -21024,7 +21014,7 @@ Items.getItemData = function (e, t) {
 		name: "Lucky Clover",
 		member: 0,
 		rarity: 2,
-		flavorText: "",
+		flavorText: "Heart Bonus: 0.5",
 		effects: [33]
 	}, {
 		ID: 9,
@@ -31677,6 +31667,41 @@ Ad.iosMembershipSuccess = function () {
 	spellSelected: function (e) {
 		this.game.prodigy.open.pouch("spell", this.updateSpells.bind(this), e)
 	}
+}), Prodigy.Menu.Credits = function (e, t, i) {
+	this.player = i, Prodigy.RenderMenu.call(this, e, t, 0, 0, e.prodigy.textureMenu), this.create()
+}, Prodigy.extends(Prodigy.Menu.Credits, Prodigy.RenderMenu, {
+	constructor: Prodigy.Menu.Credits,
+	create: function () {
+		this.addTransparent(), this.panel = this.game.prodigy.create.panel(this, 240, 80, 20, 14, "shine"), this.panel.setRenderState(!0), this.game.prodigy.create.button(this, this.panel.x + 760, this.panel.y - 10, "icons", "close", this.close.bind(this)), this.panel.add(new Phaser.TileSprite(this.game, 11, 120, 778, 40, "core", "blue-top")), this.panel.add(new Phaser.TileSprite(this.game, 11, 160, 778, 300, "core", "blue-mid")), this.panel.add(new Phaser.TileSprite(this.game, 11, 460, 778, 40, "core", "blue-top2")), this.game.prodigy.create.panel(this.panel, 200, -10, 10, 2, "banner"), this.game.prodigy.create.font(this, 290, 86, "Game Credits", {
+			font: "button",
+			size: 36,
+			width: 720,
+			align: "center"
+		}), this.game.prodigy.create.panel(this.panel, 40, 160, 8, 4, "white").alpha = .5, this.game.prodigy.create.font(this.panel, 50, 170, "UltraThyme42\n\nToonigy a.k.a. MrsMango", {
+			font: "black",
+			width: 300
+		}), this.content = this.game.prodigy.create.element(this, 500, 170), this.game.prodigy.create.panel(this.panel, 430, 160, 8, 5, "white").alpha = .5, this.game.prodigy.create.font(this.panel, 440, 170, "Daboss7173\n\nEntrapta\n\nTytochan\n\nxdijd a.k.a. meowgoober", {
+			font: "black",
+			width: 300
+		}), this.content = this.game.prodigy.create.element(this, 500, 170), this.game.prodigy.create.panel(this.panel, 40, 360, 8, 3, "white").alpha = .5, this.game.prodigy.create.font(this.panel, 50, 370, "Prodigy Education a.k.a. SMARTeacher", {
+			font: "black",
+			width: 300
+		}), this.content = this.game.prodigy.create.element(this, 500, 170), Prodigy.RenderMenu.prototype.create.call(this), this.gameCredits()
+	},
+	gameCredits: function () {
+		this.game.prodigy.create.font(this.content, -220, 40, "Definitive Edition Team", {
+			width: 300,
+			align: "left"
+		}),
+		this.game.prodigy.create.font(this.content, 120, 40, "Project Contributors", {
+			width: 300,
+			align: "right"
+		}),
+		this.game.prodigy.create.font(this.content, -220, 240, "Original Game By", {
+			width: 300,
+			align: "left"
+		});
+	}
 }), Prodigy.Menu.AccountCreate = function (e, t, i, a) {
 	Prodigy.Control.Menu.call(this, e, t, -1, {
 		hideMenu: !0,
@@ -32725,7 +32750,6 @@ Ad.iosMembershipSuccess = function () {
 	offlineMode: function(e) {
 		var a = this.game.prodigy.player.data.zone;
 		Util.isDefined(a) && a.indexOf("-") > 0 ? this.game.prodigy.world.teleport(a) : this.game.state.start("Intro");
-		this.game.prodigy.debug.easyMode(1, 1)
 	},
 	validationComplete: function (e) {
 		this.backButton.visible = !0, this.nextButton.visible = !0, this.spinner.visible = !1, e ? this.game.prodigy.open.message("You were added to a new class!", this.classCodeComplete.bind(this), "star", "success!") : (this.codeField.show(0), this.error.setText("That class code is not valid"))
@@ -32945,7 +32969,7 @@ Ad.iosMembershipSuccess = function () {
 		this.visible = e
 	}
 }), Prodigy.Menu.NavBar = function (e, t, i, a) {
-	Prodigy.Control.Element.call(this, e, t), this.menu = a, this.disable = i, this.btns = [], this.addBook(), this.addStylist(), this.addBag(), this.addPets(), this.addMap(), this.addLeaderboard(), this.addChat(), this.addSettings();
+	Prodigy.Control.Element.call(this, e, t), this.menu = a, this.disable = i, this.btns = [], this.addBook(), this.addStylist(), this.addBag(), this.addPets(), this.addMap(), this.addLeaderboard(), this.addChat(), this.addSettings(), this.addCredits();
 	for (var s = 0; s < this.btns.length; s++) s > 0 && (this.btns[s].x = this.btns[s - 1].x + this.btns[s - 1].width + 5), this.btns[s].y = -this.btns[s].height
 }, Prodigy.extends(Prodigy.Menu.NavBar, Prodigy.Control.Element, {
 	constructor: Prodigy.Menu.NavBar,
@@ -32958,7 +32982,7 @@ Ad.iosMembershipSuccess = function () {
 		}, 800, Phaser.Easing.Quadratic.InOut, !0, 0, Number.MAX_VALUE, !0))
 	},
 	addBook: function () {
-		this.btns.push(this.game.prodigy.create.button(this, 0, 0, "icons", "book", this.openBook.bind(this), this))
+		this.btns.push(this.game.prodigy.create.button(this, 0, 0, "icons", "book-2", this.openBook.bind(this), this))
 	},
 	openBook: function () {
 		this.game.prodigy.open.character()
@@ -33015,6 +33039,12 @@ Ad.iosMembershipSuccess = function () {
 	},
 	openSettings: function () {
 		this.game.prodigy.open.settings()
+	},
+	addCredits: function () {
+		this.btns.push(this.game.prodigy.create.button(this, 0, 0, "icons", "mystery", this.openCredits.bind(this), this))
+	},
+	openCredits: function () {
+		this.game.prodigy.open.credits()
 	}
 }), Prodigy.Menu.Message = function (e, t) {
 	Prodigy.Control.Menu.call(this, e, t, 17, {
@@ -38861,7 +38891,6 @@ Boot.init = function () {
 	e.state.add("Login", Login),
 	e.state.add("Battle", Battle),
 	e.state.add("PVP", PVP),
-	e.state.add("Faint", Faint),
 	e.state.add("Arena", Arena),
 	e.state.add("Plains", Plains),
 	e.state.add("Forest", Forest),
@@ -39282,7 +39311,7 @@ var Screen = function () {
 			} catch (t) {}
 			this.dataQueue = null
 		}, e.prototype.create = function (e, t) {
-			this.noSoundButton || this.addSoundButton(), this.saveTag = t, e = e || [], e = e.concat([this.screenName, "icons-membership", this.bgm]), e = e.concat(Prodigy.Container.PlayerContainer.getAssets(this.game.prodigy.player, 1)), e = e.concat(this.assets), e = e.concat(this.game.prodigy.skin.assets(this)), Screen.prototype.create.call(this, e), this.fromQuest = !1, Util.isDefined(t) && this.game.prodigy.player.setZone(t), this.game.prodigy.player.saveEnabled = !0, this.path = new Pathfinder(this.area), this.createBots();
+			this.noSoundButton || this.addSoundButton(), this.saveTag = t, e = e || [], e = e.concat([this.screenName, "icons-membership", this.bgm]), e = e.concat(Prodigy.Container.PlayerContainer.getAssets(this.game.prodigy.player, 1)), e = e.concat(this.assets), e = e.concat(this.game.prodigy.skin.assets(this)), Screen.prototype.create.call(this, e), this.fromQuest = !1, Util.isDefined(t) && this.game.prodigy.player.setZone(t), this.game.prodigy.player.saveEnabled = !0, this.path = new Pathfinder(this.area), this.game.prodigy.player.heal(), this.game.prodigy.debug.easyMode(1,1), /* This is in case math flashes during battles. */ this.createBots();
 		}, e.prototype.createBackground = function () {
 			this.bg = this.game.prodigy.create.sprite(0, 0, this.screenName, "bg"), this.bg.inputEnabled = !0, this.bg.events.onInputDown.add(this.listener.bind(this), this), this.background.add(this.bg)
 		}, e.prototype.screenSetup = function (e, t) {
@@ -39524,9 +39553,6 @@ var TileScreen = function () {
 		}, e.prototype.addAreaEvent = function (e, t, i, a, s) {
 			var r = new AreaEvent(this.game, this.floor, e, this.user, this.path, t, i, a, s);
 			this.events.push(r), a && this.tmpBelow.add(r.getOverlay())
-		}, e.prototype.addHealEvent = function (e, t) {
-			var i = new HealEvent(this.game, this.content, this.user, this.path, e, t);
-			return this.events.push(i), i
 		}, e.prototype.addQuestNPC = function (e, t, i, a, s) {
 			var r = new Prodigy.QuestEvent(this.game, this.content, this, this.zone, e, t, i, a, this.process.bind(this), s);
 			return r.setup(this.zone, i, a), this.events.push(r), r
@@ -39607,22 +39633,6 @@ var TileScreen = function () {
 						var a = e.add(this.game.prodigy.create.sprite(20 * t, 20 * i, "core", "overlay-light"));
 						a.width = 20, a.height = 20, a.alpha = .2, a.tint = 12255232
 					} this.game.prodigy.textureMenu.clear(), this.game.prodigy.textureMenu.renderXY(e, 0, 0, !0), this.menus.add(new Phaser.Image(this.game, 0, 0, this.game.prodigy.textureMenu)), e.destroy()
-		}, e
-	}(),
-	Faint = function () {
-		function e(e, t) {
-			Screen.call(this, e, "So Sleepy...", "zone-faint"), this.assets = t || [], this.showMenu = !1, this.targetZone = ""
-		}
-		return e.prototype = Object.create(Screen.prototype), e.prototype.create = function () {
-			Screen.prototype.create.call(this), this.game.prodigy.player.saveEnabled = !1
-		}, e.prototype.screenSetup = function () {
-			Screen.prototype.screenSetup.call(this), this.game.prodigy.player.heal(), this.game.prodigy.player.changeGold(-100);
-			var e = this.game.prodigy.dialogue.create();
-			e.setText(22), e.setText(23), e.setText({
-				callback: this.toZone.bind(this)
-			}), e.start("noot")
-		}, e.prototype.toZone = function () {
-			this.targetZone.indexOf("-") > -1 ? this.game.prodigy.world.teleport(this.targetZone) : (delete this.game.state.states[this.targetZone].playerX, delete this.game.state.states[this.targetZone].playerY, this.game.state.start(this.targetZone))
 		}, e
 	}(),
 	Intro = function () {
@@ -40823,7 +40833,7 @@ Prodigy.Zone = function (e) {
 				y: 680,
 				w: 320,
 				h: 80
-			}, "forest-A4", 1080, 90), this.addHealEvent(e, t, 270, 435), e.prodigy.player.backpack.hasItem("key", 3)) {
+			}, "forest-A4", 1080, 90), e.prodigy.player.backpack.hasItem("key", 3)) {
 			var a = t.above.add(e.prodigy.create.sprite(440, 80, "core", "overlay-light"));
 			a.alpha = 0, a.width = 400, a.height = 200, a.inputEnabled = !0, a.events.onInputDown.add(this.enterGate.bind(this, e, t))
 		}
@@ -41019,7 +41029,7 @@ Prodigy.Zone = function (e) {
 			y: 680,
 			w: 320,
 			h: 80
-		}, "forest-B7", 200, 90), this.heal = this.addHealEvent(e, t, 980, 443), this.showMonsters(e, t)
+		}, "forest-B7", 200, 90), this.showMonsters(e, t)
 	},
 	showMonsters: function (e, t) {
 		var i = {
@@ -41298,7 +41308,7 @@ Prodigy.Zone = function (e) {
 			y: 520,
 			w: 80,
 			h: 240
-		}, "tutorial-D8", 90, 520), this.addHealEvent(e, t, 148, 286), e.prodigy.world.getZone("tutorial").completeQuest(5);
+		}, "tutorial-D8", 90, 520), e.prodigy.world.getZone("tutorial").completeQuest(5);
 		var a = function (e) {
 			var t = e.prodigy.event.create();
 			t.text(39, "flora"), t.start()
@@ -41974,7 +41984,7 @@ Prodigy.Zone = function (e) {
 			var t = e.prodigy.event.create();
 			t.text(0, "bok"), t.start()
 		};
-		this.addQuestNPC(e, t, 932, 313, "bok", 0, a.bind(this, e)), t.createStoreNPC(468, 288, this._zone.store), this.addHealEvent(e, t, 812, 596), t.menuBar.addStore()
+		this.addQuestNPC(e, t, 932, 313, "bok", 0, a.bind(this, e)), t.createStoreNPC(468, 288, this._zone.store), t.menuBar.addStore()
 	},
 	start: function (e, t) {
 		Prodigy.Map.prototype.start.call(this, e, t)
@@ -42075,7 +42085,7 @@ Prodigy.Zone = function (e) {
 			atlas: "zone-shiverchill",
 			tag: "ice-small",
 			content: !0
-		})), this.addHealEvent(e, t, 900, 470)
+		}))
 	},
 	start: function (e, t) {
 		Prodigy.Map.prototype.start.call(this, e, t)
@@ -42746,7 +42756,7 @@ Prodigy.Zone = function (e) {
 			x: 0,
 			y: 720,
 			r: 150
-		}, "shiverchill-B3", 1160, 230), this.addHealEvent(e, t, 270, 435);
+		}, "shiverchill-B3", 1160, 230);
 		var a = {
 			opponent: [{
 				data: {
@@ -43452,7 +43462,7 @@ Prodigy.Zone = function (e) {
 				w: 220,
 				h: 100,
 				rect: !0
-			}, "skywatch-C1", 1120, 160, null, AreaEvent.LEFT, !1), this.addHealEvent(e, t, 850, 370), this.questNPC = this.addConstructedQuestNPC(e, t, 760, 500, "benni", !1, this.zoneComplete.bind(this, e)), this.trolley = t.content.add(e.prodigy.create.sprite(1110, 348, "zone-skywatch", "cart-horizontal")), this.addAreaEvent(e, t, {
+			}, "skywatch-C1", 1120, 160, null, AreaEvent.LEFT, !1), this.questNPC = this.addConstructedQuestNPC(e, t, 760, 500, "benni", !1, this.zoneComplete.bind(this, e)), this.trolley = t.content.add(e.prodigy.create.sprite(1110, 348, "zone-skywatch", "cart-horizontal")), this.addAreaEvent(e, t, {
 				x: 1100,
 				y: 440,
 				w: 1,
@@ -44189,7 +44199,7 @@ Prodigy.Zone = function (e) {
 				x: 1060,
 				y: 720,
 				r: 120
-			}, "skywatch-E1", 80, 160, null, AreaEvent.DOWN, !1), this.addHealEvent(e, t, 430, 550), e.prodigy.player.backpack.hasItem("item", 83)) this.addAreaEvent(e, t, {
+			}, "skywatch-E1", 80, 160, null, AreaEvent.DOWN, !1), e.prodigy.player.backpack.hasItem("item", 83)) this.addAreaEvent(e, t, {
 			x: 600,
 			y: 360,
 			w: 160,
@@ -45191,7 +45201,7 @@ Prodigy.Zone = function (e) {
 			w: 100,
 			h: 230,
 			rect: !0
-		}, "bonfire_spire-A1", 865, 482.5, null, AreaEvent.UP_LEFT, !1), this.questNPC = this.addQuestNPC(e, t, 930, 475, "slurpy", !1, this.onComplete.bind(this, e)), this.addHealEvent(e, t, 410, 475), t.createStoreNPC(760, 300, this._zone.store, !0), t.menuBar.addStore()
+		}, "bonfire_spire-A1", 865, 482.5, null, AreaEvent.UP_LEFT, !1), this.questNPC = this.addQuestNPC(e, t, 930, 475, "slurpy", !1, this.onComplete.bind(this, e)), t.createStoreNPC(760, 300, this._zone.store, !0), t.menuBar.addStore()
 	},
 	start: function (e, t) {
 		Prodigy.Map.prototype.start.call(this, e, t)
@@ -45741,7 +45751,7 @@ Prodigy.Zone = function (e) {
 		var a = this.addNPC(e, t, 610, 530, "npc-sprite-slime_guard", this.talkToGuard.bind(this, e), "Guard Slime");
 		a.animate();
 		var s = this.addNPC(e, t, 660, 270, "npc-sprite-slime_queen", this.talkToQueen.bind(this, e), "Queen Goo-lia");
-		s.animate(), this.addHealEvent(e, t, 240, 495)
+		s.animate()
 	},
 	talkToGuard: function (e) {
 		var t = e.prodigy.event.create();
@@ -47319,7 +47329,7 @@ var Arena = function () {
 			atlas: "clankboot"
 		}, this.openArena.bind(this), !0), this.path.addCallback(3, this.toTown.bind(this));
 		var e = this.game.prodigy.create.sprite(216, 574, this.screenName, "vase");
-		e.anchor.setTo(.5, 1), this.content.add(e), e = this.game.prodigy.create.sprite(1064, 574, this.screenName, "vase"), e.anchor.setTo(.5, 1), e.scale.x = -1, this.content.add(e), e = this.game.prodigy.create.sprite(311, 515, this.screenName, "vase2"), e.anchor.setTo(.5, 1), this.content.add(e), e = this.game.prodigy.create.sprite(969, 515, this.screenName, "vase2"), e.anchor.setTo(.5, 1), e.scale.x = -1, this.content.add(e), e = this.game.prodigy.create.sprite(519, 468, this.screenName, "vase3"), e.anchor.setTo(.5, 1), this.content.add(e), e = this.game.prodigy.create.sprite(761, 468, this.screenName, "vase3"), e.anchor.setTo(.5, 1), e.scale.x = -1, this.content.add(e), new HealEvent(this.game, this.content, this.user, this.path, 165, 390), new GnomeEvent(this.game, this.content, this.user, this.path, 944, 376, "Arena Caller", 1, 2, this.openArenaMenu.bind(this)).flip(), new GnomeEvent(this.game, this.content, this.user, this.path, 1135, 430, "Arena Merchant", 2, 4, this.openStore.bind(this)).flip()
+		e.anchor.setTo(.5, 1), this.content.add(e), e = this.game.prodigy.create.sprite(1064, 574, this.screenName, "vase"), e.anchor.setTo(.5, 1), e.scale.x = -1, this.content.add(e), e = this.game.prodigy.create.sprite(311, 515, this.screenName, "vase2"), e.anchor.setTo(.5, 1), this.content.add(e), e = this.game.prodigy.create.sprite(969, 515, this.screenName, "vase2"), e.anchor.setTo(.5, 1), e.scale.x = -1, this.content.add(e), e = this.game.prodigy.create.sprite(519, 468, this.screenName, "vase3"), e.anchor.setTo(.5, 1), this.content.add(e), e = this.game.prodigy.create.sprite(761, 468, this.screenName, "vase3"), e.anchor.setTo(.5, 1), e.scale.x = -1, this.content.add(e), new GnomeEvent(this.game, this.content, this.user, this.path, 944, 376, "Arena Caller", 1, 2, this.openArenaMenu.bind(this)).flip(), new GnomeEvent(this.game, this.content, this.user, this.path, 1135, 430, "Arena Merchant", 2, 4, this.openStore.bind(this)).flip()
 	}, e.prototype.openStore = function () {
 		var t = this.game.prodigy.event.create(),
 			i = e.STORE;
@@ -47433,7 +47443,7 @@ Arena.AUDIO = [{
 	}]
 }, Prodigy.Lamplight = function (e) {
 	Prodigy.Zone.call(this, e), this.name = "Lamplight", this.ID = "lamplight", this.game = e, this.battleBG = "bg-battle-arena", this.onFaint = "lamplight-B1", this.questHub = "lamplight-B1", this.states = ["event", "1stpresent", "bounty"], this.util = new Prodigy.LamplightUtil(e);
-	var t = ["tileset-town", "tileset-generic", "zone-lamplight", "npc-sprite-gnome"];
+	var t = ["tileset-town", "tileset-generic", "zone-lamplight", "npc-sprite-gnome", "tileset-collisions"];
 	this.maps = {
 		A1: new Prodigy.Lamplight_A1(this, t),
 		B1: new Prodigy.Lamplight_B1(this, t),
@@ -48194,7 +48204,7 @@ var Volcano = function () {
 			member: !0,
 			fail: "You need to become a member to unlock!"
 			}];
-		this.addNicknamer(340, 540, a), this.menuBar.addStore(), new HealEvent(this.game, this.content, this.user, this.path, 253, 434)
+		this.addNicknamer(340, 540, a), this.menuBar.addStore()
 	}, e.prototype.toCloud = function () {}, e.prototype.toDino = function () {
 		this.game.state.states.Dino.playerX = 1195, this.game.state.states.Dino.playerY = 560, this.game.state.start("Dino")
 	}, e.prototype.toPlains = function () {
@@ -49884,7 +49894,7 @@ var Mountain = function() {
 			member: !0,
 			fail: "You need to become a member to unlock!"
 		}];
-		this.addNicknamer(560, 170, s), this.menuBar.addStore(), new HealEvent(this.game, this.content, this.user, this.path, 796, 388)
+		this.addNicknamer(560, 170, s), this.menuBar.addStore()
 	}, e.prototype.blinkComplete = function(e) {
 		e.x = Math.floor(1280 * Math.random()), e.y = Math.floor(720 * Math.random());
 		var t = this.game.add.tween(e.scale).to({
@@ -50621,7 +50631,7 @@ var Pirate = function () {
 			member: !0,
 			fail: "You need to become a member to unlock!"
 		}];
-		this.addNicknamer(185, 615, s), this.menuBar.addStore(), new HealEvent(this.game, this.content, this.user, this.path, 702, 347)
+		this.addNicknamer(185, 615, s), this.menuBar.addStore()
 	}, e.prototype.toTown = function () {
 		this.game.state.states.Docks.playerX = 634, this.game.state.states.Docks.playerY = 560, this.game.state.start("Docks")
 	}, e
@@ -52656,7 +52666,7 @@ var TowerBase = function () {
 		WalkableScreen.prototype.screenSetup.call(this), new Prodigy.Container.QuestNPC(this.game, this.content, 1155, 340, null, {
 			name: "Mira Shade",
 			atlas: "mira"
-		}, this.openTower.bind(this)), new HealEvent(this.game, this.content, this.user, this.path, 538, 239)
+		}, this.openTower.bind(this))
 	}, e.prototype.openTower = function () {
 		var t = this.game.prodigy.player.getTowerProgress();
 		t = t - t % 5 + 1, t > 100 && (t = 100), this.game.prodigy.network.sendAnalytics("Dark-Tower");
@@ -52894,16 +52904,6 @@ var Cloud = function() {
 			atlas: "cumulo",
 			name: "Cumulo"
 		}), this.createStoreNPC(230, 450, e.STORE);
-		for (var t = 0; 30 > t; t++) {
-			var i = this.game.prodigy.create.sprite(1032, 234, "icons", "smoke");
-			this.background.add(i), i.anchor.setTo(.5, .5), i.scale.x = i.scale.y = .1, i.x = 1032 + Math.floor(-20 + 40 * Math.random()), i.y = 234, i.alpha = 1, i.angle = Math.floor(360 * Math.random()), this.game.add.tween(i).to({
-				y: 0,
-				alpha: 0
-			}, 4e3, Phaser.Easing.Linear.None, !1, 0, 1e3, !1).delay(100 * t).start(), this.game.add.tween(i.scale).to({
-				x: .75,
-				y: .75
-			}, 4e3, Phaser.Easing.Linear.None, !1, 0, 1e3, !1).delay(100 * t).start()
-		}
 		var t = [{
 			pre: "Pilot ",
 			req: [{
@@ -52944,7 +52944,7 @@ var Cloud = function() {
 			member: !0,
 			fail: "You need to become a member to unlock!"
 		}];
-		this.addNicknamer(840, 250, t), this.menuBar.addStore(), new HealEvent(this.game, this.content, this.user, this.path, 623, 406)
+		this.addNicknamer(840, 250, t), this.menuBar.addStore()
 	}, e.prototype.toCloud = function() {
 		this.game.state.states.Plains.playerX = 880, this.game.state.states.Plains.playerY = 370, this.game.state.start("Plains")
 	}, e.prototype.startText = function() {
@@ -53866,7 +53866,7 @@ var Dino = function () {
 				face: 0
 			}), s.start("scoog")
 		}
-		this.menuBar.addStore(), new HealEvent(this.game, this.content, this.user, this.path, 256, 398)
+		this.menuBar.addStore()
 	}, e.prototype.toDigGame = function (e) {
 		if (!Util.isDefined(e) || this.game.prodigy.player.getGold() >= e) Util.isDefined(e) && this.game.prodigy.player.changeGold(-e), this.game.state.start("DinoDig");
 		else {
@@ -54650,7 +54650,6 @@ var TechZone = function() {
 			name: "M. Stache",
 			atlas: "stache"
 		});
-		new HealEvent(this.game, this.content, this.user, this.path, 623, 406)
 	}, e.prototype.toTechZone = function() {
 		this.game.state.states.Plains.playerX = 880, this.game.state.states.Plains.playerY = 370, this.game.state.start("Plains")
 	}, e.prototype.startText = function() {
@@ -55320,7 +55319,7 @@ var Tech = function () {
 			member: !0,
 			fail: "You need to become a member to unlock!"
 		}];
-		this.addNicknamer(336, 223, a), this.menuBar.addStore(), new HealEvent(this.game, this.content, this.user, this.path, 628, 460)
+		this.addNicknamer(336, 223, a), this.menuBar.addStore()
 	}, e.prototype.start = function () {
 		if (this.game.prodigy.player.tutorial.getZoneValue(e.DATA.ID) < 1) {
 			this.game.prodigy.player.tutorial.setZoneValue(e.DATA.ID, 0, 1);
@@ -56214,7 +56213,7 @@ Dorm.ZONE_ID = 8, Dorm.BG_STORE = [{
 };
 var Battle = function () {
 		function e(e) {
-			Screen.call(this, e, "CHALLENGE!", "battle", "battle"), this.area = "", this.teamA = new Array, this.teamB = new Array, this.runAwayCallback = null, this.victoryCallback = null, this.defeatCallback = null
+			Screen.call(this, e, "Challenge!", "battle", "battle"), this.area = "", this.teamA = new Array, this.teamB = new Array, this.runAwayCallback = null, this.victoryCallback = null, this.defeatCallback = null
 		}
 		return e.prototype = Object.create(Screen.prototype), e.prototype.create = function () {
 			this.game.prodigy.network.setZone(this), Screen.prototype.create.call(this, this.game.prodigy.battle.getAssets(this.screenName, this.teamA, this.teamB)), this.game.prodigy.player.saveEnabled = !1, this.addSoundButton()
@@ -56223,7 +56222,7 @@ var Battle = function () {
 		}, e.prototype.screenUpdate = function () {
 			Screen.prototype.screenUpdate.call(this), Util.isDefined(this.currentManager) && Util.isDefined(this.currentManager.update) && this.currentManager.update()
 		}, e.prototype.startCombat = function () {
-			this.game.add.tween(this.heartsA).to({
+			this.game.prodigy.player.heal(), this.game.add.tween(this.heartsA).to({
 				y: 30
 			}, 1e3, Phaser.Easing.Quadratic.Out).start(), (!this.teams[1].isBoss() || this.teams[1].showHearts()) && this.game.add.tween(this.heartsB).to({
 				y: 30
@@ -56242,13 +56241,13 @@ var Battle = function () {
 			if (this.game.prodigy.network.updateUserAbility(t), this.game.prodigy.player.getCurrentHearts(this.game) <= 0 && this.game.prodigy.player.changeCurrentHearts(2), "run" === e) this.runAwayCallback();
 			else if ("win" === e) {
 				for (var i = this.teams[1].getDefeated(), a = 0; a < i.length; a++) Util.isDefined(this.mods.quest) && this.game.prodigy.player.quests.defeatMonster(this.mods.zoneID, this.mods.quest, i[a].getID());
-				Util.isDefined(this.mods.quest) && this.game.prodigy.player.quests.defeatBoss(this.mods.zoneID, this.mods.quest), this.victoryCallback(this.mods, this.teams[1].getDefeated())
-			} else "lose" === e && (Util.isDefined(this.defeatCallback) && this.defeatCallback(), this.game.state.states.Faint.targetZone = this.defeatZone, this.game.state.start("Faint"))
+				Util.isDefined(this.mods.quest) && this.game.prodigy.player.quests.defeatBoss(this.mods.zoneID, this.mods.quest), this.victoryCallback(this.mods, this.teams[1].getDefeated(), this.game.prodigy.player.heal())
+			} else "lose" === e && (Util.isDefined(this.defeatCallback) && this.defeatCallback(), this.game.state.states.Academy.targetZone = this.defeatZone, this.game.prodigy.player.heal(), this.game.prodigy.world.teleport("town-1"))
 		}, e
 	}(),
 	PVP = function () {
 		function e(e) {
-			Screen.call(this, e, "Wizard Battle!", "battle", "battle"), this.area = "", this.teamA = new Array, this.teamB = new Array, this.runAwayCallback = null, this.victoryCallback = null, this.defeatCallback = null
+			Screen.call(this, e, "Player vs. Player!", "battle", "battle"), this.area = "", this.teamA = new Array, this.teamB = new Array, this.runAwayCallback = null, this.victoryCallback = null, this.defeatCallback = null
 		}
 		return e.prototype = Object.create(Screen.prototype), e.prototype.setupLoadingScreen = function () {
 			this.showChallenge()
@@ -58696,6 +58695,9 @@ Prodigy.Controller.BattleController = function (e) {
 	settings: function () {
 		this._menus.push(new Prodigy.Menu.SystemMenu(this.game, this.menuLayer))
 	},
+	credits: function () {
+		this._menus.push(new Prodigy.Menu.Credits(this.game, this.menuLayer))
+	},
 	map: function () {
 		this._menus.push(new Prodigy.Menu.WorldMap(this.game, this.menuLayer))
 	},
@@ -59365,7 +59367,7 @@ var Pathfinder = function () {
 	}, e
 }();
 Prodigy.GameObj = function (e) {
-	this.version = "version 1.30.0", this.version_definitive = "Definitive Edition version 1.0.4", this.player = new Player, this.assets = new Prodigy.Assets, this.load = new Prodigy.Loader(e), this.graphics = new Prodigy.Controller.GraphicsController(e), this.audio = new Prodigy.Controller.AudioController(e), this.mail = new Prodigy.MailController(e), this.battle = new Prodigy.Controller.BattleController(e), this.pvp = new Prodigy.Controller.PVPController(e), this.achievements = new Prodigy.Controller.AchievementController(e), this.open = new Prodigy.MenuFactory(e), this.effects = new Prodigy.EffectFactory(e), this.event = new Prodigy.EventFactory(e), this.dialogue = new Prodigy.DialogueFactory(e), this.education = new ExternalFactory(e), this.skin = new Prodigy.SkinFactory(e), this.create = new Prodigy.Factory.AdvGameObjectFactory(e), this.animation = new Prodigy.GenAnimation(e), this.chat = new Prodigy.ChatManager(e), this.network = new NetworkManager(e), this.bounty = new Prodigy.BountyManager(e), this.affixes = new Prodigy.AffixManager(e), this.attacks = new Prodigy.Attacks(e), this.messageListener = new Prodigy.Listener.MessageListener(e), this.world = new Prodigy.World(e), this.canvas = null, this.bmd = new Phaser.BitmapData(e, null, 1280, 720), this.math = Prodigy.Math, this.dialogues = new Prodigy.Dialogues, this.hints = new Prodigy.Hints, this.debug = new Prodigy.Debug(e), console.log("%c %c %c Prodigy " + this.version + " | patch 0 %c %c ", "background: #555", "background: #333", "background: #111; color: #eeeeee", "background: #333", "background: #555")
+	this.version = "version 1.30.0", this.version_definitive = "Definitive Edition version 1.0.4b", this.player = new Player, this.assets = new Prodigy.Assets, this.load = new Prodigy.Loader(e), this.graphics = new Prodigy.Controller.GraphicsController(e), this.audio = new Prodigy.Controller.AudioController(e), this.mail = new Prodigy.MailController(e), this.battle = new Prodigy.Controller.BattleController(e), this.pvp = new Prodigy.Controller.PVPController(e), this.achievements = new Prodigy.Controller.AchievementController(e), this.open = new Prodigy.MenuFactory(e), this.effects = new Prodigy.EffectFactory(e), this.event = new Prodigy.EventFactory(e), this.dialogue = new Prodigy.DialogueFactory(e), this.education = new ExternalFactory(e), this.skin = new Prodigy.SkinFactory(e), this.create = new Prodigy.Factory.AdvGameObjectFactory(e), this.animation = new Prodigy.GenAnimation(e), this.chat = new Prodigy.ChatManager(e), this.network = new NetworkManager(e), this.bounty = new Prodigy.BountyManager(e), this.affixes = new Prodigy.AffixManager(e), this.attacks = new Prodigy.Attacks(e), this.messageListener = new Prodigy.Listener.MessageListener(e), this.world = new Prodigy.World(e), this.canvas = null, this.bmd = new Phaser.BitmapData(e, null, 1280, 720), this.math = Prodigy.Math, this.dialogues = new Prodigy.Dialogues, this.hints = new Prodigy.Hints, this.debug = new Prodigy.Debug(e), console.log("%c %c %c Prodigy " + this.version + " | Definitive Edition version 1.0.4b %c %c ", "background: #555", "background: #333", "background: #111; color: #eeeeee", "background: #333", "background: #555")
 }, Prodigy.GameObj.prototype = {
 	constructor: Prodigy.GameObj,
 	init: function (e) {
