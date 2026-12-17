@@ -3407,6 +3407,94 @@ Prodigy.extends = function (e, t, i) {
 			w: 118,
 			h: 126
 		},
+		"monster-small-126": {
+			type: "sprite",
+			base: y,
+			url: "126.png",
+			x: 72
+		},
+		"monster-normal-126": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/monsters/",
+			url: "126.png",
+			x: 72,
+			w: 129,
+			h: 134
+		},
+		"monster-reduced-126": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/monsters/reduced/",
+			url: "126.png",
+			x: 36,
+			w: 57,
+			h: 67
+		},
+		"monster-small-127": {
+			type: "sprite",
+			base: y,
+			url: "127.png",
+			x: 134
+		},
+		"monster-normal-127": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/monsters/",
+			url: "127.png",
+			x: 134,
+			w: 379,
+			h: 378
+		},
+		"monster-reduced-127": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/monsters/reduced/",
+			url: "127.png",
+			x: 67,
+			w: 118,
+			h: 113
+		},
+		"monster-small-128": {
+			type: "sprite",
+			base: y,
+			url: "128.png",
+			x: 100
+		},
+		"monster-normal-128": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/monsters/",
+			url: "128.png",
+			x: 100,
+			w: 252,
+			h: 247
+		},
+		"monster-reduced-128": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/monsters/reduced/",
+			url: "128.png",
+			x: 50,
+			w: 127,
+			h: 109
+		},
+		"monster-small-129": {
+			type: "sprite",
+			base: y,
+			url: "129.png",
+			x: 128
+		},
+		"monster-normal-129": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/monsters/",
+			url: "129.png",
+			x: 128,
+			w: 292,
+			h: 293
+		},
+		"monster-reduced-129": {
+			type: "spritesheet",
+			base: "https://cdn.prodigygame.com/game/assets/images/monsters/reduced/",
+			url: "129.png",
+			x: 64,
+			w: 117,
+			h: 93
+		},
 		"monster-small-13": {
 			type: "sprite",
 			base: A,
@@ -6266,7 +6354,7 @@ Prodigy.extends = function (e, t, i) {
 		},
 		"reduced-outfit-male-38": {
 			type: "spritesheet",
-			base: e,
+			base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/outfits/male/reduced/",
 			url: "38.png",
 			x: 17,
 			y: 0,
@@ -10656,6 +10744,2760 @@ Prodigy.extends = function (e, t, i) {
 			w: 104,
 			h: 81
 		},
+		"normal-hair-male-9-1": {
+			type: "spritesheet",
+			base: h,
+			url: "1-1.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-10": {
+			type: "spritesheet",
+			base: h,
+			url: "1-10.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-11": {
+			type: "spritesheet",
+			base: h,
+			url: "1-11.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-12": {
+			type: "spritesheet",
+			base: h,
+			url: "1-12.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-13": {
+			type: "spritesheet",
+			base: h,
+			url: "1-13.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-14": {
+			type: "spritesheet",
+			base: h,
+			url: "1-14.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-15": {
+			type: "spritesheet",
+			base: h,
+			url: "1-15.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-16": {
+			type: "spritesheet",
+			base: h,
+			url: "1-16.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-2": {
+			type: "spritesheet",
+			base: h,
+			url: "1-2.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-3": {
+			type: "spritesheet",
+			base: h,
+			url: "1-3.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-4": {
+			type: "spritesheet",
+			base: h,
+			url: "1-4.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-5": {
+			type: "spritesheet",
+			base: h,
+			url: "1-5.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-6": {
+			type: "spritesheet",
+			base: h,
+			url: "1-6.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-7": {
+			type: "spritesheet",
+			base: h,
+			url: "1-7.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-8": {
+			type: "spritesheet",
+			base: h,
+			url: "1-8.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-9-9": {
+			type: "spritesheet",
+			base: h,
+			url: "1-9.png",
+			x: 54,
+			y: 77,
+			w: 120,
+			h: 107
+		},
+		"normal-hair-male-10-1": {
+			type: "spritesheet",
+			base: h,
+			url: "10-1.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-10": {
+			type: "spritesheet",
+			base: h,
+			url: "10-10.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-11": {
+			type: "spritesheet",
+			base: h,
+			url: "10-11.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-12": {
+			type: "spritesheet",
+			base: h,
+			url: "10-12.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-13": {
+			type: "spritesheet",
+			base: h,
+			url: "10-13.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-14": {
+			type: "spritesheet",
+			base: h,
+			url: "10-14.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-15": {
+			type: "spritesheet",
+			base: h,
+			url: "10-15.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-16": {
+			type: "spritesheet",
+			base: h,
+			url: "10-16.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-2": {
+			type: "spritesheet",
+			base: h,
+			url: "10-2.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-3": {
+			type: "spritesheet",
+			base: h,
+			url: "10-3.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-4": {
+			type: "spritesheet",
+			base: h,
+			url: "10-4.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-5": {
+			type: "spritesheet",
+			base: h,
+			url: "10-5.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-6": {
+			type: "spritesheet",
+			base: h,
+			url: "10-6.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-7": {
+			type: "spritesheet",
+			base: h,
+			url: "10-7.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-8": {
+			type: "spritesheet",
+			base: h,
+			url: "10-8.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-10-9": {
+			type: "spritesheet",
+			base: h,
+			url: "10-9.png",
+			x: 68,
+			y: 77,
+			w: 108,
+			h: 102
+		},
+		"normal-hair-male-11-1": {
+			type: "spritesheet",
+			base: h,
+			url: "11-1.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-10": {
+			type: "spritesheet",
+			base: h,
+			url: "11-10.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-11": {
+			type: "spritesheet",
+			base: h,
+			url: "11-11.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-12": {
+			type: "spritesheet",
+			base: h,
+			url: "11-12.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-13": {
+			type: "spritesheet",
+			base: h,
+			url: "11-13.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-14": {
+			type: "spritesheet",
+			base: h,
+			url: "11-14.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-15": {
+			type: "spritesheet",
+			base: h,
+			url: "11-15.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-16": {
+			type: "spritesheet",
+			base: h,
+			url: "11-16.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-2": {
+			type: "spritesheet",
+			base: h,
+			url: "11-2.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-3": {
+			type: "spritesheet",
+			base: h,
+			url: "11-3.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-4": {
+			type: "spritesheet",
+			base: h,
+			url: "11-4.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-5": {
+			type: "spritesheet",
+			base: h,
+			url: "11-5.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-6": {
+			type: "spritesheet",
+			base: h,
+			url: "11-6.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-7": {
+			type: "spritesheet",
+			base: h,
+			url: "11-7.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-8": {
+			type: "spritesheet",
+			base: h,
+			url: "11-8.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-11-9": {
+			type: "spritesheet",
+			base: h,
+			url: "11-9.png",
+			x: 68,
+			y: 77,
+			w: 106,
+			h: 102
+		},
+		"normal-hair-male-12-1": {
+			type: "spritesheet",
+			base: h,
+			url: "12-1.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-10": {
+			type: "spritesheet",
+			base: h,
+			url: "12-10.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-11": {
+			type: "spritesheet",
+			base: h,
+			url: "12-11.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-12": {
+			type: "spritesheet",
+			base: h,
+			url: "12-12.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-13": {
+			type: "spritesheet",
+			base: h,
+			url: "12-13.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-14": {
+			type: "spritesheet",
+			base: h,
+			url: "12-14.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-15": {
+			type: "spritesheet",
+			base: h,
+			url: "12-15.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-16": {
+			type: "spritesheet",
+			base: h,
+			url: "12-16.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-2": {
+			type: "spritesheet",
+			base: h,
+			url: "12-2.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-3": {
+			type: "spritesheet",
+			base: h,
+			url: "12-3.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-4": {
+			type: "spritesheet",
+			base: h,
+			url: "12-4.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-5": {
+			type: "spritesheet",
+			base: h,
+			url: "12-5.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-6": {
+			type: "spritesheet",
+			base: h,
+			url: "12-6.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-7": {
+			type: "spritesheet",
+			base: h,
+			url: "12-7.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-8": {
+			type: "spritesheet",
+			base: h,
+			url: "12-8.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-12-9": {
+			type: "spritesheet",
+			base: h,
+			url: "12-9.png",
+			x: 68,
+			y: 75,
+			w: 106,
+			h: 104
+		},
+		"normal-hair-male-13-1": {
+			type: "spritesheet",
+			base: h,
+			url: "13-1.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-10": {
+			type: "spritesheet",
+			base: h,
+			url: "13-10.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-11": {
+			type: "spritesheet",
+			base: h,
+			url: "13-11.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-12": {
+			type: "spritesheet",
+			base: h,
+			url: "13-12.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-13": {
+			type: "spritesheet",
+			base: h,
+			url: "13-13.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-14": {
+			type: "spritesheet",
+			base: h,
+			url: "13-14.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-15": {
+			type: "spritesheet",
+			base: h,
+			url: "13-15.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-16": {
+			type: "spritesheet",
+			base: h,
+			url: "13-16.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-2": {
+			type: "spritesheet",
+			base: h,
+			url: "13-2.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-3": {
+			type: "spritesheet",
+			base: h,
+			url: "13-3.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-4": {
+			type: "spritesheet",
+			base: h,
+			url: "13-4.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-5": {
+			type: "spritesheet",
+			base: h,
+			url: "13-5.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-6": {
+			type: "spritesheet",
+			base: h,
+			url: "13-6.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-7": {
+			type: "spritesheet",
+			base: h,
+			url: "13-7.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-8": {
+			type: "spritesheet",
+			base: h,
+			url: "13-8.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-13-9": {
+			type: "spritesheet",
+			base: h,
+			url: "13-9.png",
+			x: 48,
+			y: 77,
+			w: 126,
+			h: 110
+		},
+		"normal-hair-male-14-1": {
+			type: "spritesheet",
+			base: h,
+			url: "14-1.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-10": {
+			type: "spritesheet",
+			base: h,
+			url: "14-10.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-11": {
+			type: "spritesheet",
+			base: h,
+			url: "14-11.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-12": {
+			type: "spritesheet",
+			base: h,
+			url: "14-12.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-13": {
+			type: "spritesheet",
+			base: h,
+			url: "14-13.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-14": {
+			type: "spritesheet",
+			base: h,
+			url: "14-14.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-15": {
+			type: "spritesheet",
+			base: h,
+			url: "14-15.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-16": {
+			type: "spritesheet",
+			base: h,
+			url: "14-16.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-2": {
+			type: "spritesheet",
+			base: h,
+			url: "14-2.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-3": {
+			type: "spritesheet",
+			base: h,
+			url: "14-3.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-4": {
+			type: "spritesheet",
+			base: h,
+			url: "14-4.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-5": {
+			type: "spritesheet",
+			base: h,
+			url: "14-5.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-6": {
+			type: "spritesheet",
+			base: h,
+			url: "14-6.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-7": {
+			type: "spritesheet",
+			base: h,
+			url: "14-7.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-8": {
+			type: "spritesheet",
+			base: h,
+			url: "14-8.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-14-9": {
+			type: "spritesheet",
+			base: h,
+			url: "14-9.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-1": {
+			type: "spritesheet",
+			base: h,
+			url: "15-1.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-10": {
+			type: "spritesheet",
+			base: h,
+			url: "15-10.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-11": {
+			type: "spritesheet",
+			base: h,
+			url: "15-11.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-12": {
+			type: "spritesheet",
+			base: h,
+			url: "15-12.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-13": {
+			type: "spritesheet",
+			base: h,
+			url: "15-13.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-14": {
+			type: "spritesheet",
+			base: h,
+			url: "15-14.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-15": {
+			type: "spritesheet",
+			base: h,
+			url: "15-15.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-16": {
+			type: "spritesheet",
+			base: h,
+			url: "15-16.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-2": {
+			type: "spritesheet",
+			base: h,
+			url: "15-2.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-3": {
+			type: "spritesheet",
+			base: h,
+			url: "15-3.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-4": {
+			type: "spritesheet",
+			base: h,
+			url: "15-4.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-5": {
+			type: "spritesheet",
+			base: h,
+			url: "15-5.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-6": {
+			type: "spritesheet",
+			base: h,
+			url: "15-6.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-7": {
+			type: "spritesheet",
+			base: h,
+			url: "15-7.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-8": {
+			type: "spritesheet",
+			base: h,
+			url: "15-8.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-15-9": {
+			type: "spritesheet",
+			base: h,
+			url: "15-9.png",
+			x: 48,
+			y: 74,
+			w: 125,
+			h: 111
+		},
+		"normal-hair-male-16-1": {
+			type: "spritesheet",
+			base: h,
+			url: "2-1.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-10": {
+			type: "spritesheet",
+			base: h,
+			url: "2-10.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-11": {
+			type: "spritesheet",
+			base: h,
+			url: "2-11.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-12": {
+			type: "spritesheet",
+			base: h,
+			url: "2-12.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-13": {
+			type: "spritesheet",
+			base: h,
+			url: "2-13.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-14": {
+			type: "spritesheet",
+			base: h,
+			url: "2-14.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-15": {
+			type: "spritesheet",
+			base: h,
+			url: "2-15.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-16": {
+			type: "spritesheet",
+			base: h,
+			url: "2-16.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-2": {
+			type: "spritesheet",
+			base: h,
+			url: "2-2.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-3": {
+			type: "spritesheet",
+			base: h,
+			url: "2-3.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-4": {
+			type: "spritesheet",
+			base: h,
+			url: "2-4.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-5": {
+			type: "spritesheet",
+			base: h,
+			url: "2-5.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-6": {
+			type: "spritesheet",
+			base: h,
+			url: "2-6.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-7": {
+			type: "spritesheet",
+			base: h,
+			url: "2-7.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-8": {
+			type: "spritesheet",
+			base: h,
+			url: "2-8.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-16-9": {
+			type: "spritesheet",
+			base: h,
+			url: "2-9.png",
+			x: 54,
+			y: 77,
+			w: 122,
+			h: 107
+		},
+		"normal-hair-male-17-1": {
+			type: "spritesheet",
+			base: h,
+			url: "3-1.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-10": {
+			type: "spritesheet",
+			base: h,
+			url: "3-10.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-11": {
+			type: "spritesheet",
+			base: h,
+			url: "3-11.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-12": {
+			type: "spritesheet",
+			base: h,
+			url: "3-12.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-13": {
+			type: "spritesheet",
+			base: h,
+			url: "3-13.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-14": {
+			type: "spritesheet",
+			base: h,
+			url: "3-14.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-15": {
+			type: "spritesheet",
+			base: h,
+			url: "3-15.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-16": {
+			type: "spritesheet",
+			base: h,
+			url: "3-16.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-2": {
+			type: "spritesheet",
+			base: h,
+			url: "3-2.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-3": {
+			type: "spritesheet",
+			base: h,
+			url: "3-3.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-4": {
+			type: "spritesheet",
+			base: h,
+			url: "3-4.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-5": {
+			type: "spritesheet",
+			base: h,
+			url: "3-5.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-6": {
+			type: "spritesheet",
+			base: h,
+			url: "3-6.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-7": {
+			type: "spritesheet",
+			base: h,
+			url: "3-7.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-8": {
+			type: "spritesheet",
+			base: h,
+			url: "3-8.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-17-9": {
+			type: "spritesheet",
+			base: h,
+			url: "3-9.png",
+			x: 54,
+			y: 77,
+			w: 134,
+			h: 107
+		},
+		"normal-hair-male-18-1": {
+			type: "spritesheet",
+			base: h,
+			url: "4-1.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-10": {
+			type: "spritesheet",
+			base: h,
+			url: "4-10.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-11": {
+			type: "spritesheet",
+			base: h,
+			url: "4-11.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-12": {
+			type: "spritesheet",
+			base: h,
+			url: "4-12.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-13": {
+			type: "spritesheet",
+			base: h,
+			url: "4-13.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-14": {
+			type: "spritesheet",
+			base: h,
+			url: "4-14.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-15": {
+			type: "spritesheet",
+			base: h,
+			url: "4-15.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-16": {
+			type: "spritesheet",
+			base: h,
+			url: "4-16.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-2": {
+			type: "spritesheet",
+			base: h,
+			url: "4-2.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-3": {
+			type: "spritesheet",
+			base: h,
+			url: "4-3.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-4": {
+			type: "spritesheet",
+			base: h,
+			url: "4-4.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-5": {
+			type: "spritesheet",
+			base: h,
+			url: "4-5.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-6": {
+			type: "spritesheet",
+			base: h,
+			url: "4-6.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-7": {
+			type: "spritesheet",
+			base: h,
+			url: "4-7.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-8": {
+			type: "spritesheet",
+			base: h,
+			url: "4-8.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-18-9": {
+			type: "spritesheet",
+			base: h,
+			url: "4-9.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-1": {
+			type: "spritesheet",
+			base: h,
+			url: "5-1.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-10": {
+			type: "spritesheet",
+			base: h,
+			url: "5-10.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-11": {
+			type: "spritesheet",
+			base: h,
+			url: "5-11.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-12": {
+			type: "spritesheet",
+			base: h,
+			url: "5-12.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-13": {
+			type: "spritesheet",
+			base: h,
+			url: "5-13.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-14": {
+			type: "spritesheet",
+			base: h,
+			url: "5-14.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-15": {
+			type: "spritesheet",
+			base: h,
+			url: "5-15.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-16": {
+			type: "spritesheet",
+			base: h,
+			url: "5-16.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-2": {
+			type: "spritesheet",
+			base: h,
+			url: "5-2.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-3": {
+			type: "spritesheet",
+			base: h,
+			url: "5-3.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-4": {
+			type: "spritesheet",
+			base: h,
+			url: "5-4.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-5": {
+			type: "spritesheet",
+			base: h,
+			url: "5-5.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-6": {
+			type: "spritesheet",
+			base: h,
+			url: "5-6.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-7": {
+			type: "spritesheet",
+			base: h,
+			url: "5-7.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-8": {
+			type: "spritesheet",
+			base: h,
+			url: "5-8.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-19-9": {
+			type: "spritesheet",
+			base: h,
+			url: "5-9.png",
+			x: 54,
+			y: 77,
+			w: 119,
+			h: 107
+		},
+		"normal-hair-male-20-1": {
+			type: "spritesheet",
+			base: h,
+			url: "6-1.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-10": {
+			type: "spritesheet",
+			base: h,
+			url: "6-10.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-11": {
+			type: "spritesheet",
+			base: h,
+			url: "6-11.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-12": {
+			type: "spritesheet",
+			base: h,
+			url: "6-12.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-13": {
+			type: "spritesheet",
+			base: h,
+			url: "6-13.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-14": {
+			type: "spritesheet",
+			base: h,
+			url: "6-14.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-15": {
+			type: "spritesheet",
+			base: h,
+			url: "6-15.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-16": {
+			type: "spritesheet",
+			base: h,
+			url: "6-16.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-2": {
+			type: "spritesheet",
+			base: h,
+			url: "6-2.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-3": {
+			type: "spritesheet",
+			base: h,
+			url: "6-3.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-4": {
+			type: "spritesheet",
+			base: h,
+			url: "6-4.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-5": {
+			type: "spritesheet",
+			base: h,
+			url: "6-5.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-6": {
+			type: "spritesheet",
+			base: h,
+			url: "6-6.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-7": {
+			type: "spritesheet",
+			base: h,
+			url: "6-7.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-8": {
+			type: "spritesheet",
+			base: h,
+			url: "6-8.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-20-9": {
+			type: "spritesheet",
+			base: h,
+			url: "6-9.png",
+			x: 48,
+			y: 77,
+			w: 140,
+			h: 110
+		},
+		"normal-hair-male-21-1": {
+			type: "spritesheet",
+			base: h,
+			url: "7-1.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-10": {
+			type: "spritesheet",
+			base: h,
+			url: "7-10.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-11": {
+			type: "spritesheet",
+			base: h,
+			url: "7-11.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-12": {
+			type: "spritesheet",
+			base: h,
+			url: "7-12.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-13": {
+			type: "spritesheet",
+			base: h,
+			url: "7-13.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-14": {
+			type: "spritesheet",
+			base: h,
+			url: "7-14.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-15": {
+			type: "spritesheet",
+			base: h,
+			url: "7-15.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-16": {
+			type: "spritesheet",
+			base: h,
+			url: "7-16.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-2": {
+			type: "spritesheet",
+			base: h,
+			url: "7-2.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-3": {
+			type: "spritesheet",
+			base: h,
+			url: "7-3.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-4": {
+			type: "spritesheet",
+			base: h,
+			url: "7-4.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-5": {
+			type: "spritesheet",
+			base: h,
+			url: "7-5.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-6": {
+			type: "spritesheet",
+			base: h,
+			url: "7-6.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-7": {
+			type: "spritesheet",
+			base: h,
+			url: "7-7.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-8": {
+			type: "spritesheet",
+			base: h,
+			url: "7-8.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-21-9": {
+			type: "spritesheet",
+			base: h,
+			url: "7-9.png",
+			x: 75,
+			y: 74,
+			w: 98,
+			h: 93
+		},
+		"normal-hair-male-22-1": {
+			type: "spritesheet",
+			base: h,
+			url: "8-1.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-10": {
+			type: "spritesheet",
+			base: h,
+			url: "8-10.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-11": {
+			type: "spritesheet",
+			base: h,
+			url: "8-11.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-12": {
+			type: "spritesheet",
+			base: h,
+			url: "8-12.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-13": {
+			type: "spritesheet",
+			base: h,
+			url: "8-13.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-14": {
+			type: "spritesheet",
+			base: h,
+			url: "8-14.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-15": {
+			type: "spritesheet",
+			base: h,
+			url: "8-15.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-16": {
+			type: "spritesheet",
+			base: h,
+			url: "8-16.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-2": {
+			type: "spritesheet",
+			base: h,
+			url: "8-2.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-3": {
+			type: "spritesheet",
+			base: h,
+			url: "8-3.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-4": {
+			type: "spritesheet",
+			base: h,
+			url: "8-4.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-5": {
+			type: "spritesheet",
+			base: h,
+			url: "8-5.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-6": {
+			type: "spritesheet",
+			base: h,
+			url: "8-6.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-7": {
+			type: "spritesheet",
+			base: h,
+			url: "8-7.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-8": {
+			type: "spritesheet",
+			base: h,
+			url: "8-8.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-22-9": {
+			type: "spritesheet",
+			base: h,
+			url: "8-9.png",
+			x: 73,
+			y: 75,
+			w: 101,
+			h: 90
+		},
+		"normal-hair-male-23-1": {
+			type: "spritesheet",
+			base: h,
+			url: "9-1.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-10": {
+			type: "spritesheet",
+			base: h,
+			url: "9-10.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-11": {
+			type: "spritesheet",
+			base: h,
+			url: "9-11.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-12": {
+			type: "spritesheet",
+			base: h,
+			url: "9-12.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-13": {
+			type: "spritesheet",
+			base: h,
+			url: "9-13.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-14": {
+			type: "spritesheet",
+			base: h,
+			url: "9-14.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-15": {
+			type: "spritesheet",
+			base: h,
+			url: "9-15.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-16": {
+			type: "spritesheet",
+			base: h,
+			url: "9-16.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-2": {
+			type: "spritesheet",
+			base: h,
+			url: "9-2.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-3": {
+			type: "spritesheet",
+			base: h,
+			url: "9-3.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-4": {
+			type: "spritesheet",
+			base: h,
+			url: "9-4.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-5": {
+			type: "spritesheet",
+			base: h,
+			url: "9-5.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-6": {
+			type: "spritesheet",
+			base: h,
+			url: "9-6.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-7": {
+			type: "spritesheet",
+			base: h,
+			url: "9-7.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-8": {
+			type: "spritesheet",
+			base: h,
+			url: "9-8.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+		},
+		"normal-hair-male-23-9": {
+			type: "spritesheet",
+			base: h,
+			url: "9-9.png",
+			x: 75,
+			y: 77,
+			w: 113,
+			h: 88
+                        },
+                        "normal-hair-male-24-1": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-2": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-3": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-4": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-5": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-6": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-7": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-8": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-9": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-10": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-11": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-12": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-13": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-14": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-15": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-24-16": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-male-undefined-undefined": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-1": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-2": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-3": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-4": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-5": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-6": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-7": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-8": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-9": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-10": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-11": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-12": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-13": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-14": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-15": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "normal-hair-female-24-16": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-1": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-2": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-3": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-4": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-5": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-6": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-7": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-8": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-9": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-10": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-11": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-12": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-13": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-14": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-15": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-female-24-16": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-1": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-2": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-3": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-4": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-5": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-6": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-7": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-8": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-9": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-10": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-11": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-12": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-13": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-14": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-15": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-24-16": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+                        },
+                        "reduced-hair-male-undefined-undefined": {
+                                type: "spritesheet",
+                                base: "https://ao28th28thedev.github.io/prodidows/1-10-0/images/hair/",
+                                url: "0-1.png",
+                                x: 88,
+                                y: 74,
+                                w: 90,
+                                h: 75
+		},
 		"reduced-hair-male-1-1": {
 			type: "spritesheet",
 			base: i,
@@ -11297,7 +14139,7 @@ Prodigy.extends = function (e, t, i) {
 		},
 		"reduced-hair-male-5-16": {
 			type: "spritesheet",
-			base: i,
+			base: "https://ao28th28thedev.github.io/Ao28th28thedev/oldprodigy/pde1221/assets/images/player/reduced/male/hair/",
 			url: "5-16.png",
 			x: 42,
 			y: 44,
@@ -11807,6 +14649,2166 @@ Prodigy.extends = function (e, t, i) {
 			y: 44,
 			w: 50,
 			h: 40
+		},
+		"reduced-hair-male-9-1": {
+			type: "spritesheet",
+			base: a,
+			url: "1-1.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-10": {
+			type: "spritesheet",
+			base: a,
+			url: "1-10.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-11": {
+			type: "spritesheet",
+			base: a,
+			url: "1-11.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-12": {
+			type: "spritesheet",
+			base: a,
+			url: "1-12.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-13": {
+			type: "spritesheet",
+			base: a,
+			url: "1-13.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-14": {
+			type: "spritesheet",
+			base: a,
+			url: "1-14.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-15": {
+			type: "spritesheet",
+			base: a,
+			url: "1-15.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-16": {
+			type: "spritesheet",
+			base: a,
+			url: "1-16.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-2": {
+			type: "spritesheet",
+			base: a,
+			url: "1-2.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-3": {
+			type: "spritesheet",
+			base: a,
+			url: "1-3.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-4": {
+			type: "spritesheet",
+			base: a,
+			url: "1-4.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-5": {
+			type: "spritesheet",
+			base: a,
+			url: "1-5.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-6": {
+			type: "spritesheet",
+			base: a,
+			url: "1-6.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-7": {
+			type: "spritesheet",
+			base: a,
+			url: "1-7.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-8": {
+			type: "spritesheet",
+			base: a,
+			url: "1-8.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-9-9": {
+			type: "spritesheet",
+			base: a,
+			url: "1-9.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-10-1": {
+			type: "spritesheet",
+			base: a,
+			url: "10-1.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-10": {
+			type: "spritesheet",
+			base: a,
+			url: "10-10.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-11": {
+			type: "spritesheet",
+			base: a,
+			url: "10-11.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-12": {
+			type: "spritesheet",
+			base: a,
+			url: "10-12.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-13": {
+			type: "spritesheet",
+			base: a,
+			url: "10-13.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-14": {
+			type: "spritesheet",
+			base: a,
+			url: "10-14.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-15": {
+			type: "spritesheet",
+			base: a,
+			url: "10-15.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-16": {
+			type: "spritesheet",
+			base: a,
+			url: "10-16.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-2": {
+			type: "spritesheet",
+			base: a,
+			url: "10-2.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-3": {
+			type: "spritesheet",
+			base: a,
+			url: "10-3.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-4": {
+			type: "spritesheet",
+			base: a,
+			url: "10-4.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-5": {
+			type: "spritesheet",
+			base: a,
+			url: "10-5.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-6": {
+			type: "spritesheet",
+			base: a,
+			url: "10-6.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-7": {
+			type: "spritesheet",
+			base: a,
+			url: "10-7.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-8": {
+			type: "spritesheet",
+			base: a,
+			url: "10-8.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-10-9": {
+			type: "spritesheet",
+			base: a,
+			url: "10-9.png",
+			x: 33,
+			y: 46,
+			w: 53,
+			h: 50
+		},
+		"reduced-hair-male-11-1": {
+			type: "spritesheet",
+			base: a,
+			url: "11-1.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-10": {
+			type: "spritesheet",
+			base: a,
+			url: "11-10.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-11": {
+			type: "spritesheet",
+			base: a,
+			url: "11-11.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-12": {
+			type: "spritesheet",
+			base: a,
+			url: "11-12.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-13": {
+			type: "spritesheet",
+			base: a,
+			url: "11-13.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-14": {
+			type: "spritesheet",
+			base: a,
+			url: "11-14.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-15": {
+			type: "spritesheet",
+			base: a,
+			url: "11-15.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-16": {
+			type: "spritesheet",
+			base: a,
+			url: "11-16.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-2": {
+			type: "spritesheet",
+			base: a,
+			url: "11-2.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-3": {
+			type: "spritesheet",
+			base: a,
+			url: "11-3.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-4": {
+			type: "spritesheet",
+			base: a,
+			url: "11-4.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-5": {
+			type: "spritesheet",
+			base: a,
+			url: "11-5.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-6": {
+			type: "spritesheet",
+			base: a,
+			url: "11-6.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-7": {
+			type: "spritesheet",
+			base: a,
+			url: "11-7.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-8": {
+			type: "spritesheet",
+			base: a,
+			url: "11-8.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-11-9": {
+			type: "spritesheet",
+			base: a,
+			url: "11-9.png",
+			x: 33,
+			y: 46,
+			w: 52,
+			h: 50
+		},
+		"reduced-hair-male-12-1": {
+			type: "spritesheet",
+			base: a,
+			url: "12-1.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-10": {
+			type: "spritesheet",
+			base: a,
+			url: "12-10.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-11": {
+			type: "spritesheet",
+			base: a,
+			url: "12-11.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-12": {
+			type: "spritesheet",
+			base: a,
+			url: "12-12.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-13": {
+			type: "spritesheet",
+			base: a,
+			url: "12-13.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-14": {
+			type: "spritesheet",
+			base: a,
+			url: "12-14.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-15": {
+			type: "spritesheet",
+			base: a,
+			url: "12-15.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-16": {
+			type: "spritesheet",
+			base: a,
+			url: "12-16.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-2": {
+			type: "spritesheet",
+			base: a,
+			url: "12-2.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-3": {
+			type: "spritesheet",
+			base: a,
+			url: "12-3.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-4": {
+			type: "spritesheet",
+			base: a,
+			url: "12-4.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-5": {
+			type: "spritesheet",
+			base: a,
+			url: "12-5.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-6": {
+			type: "spritesheet",
+			base: a,
+			url: "12-6.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-7": {
+			type: "spritesheet",
+			base: a,
+			url: "12-7.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-8": {
+			type: "spritesheet",
+			base: a,
+			url: "12-8.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-12-9": {
+			type: "spritesheet",
+			base: a,
+			url: "12-9.png",
+			x: 33,
+			y: 44,
+			w: 52,
+			h: 52
+		},
+		"reduced-hair-male-13-1": {
+			type: "spritesheet",
+			base: a,
+			url: "13-1.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-10": {
+			type: "spritesheet",
+			base: a,
+			url: "13-10.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-11": {
+			type: "spritesheet",
+			base: a,
+			url: "13-11.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-12": {
+			type: "spritesheet",
+			base: a,
+			url: "13-12.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-13": {
+			type: "spritesheet",
+			base: a,
+			url: "13-13.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-14": {
+			type: "spritesheet",
+			base: a,
+			url: "13-14.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-15": {
+			type: "spritesheet",
+			base: a,
+			url: "13-15.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-16": {
+			type: "spritesheet",
+			base: a,
+			url: "13-16.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-2": {
+			type: "spritesheet",
+			base: a,
+			url: "13-2.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-3": {
+			type: "spritesheet",
+			base: a,
+			url: "13-3.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-4": {
+			type: "spritesheet",
+			base: a,
+			url: "13-4.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-5": {
+			type: "spritesheet",
+			base: a,
+			url: "13-5.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-6": {
+			type: "spritesheet",
+			base: a,
+			url: "13-6.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-7": {
+			type: "spritesheet",
+			base: a,
+			url: "13-7.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-8": {
+			type: "spritesheet",
+			base: a,
+			url: "13-8.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-13-9": {
+			type: "spritesheet",
+			base: a,
+			url: "13-9.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-1": {
+			type: "spritesheet",
+			base: a,
+			url: "14-1.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-10": {
+			type: "spritesheet",
+			base: a,
+			url: "14-10.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-11": {
+			type: "spritesheet",
+			base: a,
+			url: "14-11.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-12": {
+			type: "spritesheet",
+			base: a,
+			url: "14-12.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-13": {
+			type: "spritesheet",
+			base: a,
+			url: "14-13.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-14": {
+			type: "spritesheet",
+			base: a,
+			url: "14-14.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-15": {
+			type: "spritesheet",
+			base: a,
+			url: "14-15.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-16": {
+			type: "spritesheet",
+			base: a,
+			url: "14-16.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-2": {
+			type: "spritesheet",
+			base: a,
+			url: "14-2.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-3": {
+			type: "spritesheet",
+			base: a,
+			url: "14-3.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-4": {
+			type: "spritesheet",
+			base: a,
+			url: "14-4.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-5": {
+			type: "spritesheet",
+			base: a,
+			url: "14-5.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-6": {
+			type: "spritesheet",
+			base: a,
+			url: "14-6.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-7": {
+			type: "spritesheet",
+			base: a,
+			url: "14-7.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-8": {
+			type: "spritesheet",
+			base: a,
+			url: "14-8.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-14-9": {
+			type: "spritesheet",
+			base: a,
+			url: "14-9.png",
+			x: 22,
+			y: 46,
+			w: 63,
+			h: 55
+		},
+		"reduced-hair-male-15-1": {
+			type: "spritesheet",
+			base: a,
+			url: "15-1.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-10": {
+			type: "spritesheet",
+			base: a,
+			url: "15-10.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-11": {
+			type: "spritesheet",
+			base: a,
+			url: "15-11.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-12": {
+			type: "spritesheet",
+			base: a,
+			url: "15-12.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-13": {
+			type: "spritesheet",
+			base: a,
+			url: "15-13.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-14": {
+			type: "spritesheet",
+			base: a,
+			url: "15-14.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-15": {
+			type: "spritesheet",
+			base: a,
+			url: "15-15.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-16": {
+			type: "spritesheet",
+			base: a,
+			url: "15-16.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-2": {
+			type: "spritesheet",
+			base: a,
+			url: "15-2.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-3": {
+			type: "spritesheet",
+			base: a,
+			url: "15-3.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-4": {
+			type: "spritesheet",
+			base: a,
+			url: "15-4.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-5": {
+			type: "spritesheet",
+			base: a,
+			url: "15-5.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-6": {
+			type: "spritesheet",
+			base: a,
+			url: "15-6.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-7": {
+			type: "spritesheet",
+			base: a,
+			url: "15-7.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-8": {
+			type: "spritesheet",
+			base: a,
+			url: "15-8.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-15-9": {
+			type: "spritesheet",
+			base: a,
+			url: "15-9.png",
+			x: 22,
+			y: 46,
+			w: 64,
+			h: 55
+		},
+		"reduced-hair-male-16-1": {
+			type: "spritesheet",
+			base: a,
+			url: "2-1.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-10": {
+			type: "spritesheet",
+			base: a,
+			url: "2-10.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-11": {
+			type: "spritesheet",
+			base: a,
+			url: "2-11.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-12": {
+			type: "spritesheet",
+			base: a,
+			url: "2-12.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-13": {
+			type: "spritesheet",
+			base: a,
+			url: "2-13.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-14": {
+			type: "spritesheet",
+			base: a,
+			url: "2-14.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-15": {
+			type: "spritesheet",
+			base: a,
+			url: "2-15.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-16": {
+			type: "spritesheet",
+			base: a,
+			url: "2-16.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-2": {
+			type: "spritesheet",
+			base: a,
+			url: "2-2.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-3": {
+			type: "spritesheet",
+			base: a,
+			url: "2-3.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-4": {
+			type: "spritesheet",
+			base: a,
+			url: "2-4.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-5": {
+			type: "spritesheet",
+			base: a,
+			url: "2-5.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-6": {
+			type: "spritesheet",
+			base: a,
+			url: "2-6.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-7": {
+			type: "spritesheet",
+			base: a,
+			url: "2-7.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-8": {
+			type: "spritesheet",
+			base: a,
+			url: "2-8.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-16-9": {
+			type: "spritesheet",
+			base: a,
+			url: "2-9.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-17-1": {
+			type: "spritesheet",
+			base: a,
+			url: "3-1.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-10": {
+			type: "spritesheet",
+			base: a,
+			url: "3-10.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-11": {
+			type: "spritesheet",
+			base: a,
+			url: "3-11.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-12": {
+			type: "spritesheet",
+			base: a,
+			url: "3-12.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-13": {
+			type: "spritesheet",
+			base: a,
+			url: "3-13.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-14": {
+			type: "spritesheet",
+			base: a,
+			url: "3-14.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-15": {
+			type: "spritesheet",
+			base: a,
+			url: "3-15.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-16": {
+			type: "spritesheet",
+			base: a,
+			url: "3-16.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-2": {
+			type: "spritesheet",
+			base: a,
+			url: "3-2.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-3": {
+			type: "spritesheet",
+			base: a,
+			url: "3-3.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-4": {
+			type: "spritesheet",
+			base: a,
+			url: "3-4.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-5": {
+			type: "spritesheet",
+			base: a,
+			url: "3-5.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-6": {
+			type: "spritesheet",
+			base: a,
+			url: "3-6.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-7": {
+			type: "spritesheet",
+			base: a,
+			url: "3-7.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-8": {
+			type: "spritesheet",
+			base: a,
+			url: "3-8.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-17-9": {
+			type: "spritesheet",
+			base: a,
+			url: "3-9.png",
+			x: 25,
+			y: 46,
+			w: 70,
+			h: 54
+		},
+		"reduced-hair-male-18-1": {
+			type: "spritesheet",
+			base: a,
+			url: "4-1.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-10": {
+			type: "spritesheet",
+			base: a,
+			url: "4-10.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-11": {
+			type: "spritesheet",
+			base: a,
+			url: "4-11.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-12": {
+			type: "spritesheet",
+			base: a,
+			url: "4-12.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-13": {
+			type: "spritesheet",
+			base: a,
+			url: "4-13.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-14": {
+			type: "spritesheet",
+			base: a,
+			url: "4-14.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-15": {
+			type: "spritesheet",
+			base: a,
+			url: "4-15.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-16": {
+			type: "spritesheet",
+			base: a,
+			url: "4-16.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-2": {
+			type: "spritesheet",
+			base: a,
+			url: "4-2.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-3": {
+			type: "spritesheet",
+			base: a,
+			url: "4-3.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-4": {
+			type: "spritesheet",
+			base: a,
+			url: "4-4.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-5": {
+			type: "spritesheet",
+			base: a,
+			url: "4-5.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-6": {
+			type: "spritesheet",
+			base: a,
+			url: "4-6.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-7": {
+			type: "spritesheet",
+			base: a,
+			url: "4-7.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-8": {
+			type: "spritesheet",
+			base: a,
+			url: "4-8.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-18-9": {
+			type: "spritesheet",
+			base: a,
+			url: "4-9.png",
+			x: 25,
+			y: 46,
+			w: 61,
+			h: 54
+		},
+		"reduced-hair-male-19-1": {
+			type: "spritesheet",
+			base: a,
+			url: "5-1.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-10": {
+			type: "spritesheet",
+			base: a,
+			url: "5-10.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-11": {
+			type: "spritesheet",
+			base: a,
+			url: "5-11.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-12": {
+			type: "spritesheet",
+			base: a,
+			url: "5-12.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-13": {
+			type: "spritesheet",
+			base: a,
+			url: "5-13.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-14": {
+			type: "spritesheet",
+			base: a,
+			url: "5-14.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-15": {
+			type: "spritesheet",
+			base: a,
+			url: "5-15.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-16": {
+			type: "spritesheet",
+			base: a,
+			url: "5-16.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-2": {
+			type: "spritesheet",
+			base: a,
+			url: "5-2.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-3": {
+			type: "spritesheet",
+			base: a,
+			url: "5-3.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-4": {
+			type: "spritesheet",
+			base: a,
+			url: "5-4.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-5": {
+			type: "spritesheet",
+			base: a,
+			url: "5-5.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-6": {
+			type: "spritesheet",
+			base: a,
+			url: "5-6.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-7": {
+			type: "spritesheet",
+			base: a,
+			url: "5-7.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-8": {
+			type: "spritesheet",
+			base: a,
+			url: "5-8.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-19-9": {
+			type: "spritesheet",
+			base: a,
+			url: "5-9.png",
+			x: 25,
+			y: 46,
+			w: 60,
+			h: 54
+		},
+		"reduced-hair-male-20-1": {
+			type: "spritesheet",
+			base: a,
+			url: "6-1.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-10": {
+			type: "spritesheet",
+			base: a,
+			url: "6-10.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-11": {
+			type: "spritesheet",
+			base: a,
+			url: "6-11.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-12": {
+			type: "spritesheet",
+			base: a,
+			url: "6-12.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-13": {
+			type: "spritesheet",
+			base: a,
+			url: "6-13.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-14": {
+			type: "spritesheet",
+			base: a,
+			url: "6-14.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-15": {
+			type: "spritesheet",
+			base: a,
+			url: "6-15.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-16": {
+			type: "spritesheet",
+			base: a,
+			url: "6-16.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-2": {
+			type: "spritesheet",
+			base: a,
+			url: "6-2.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-3": {
+			type: "spritesheet",
+			base: a,
+			url: "6-3.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-4": {
+			type: "spritesheet",
+			base: a,
+			url: "6-4.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-5": {
+			type: "spritesheet",
+			base: a,
+			url: "6-5.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-6": {
+			type: "spritesheet",
+			base: a,
+			url: "6-6.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-7": {
+			type: "spritesheet",
+			base: a,
+			url: "6-7.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-8": {
+			type: "spritesheet",
+			base: a,
+			url: "6-8.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-20-9": {
+			type: "spritesheet",
+			base: a,
+			url: "6-9.png",
+			x: 22,
+			y: 46,
+			w: 73,
+			h: 55
+		},
+		"reduced-hair-male-21-1": {
+			type: "spritesheet",
+			base: a,
+			url: "7-1.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-10": {
+			type: "spritesheet",
+			base: a,
+			url: "7-10.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-11": {
+			type: "spritesheet",
+			base: a,
+			url: "7-11.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-12": {
+			type: "spritesheet",
+			base: a,
+			url: "7-12.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-13": {
+			type: "spritesheet",
+			base: a,
+			url: "7-13.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-14": {
+			type: "spritesheet",
+			base: a,
+			url: "7-14.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-15": {
+			type: "spritesheet",
+			base: a,
+			url: "7-15.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-16": {
+			type: "spritesheet",
+			base: a,
+			url: "7-16.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-2": {
+			type: "spritesheet",
+			base: a,
+			url: "7-2.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-3": {
+			type: "spritesheet",
+			base: a,
+			url: "7-3.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-4": {
+			type: "spritesheet",
+			base: a,
+			url: "7-4.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-5": {
+			type: "spritesheet",
+			base: a,
+			url: "7-5.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-6": {
+			type: "spritesheet",
+			base: a,
+			url: "7-6.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-7": {
+			type: "spritesheet",
+			base: a,
+			url: "7-7.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-8": {
+			type: "spritesheet",
+			base: a,
+			url: "7-8.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-21-9": {
+			type: "spritesheet",
+			base: a,
+			url: "7-9.png",
+			x: 36,
+			y: 44,
+			w: 49,
+			h: 47
+		},
+		"reduced-hair-male-22-1": {
+			type: "spritesheet",
+			base: a,
+			url: "8-1.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-10": {
+			type: "spritesheet",
+			base: a,
+			url: "8-10.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-11": {
+			type: "spritesheet",
+			base: a,
+			url: "8-11.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-12": {
+			type: "spritesheet",
+			base: a,
+			url: "8-12.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-13": {
+			type: "spritesheet",
+			base: a,
+			url: "8-13.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-14": {
+			type: "spritesheet",
+			base: a,
+			url: "8-14.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-15": {
+			type: "spritesheet",
+			base: a,
+			url: "8-15.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-16": {
+			type: "spritesheet",
+			base: a,
+			url: "8-16.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-2": {
+			type: "spritesheet",
+			base: a,
+			url: "8-2.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-3": {
+			type: "spritesheet",
+			base: a,
+			url: "8-3.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-4": {
+			type: "spritesheet",
+			base: a,
+			url: "8-4.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-5": {
+			type: "spritesheet",
+			base: a,
+			url: "8-5.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-6": {
+			type: "spritesheet",
+			base: a,
+			url: "8-6.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-7": {
+			type: "spritesheet",
+			base: a,
+			url: "8-7.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-8": {
+			type: "spritesheet",
+			base: a,
+			url: "8-8.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-22-9": {
+			type: "spritesheet",
+			base: a,
+			url: "8-9.png",
+			x: 34,
+			y: 44,
+			w: 51,
+			h: 45
+		},
+		"reduced-hair-male-23-1": {
+			type: "spritesheet",
+			base: a,
+			url: "9-1.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-10": {
+			type: "spritesheet",
+			base: a,
+			url: "9-10.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-11": {
+			type: "spritesheet",
+			base: a,
+			url: "9-11.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-12": {
+			type: "spritesheet",
+			base: a,
+			url: "9-12.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-13": {
+			type: "spritesheet",
+			base: a,
+			url: "9-13.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-14": {
+			type: "spritesheet",
+			base: a,
+			url: "9-14.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-15": {
+			type: "spritesheet",
+			base: a,
+			url: "9-15.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-16": {
+			type: "spritesheet",
+			base: a,
+			url: "9-16.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-2": {
+			type: "spritesheet",
+			base: a,
+			url: "9-2.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-3": {
+			type: "spritesheet",
+			base: a,
+			url: "9-3.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-4": {
+			type: "spritesheet",
+			base: a,
+			url: "9-4.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-5": {
+			type: "spritesheet",
+			base: a,
+			url: "9-5.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-6": {
+			type: "spritesheet",
+			base: a,
+			url: "9-6.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-7": {
+			type: "spritesheet",
+			base: a,
+			url: "9-7.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-8": {
+			type: "spritesheet",
+			base: a,
+			url: "9-8.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
+		},
+		"reduced-hair-male-23-9": {
+			type: "spritesheet",
+			base: a,
+			url: "9-9.png",
+			x: 36,
+			y: 46,
+			w: 59,
+			h: 43
 		},
 		"normal-hair-female-1-1": {
 			type: "spritesheet",
@@ -12815,6 +17817,1158 @@ Prodigy.extends = function (e, t, i) {
 			y: 74,
 			w: 125,
 			h: 111
+		},
+		"normal-hair-female-16-1": {
+			type: "spritesheet",
+			base: n,
+			url: "1-1.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-10": {
+			type: "spritesheet",
+			base: n,
+			url: "1-10.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-11": {
+			type: "spritesheet",
+			base: n,
+			url: "1-11.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-12": {
+			type: "spritesheet",
+			base: n,
+			url: "1-12.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-13": {
+			type: "spritesheet",
+			base: n,
+			url: "1-13.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-14": {
+			type: "spritesheet",
+			base: n,
+			url: "1-14.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-15": {
+			type: "spritesheet",
+			base: n,
+			url: "1-15.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-16": {
+			type: "spritesheet",
+			base: n,
+			url: "1-16.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-2": {
+			type: "spritesheet",
+			base: n,
+			url: "1-2.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-3": {
+			type: "spritesheet",
+			base: n,
+			url: "1-3.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-4": {
+			type: "spritesheet",
+			base: n,
+			url: "1-4.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-5": {
+			type: "spritesheet",
+			base: n,
+			url: "1-5.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-6": {
+			type: "spritesheet",
+			base: n,
+			url: "1-6.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-7": {
+			type: "spritesheet",
+			base: n,
+			url: "1-7.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-8": {
+			type: "spritesheet",
+			base: n,
+			url: "1-8.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-16-9": {
+			type: "spritesheet",
+			base: n,
+			url: "1-9.png",
+			x: 88,
+			y: 74,
+			w: 90,
+			h: 75
+		},
+		"normal-hair-female-17-1": {
+			type: "spritesheet",
+			base: n,
+			url: "2-1.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-10": {
+			type: "spritesheet",
+			base: n,
+			url: "2-10.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-11": {
+			type: "spritesheet",
+			base: n,
+			url: "2-11.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-12": {
+			type: "spritesheet",
+			base: n,
+			url: "2-12.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-13": {
+			type: "spritesheet",
+			base: n,
+			url: "2-13.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-14": {
+			type: "spritesheet",
+			base: n,
+			url: "2-14.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-15": {
+			type: "spritesheet",
+			base: n,
+			url: "2-15.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-16": {
+			type: "spritesheet",
+			base: n,
+			url: "2-16.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-2": {
+			type: "spritesheet",
+			base: n,
+			url: "2-2.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-3": {
+			type: "spritesheet",
+			base: n,
+			url: "2-3.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-4": {
+			type: "spritesheet",
+			base: n,
+			url: "2-4.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-5": {
+			type: "spritesheet",
+			base: n,
+			url: "2-5.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-6": {
+			type: "spritesheet",
+			base: n,
+			url: "2-6.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-7": {
+			type: "spritesheet",
+			base: n,
+			url: "2-7.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-8": {
+			type: "spritesheet",
+			base: n,
+			url: "2-8.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-17-9": {
+			type: "spritesheet",
+			base: n,
+			url: "2-9.png",
+			x: 87,
+			y: 51,
+			w: 94,
+			h: 101
+		},
+		"normal-hair-female-18-1": {
+			type: "spritesheet",
+			base: n,
+			url: "3-1.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-10": {
+			type: "spritesheet",
+			base: n,
+			url: "3-10.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-11": {
+			type: "spritesheet",
+			base: n,
+			url: "3-11.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-12": {
+			type: "spritesheet",
+			base: n,
+			url: "3-12.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-13": {
+			type: "spritesheet",
+			base: n,
+			url: "3-13.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-14": {
+			type: "spritesheet",
+			base: n,
+			url: "3-14.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-15": {
+			type: "spritesheet",
+			base: n,
+			url: "3-15.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-16": {
+			type: "spritesheet",
+			base: n,
+			url: "3-16.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-2": {
+			type: "spritesheet",
+			base: n,
+			url: "3-2.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-3": {
+			type: "spritesheet",
+			base: n,
+			url: "3-3.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-4": {
+			type: "spritesheet",
+			base: n,
+			url: "3-4.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-5": {
+			type: "spritesheet",
+			base: n,
+			url: "3-5.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-6": {
+			type: "spritesheet",
+			base: n,
+			url: "3-6.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-7": {
+			type: "spritesheet",
+			base: n,
+			url: "3-7.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-8": {
+			type: "spritesheet",
+			base: n,
+			url: "3-8.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-18-9": {
+			type: "spritesheet",
+			base: n,
+			url: "3-9.png",
+			x: 86,
+			y: 55,
+			w: 100,
+			h: 97
+		},
+		"normal-hair-female-19-1": {
+			type: "spritesheet",
+			base: n,
+			url: "4-1.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-10": {
+			type: "spritesheet",
+			base: n,
+			url: "4-10.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-11": {
+			type: "spritesheet",
+			base: n,
+			url: "4-11.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-12": {
+			type: "spritesheet",
+			base: n,
+			url: "4-12.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-13": {
+			type: "spritesheet",
+			base: n,
+			url: "4-13.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-14": {
+			type: "spritesheet",
+			base: n,
+			url: "4-14.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-15": {
+			type: "spritesheet",
+			base: n,
+			url: "4-15.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-16": {
+			type: "spritesheet",
+			base: n,
+			url: "4-16.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-2": {
+			type: "spritesheet",
+			base: n,
+			url: "4-2.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-3": {
+			type: "spritesheet",
+			base: n,
+			url: "4-3.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-4": {
+			type: "spritesheet",
+			base: n,
+			url: "4-4.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-5": {
+			type: "spritesheet",
+			base: n,
+			url: "4-5.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-6": {
+			type: "spritesheet",
+			base: n,
+			url: "4-6.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-7": {
+			type: "spritesheet",
+			base: n,
+			url: "4-7.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-8": {
+			type: "spritesheet",
+			base: n,
+			url: "4-8.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-19-9": {
+			type: "spritesheet",
+			base: n,
+			url: "4-9.png",
+			x: 86,
+			y: 73,
+			w: 92,
+			h: 77
+		},
+		"normal-hair-female-20-1": {
+			type: "spritesheet",
+			base: n,
+			url: "5-1.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-10": {
+			type: "spritesheet",
+			base: n,
+			url: "5-10.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-11": {
+			type: "spritesheet",
+			base: n,
+			url: "5-11.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-12": {
+			type: "spritesheet",
+			base: n,
+			url: "5-12.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-13": {
+			type: "spritesheet",
+			base: n,
+			url: "5-13.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-14": {
+			type: "spritesheet",
+			base: n,
+			url: "5-14.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-15": {
+			type: "spritesheet",
+			base: n,
+			url: "5-15.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-16": {
+			type: "spritesheet",
+			base: n,
+			url: "5-16.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-2": {
+			type: "spritesheet",
+			base: n,
+			url: "5-2.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-3": {
+			type: "spritesheet",
+			base: n,
+			url: "5-3.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-4": {
+			type: "spritesheet",
+			base: n,
+			url: "5-4.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-5": {
+			type: "spritesheet",
+			base: n,
+			url: "5-5.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-6": {
+			type: "spritesheet",
+			base: n,
+			url: "5-6.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-7": {
+			type: "spritesheet",
+			base: n,
+			url: "5-7.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-8": {
+			type: "spritesheet",
+			base: n,
+			url: "5-8.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-20-9": {
+			type: "spritesheet",
+			base: n,
+			url: "5-9.png",
+			x: 89,
+			y: 75,
+			w: 87,
+			h: 76
+		},
+		"normal-hair-female-21-1": {
+			type: "spritesheet",
+			base: n,
+			url: "6-1.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-10": {
+			type: "spritesheet",
+			base: n,
+			url: "6-10.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-11": {
+			type: "spritesheet",
+			base: n,
+			url: "6-11.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-12": {
+			type: "spritesheet",
+			base: n,
+			url: "6-12.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-13": {
+			type: "spritesheet",
+			base: n,
+			url: "6-13.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-14": {
+			type: "spritesheet",
+			base: n,
+			url: "6-14.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-15": {
+			type: "spritesheet",
+			base: n,
+			url: "6-15.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-16": {
+			type: "spritesheet",
+			base: n,
+			url: "6-16.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-2": {
+			type: "spritesheet",
+			base: n,
+			url: "6-2.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-3": {
+			type: "spritesheet",
+			base: n,
+			url: "6-3.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-4": {
+			type: "spritesheet",
+			base: n,
+			url: "6-4.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-5": {
+			type: "spritesheet",
+			base: n,
+			url: "6-5.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-6": {
+			type: "spritesheet",
+			base: n,
+			url: "6-6.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-7": {
+			type: "spritesheet",
+			base: n,
+			url: "6-7.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-8": {
+			type: "spritesheet",
+			base: n,
+			url: "6-8.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-21-9": {
+			type: "spritesheet",
+			base: n,
+			url: "6-9.png",
+			x: 87,
+			y: 75,
+			w: 85,
+			h: 76
+		},
+		"normal-hair-female-22-1": {
+			type: "spritesheet",
+			base: n,
+			url: "7-1.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-10": {
+			type: "spritesheet",
+			base: n,
+			url: "7-10.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-11": {
+			type: "spritesheet",
+			base: n,
+			url: "7-11.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-12": {
+			type: "spritesheet",
+			base: n,
+			url: "7-12.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-13": {
+			type: "spritesheet",
+			base: n,
+			url: "7-13.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-14": {
+			type: "spritesheet",
+			base: n,
+			url: "7-14.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-15": {
+			type: "spritesheet",
+			base: n,
+			url: "7-15.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-16": {
+			type: "spritesheet",
+			base: n,
+			url: "7-16.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-2": {
+			type: "spritesheet",
+			base: n,
+			url: "7-2.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-3": {
+			type: "spritesheet",
+			base: n,
+			url: "7-3.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-4": {
+			type: "spritesheet",
+			base: n,
+			url: "7-4.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-5": {
+			type: "spritesheet",
+			base: n,
+			url: "7-5.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-6": {
+			type: "spritesheet",
+			base: n,
+			url: "7-6.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-7": {
+			type: "spritesheet",
+			base: n,
+			url: "7-7.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-8": {
+			type: "spritesheet",
+			base: n,
+			url: "7-8.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-22-9": {
+			type: "spritesheet",
+			base: n,
+			url: "7-9.png",
+			x: 76,
+			y: 73,
+			w: 105,
+			h: 78
+		},
+		"normal-hair-female-23-1": {
+			type: "spritesheet",
+			base: n,
+			url: "8-1.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-10": {
+			type: "spritesheet",
+			base: n,
+			url: "8-10.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-11": {
+			type: "spritesheet",
+			base: n,
+			url: "8-11.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-12": {
+			type: "spritesheet",
+			base: n,
+			url: "8-12.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-13": {
+			type: "spritesheet",
+			base: n,
+			url: "8-13.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-14": {
+			type: "spritesheet",
+			base: n,
+			url: "8-14.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-15": {
+			type: "spritesheet",
+			base: n,
+			url: "8-15.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-16": {
+			type: "spritesheet",
+			base: n,
+			url: "8-16.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-2": {
+			type: "spritesheet",
+			base: n,
+			url: "8-2.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-3": {
+			type: "spritesheet",
+			base: n,
+			url: "8-3.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-4": {
+			type: "spritesheet",
+			base: n,
+			url: "8-4.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-5": {
+			type: "spritesheet",
+			base: n,
+			url: "8-5.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-6": {
+			type: "spritesheet",
+			base: n,
+			url: "8-6.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-7": {
+			type: "spritesheet",
+			base: n,
+			url: "8-7.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-8": {
+			type: "spritesheet",
+			base: n,
+			url: "8-8.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
+		},
+		"normal-hair-female-23-9": {
+			type: "spritesheet",
+			base: n,
+			url: "8-9.png",
+			x: 82,
+			y: 73,
+			w: 104,
+			h: 81
 		},
 		"normal-hair-female-2-1": {
 			type: "spritesheet",
@@ -14976,6 +21130,1158 @@ Prodigy.extends = function (e, t, i) {
 			w: 64,
 			h: 55
 		},
+		"reduced-hair-female-16-1": {
+			type: "spritesheet",
+			base: i,
+			url: "1-1.png",
+			x: 41,
+			y: 45,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-10": {
+			type: "spritesheet",
+			base: i,
+			url: "1-10.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-11": {
+			type: "spritesheet",
+			base: i,
+			url: "1-11.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-12": {
+			type: "spritesheet",
+			base: i,
+			url: "1-12.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-13": {
+			type: "spritesheet",
+			base: i,
+			url: "1-13.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-14": {
+			type: "spritesheet",
+			base: i,
+			url: "1-14.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-15": {
+			type: "spritesheet",
+			base: i,
+			url: "1-15.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-16": {
+			type: "spritesheet",
+			base: i,
+			url: "1-16.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-2": {
+			type: "spritesheet",
+			base: i,
+			url: "1-2.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-3": {
+			type: "spritesheet",
+			base: i,
+			url: "1-3.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-4": {
+			type: "spritesheet",
+			base: i,
+			url: "1-4.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-5": {
+			type: "spritesheet",
+			base: i,
+			url: "1-5.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-6": {
+			type: "spritesheet",
+			base: i,
+			url: "1-6.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-7": {
+			type: "spritesheet",
+			base: i,
+			url: "1-7.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-8": {
+			type: "spritesheet",
+			base: i,
+			url: "1-8.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-16-9": {
+			type: "spritesheet",
+			base: i,
+			url: "1-9.png",
+			x: 41,
+			y: 44,
+			w: 46,
+			h: 38
+		},
+		"reduced-hair-female-17-1": {
+			type: "spritesheet",
+			base: i,
+			url: "2-1.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-10": {
+			type: "spritesheet",
+			base: i,
+			url: "2-10.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-11": {
+			type: "spritesheet",
+			base: i,
+			url: "2-11.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-12": {
+			type: "spritesheet",
+			base: i,
+			url: "2-12.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-13": {
+			type: "spritesheet",
+			base: i,
+			url: "2-13.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-14": {
+			type: "spritesheet",
+			base: i,
+			url: "2-14.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-15": {
+			type: "spritesheet",
+			base: i,
+			url: "2-15.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-16": {
+			type: "spritesheet",
+			base: i,
+			url: "2-16.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-2": {
+			type: "spritesheet",
+			base: i,
+			url: "2-2.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-3": {
+			type: "spritesheet",
+			base: i,
+			url: "2-3.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-4": {
+			type: "spritesheet",
+			base: i,
+			url: "2-4.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-5": {
+			type: "spritesheet",
+			base: i,
+			url: "2-5.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-6": {
+			type: "spritesheet",
+			base: i,
+			url: "2-6.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-7": {
+			type: "spritesheet",
+			base: i,
+			url: "2-7.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-8": {
+			type: "spritesheet",
+			base: i,
+			url: "2-8.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-17-9": {
+			type: "spritesheet",
+			base: i,
+			url: "2-9.png",
+			x: 41,
+			y: 32,
+			w: 47,
+			h: 52
+		},
+		"reduced-hair-female-18-1": {
+			type: "spritesheet",
+			base: i,
+			url: "3-1.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-10": {
+			type: "spritesheet",
+			base: i,
+			url: "3-10.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-11": {
+			type: "spritesheet",
+			base: i,
+			url: "3-11.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-12": {
+			type: "spritesheet",
+			base: i,
+			url: "3-12.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-13": {
+			type: "spritesheet",
+			base: i,
+			url: "3-13.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-14": {
+			type: "spritesheet",
+			base: i,
+			url: "3-14.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-15": {
+			type: "spritesheet",
+			base: i,
+			url: "3-15.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-16": {
+			type: "spritesheet",
+			base: i,
+			url: "3-16.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-2": {
+			type: "spritesheet",
+			base: i,
+			url: "3-2.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-3": {
+			type: "spritesheet",
+			base: i,
+			url: "3-3.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-4": {
+			type: "spritesheet",
+			base: i,
+			url: "3-4.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-5": {
+			type: "spritesheet",
+			base: i,
+			url: "3-5.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-6": {
+			type: "spritesheet",
+			base: i,
+			url: "3-6.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-7": {
+			type: "spritesheet",
+			base: i,
+			url: "3-7.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-8": {
+			type: "spritesheet",
+			base: i,
+			url: "3-8.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-18-9": {
+			type: "spritesheet",
+			base: i,
+			url: "3-9.png",
+			x: 41,
+			y: 36,
+			w: 50,
+			h: 48
+		},
+		"reduced-hair-female-19-1": {
+			type: "spritesheet",
+			base: i,
+			url: "4-1.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-10": {
+			type: "spritesheet",
+			base: i,
+			url: "4-10.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-11": {
+			type: "spritesheet",
+			base: i,
+			url: "4-11.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-12": {
+			type: "spritesheet",
+			base: i,
+			url: "4-12.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-13": {
+			type: "spritesheet",
+			base: i,
+			url: "4-13.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-14": {
+			type: "spritesheet",
+			base: i,
+			url: "4-14.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-15": {
+			type: "spritesheet",
+			base: i,
+			url: "4-15.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-16": {
+			type: "spritesheet",
+			base: i,
+			url: "4-16.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-2": {
+			type: "spritesheet",
+			base: i,
+			url: "4-2.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-3": {
+			type: "spritesheet",
+			base: i,
+			url: "4-3.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-4": {
+			type: "spritesheet",
+			base: i,
+			url: "4-4.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-5": {
+			type: "spritesheet",
+			base: i,
+			url: "4-5.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-6": {
+			type: "spritesheet",
+			base: i,
+			url: "4-6.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-7": {
+			type: "spritesheet",
+			base: i,
+			url: "4-7.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-8": {
+			type: "spritesheet",
+			base: i,
+			url: "4-8.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-19-9": {
+			type: "spritesheet",
+			base: i,
+			url: "4-9.png",
+			x: 40,
+			y: 44,
+			w: 47,
+			h: 39
+		},
+		"reduced-hair-female-20-1": {
+			type: "spritesheet",
+			base: i,
+			url: "5-1.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-10": {
+			type: "spritesheet",
+			base: i,
+			url: "5-10.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-11": {
+			type: "spritesheet",
+			base: i,
+			url: "5-11.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-12": {
+			type: "spritesheet",
+			base: i,
+			url: "5-12.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-13": {
+			type: "spritesheet",
+			base: i,
+			url: "5-13.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-14": {
+			type: "spritesheet",
+			base: i,
+			url: "5-14.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-15": {
+			type: "spritesheet",
+			base: i,
+			url: "5-15.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-16": {
+			type: "spritesheet",
+			base: i,
+			url: "5-16.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-2": {
+			type: "spritesheet",
+			base: i,
+			url: "5-2.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-3": {
+			type: "spritesheet",
+			base: i,
+			url: "5-3.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-4": {
+			type: "spritesheet",
+			base: i,
+			url: "5-4.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-5": {
+			type: "spritesheet",
+			base: i,
+			url: "5-5.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-6": {
+			type: "spritesheet",
+			base: i,
+			url: "5-6.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-7": {
+			type: "spritesheet",
+			base: i,
+			url: "5-7.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-8": {
+			type: "spritesheet",
+			base: i,
+			url: "5-8.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-20-9": {
+			type: "spritesheet",
+			base: i,
+			url: "5-9.png",
+			x: 42,
+			y: 44,
+			w: 44,
+			h: 39
+		},
+		"reduced-hair-female-21-1": {
+			type: "spritesheet",
+			base: i,
+			url: "6-1.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-10": {
+			type: "spritesheet",
+			base: i,
+			url: "6-10.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-11": {
+			type: "spritesheet",
+			base: i,
+			url: "6-11.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-12": {
+			type: "spritesheet",
+			base: i,
+			url: "6-12.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-13": {
+			type: "spritesheet",
+			base: i,
+			url: "6-13.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-14": {
+			type: "spritesheet",
+			base: i,
+			url: "6-14.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-15": {
+			type: "spritesheet",
+			base: i,
+			url: "6-15.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-16": {
+			type: "spritesheet",
+			base: i,
+			url: "6-16.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-2": {
+			type: "spritesheet",
+			base: i,
+			url: "6-2.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-3": {
+			type: "spritesheet",
+			base: i,
+			url: "6-3.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-4": {
+			type: "spritesheet",
+			base: i,
+			url: "6-4.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-5": {
+			type: "spritesheet",
+			base: i,
+			url: "6-5.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-6": {
+			type: "spritesheet",
+			base: i,
+			url: "6-6.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-7": {
+			type: "spritesheet",
+			base: i,
+			url: "6-7.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-8": {
+			type: "spritesheet",
+			base: i,
+			url: "6-8.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-21-9": {
+			type: "spritesheet",
+			base: i,
+			url: "6-9.png",
+			x: 41,
+			y: 44,
+			w: 45,
+			h: 38
+		},
+		"reduced-hair-female-22-1": {
+			type: "spritesheet",
+			base: i,
+			url: "7-1.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-10": {
+			type: "spritesheet",
+			base: i,
+			url: "7-10.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-11": {
+			type: "spritesheet",
+			base: i,
+			url: "7-11.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-12": {
+			type: "spritesheet",
+			base: i,
+			url: "7-12.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-13": {
+			type: "spritesheet",
+			base: i,
+			url: "7-13.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-14": {
+			type: "spritesheet",
+			base: i,
+			url: "7-14.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-15": {
+			type: "spritesheet",
+			base: i,
+			url: "7-15.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-16": {
+			type: "spritesheet",
+			base: i,
+			url: "7-16.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-2": {
+			type: "spritesheet",
+			base: i,
+			url: "7-2.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-3": {
+			type: "spritesheet",
+			base: i,
+			url: "7-3.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-4": {
+			type: "spritesheet",
+			base: i,
+			url: "7-4.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-5": {
+			type: "spritesheet",
+			base: i,
+			url: "7-5.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-6": {
+			type: "spritesheet",
+			base: i,
+			url: "7-6.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-7": {
+			type: "spritesheet",
+			base: i,
+			url: "7-7.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-8": {
+			type: "spritesheet",
+			base: i,
+			url: "7-8.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-22-9": {
+			type: "spritesheet",
+			base: i,
+			url: "7-9.png",
+			x: 36,
+			y: 44,
+			w: 53,
+			h: 38
+		},
+		"reduced-hair-female-23-1": {
+			type: "spritesheet",
+			base: i,
+			url: "8-1.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-10": {
+			type: "spritesheet",
+			base: i,
+			url: "8-10.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-11": {
+			type: "spritesheet",
+			base: i,
+			url: "8-11.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-12": {
+			type: "spritesheet",
+			base: i,
+			url: "8-12.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-13": {
+			type: "spritesheet",
+			base: i,
+			url: "8-13.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-14": {
+			type: "spritesheet",
+			base: i,
+			url: "8-14.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-15": {
+			type: "spritesheet",
+			base: i,
+			url: "8-15.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-16": {
+			type: "spritesheet",
+			base: i,
+			url: "8-16.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-2": {
+			type: "spritesheet",
+			base: i,
+			url: "8-2.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-3": {
+			type: "spritesheet",
+			base: i,
+			url: "8-3.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-4": {
+			type: "spritesheet",
+			base: i,
+			url: "8-4.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-5": {
+			type: "spritesheet",
+			base: i,
+			url: "8-5.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-6": {
+			type: "spritesheet",
+			base: i,
+			url: "8-6.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-7": {
+			type: "spritesheet",
+			base: i,
+			url: "8-7.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-8": {
+			type: "spritesheet",
+			base: i,
+			url: "8-8.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
+		"reduced-hair-female-23-9": {
+			type: "spritesheet",
+			base: i,
+			url: "8-9.png",
+			x: 40,
+			y: 44,
+			w: 50,
+			h: 40
+		},
 		"reduced-hair-female-2-1": {
 			type: "spritesheet",
 			base: a,
@@ -16407,6 +23713,56 @@ Prodigy.extends = function (e, t, i) {
 	element: "wizard",
 	animation: "Zero",
 	damage: 9
+}, {
+	ID: 37,
+	name: "Frigid Blast",
+	element: "ice",
+	animation: "FrigidBlast",
+	drop: 1,
+	damage: 8,
+	type: "epic-attack",
+	epicId: 127,
+	baseAttack: "Blizzard"
+}, {
+	ID: 38,
+	name: "Storm's Wrath",
+	element: "storm",
+	animation: "StormWrath",
+	drop: 1,
+	damage: 8,
+	type: "epic-attack",
+	epicId: 125,
+	baseAttack: "StormComing"
+}, {
+	ID: 39,
+	name: "Forest's Fury",
+	element: "earth",
+	animation: "ForestFury",
+	drop: 1,
+	damage: 8,
+	type: "epic-attack",
+	epicId: 126,
+	baseAttack: "LeafWind"
+}, {
+	ID: 40,
+	name: "Tidal Twister",
+	element: "water",
+	animation: "TidalTwister",
+	drop: 1,
+	damage: 8,
+	type: "epic-attack",
+	epicId: 128,
+	baseAttack: "Fountain"
+}, {
+	ID: 41,
+	name: "Hot Snow",
+	element: "fire",
+	animation: "HotSnow",
+	drop: 1,
+	damage: 8,
+	type: "epic-attack",
+	epicId: 129,
+	baseAttack: "FireRain"
 }], Prodigy.Dialogues = function () {}, Prodigy.Dialogues.prototype = {
 	get: function (e, t) {
 		return Prodigy.Dialogues.data[e][t]
@@ -20959,6 +28315,329 @@ Items.getItemData = function (e, t) {
 		rarity: 1,
 		flavorText: "Made for wizards whose feet get cold. It feels like your toes are warming up in front of the fire.",
 		effects: [34]
+	}],
+	follow: [{
+		ID: 1,
+		name: "Brown Hamster",
+		member: 0,
+		rarity: 1,
+		flavorText: "A friendly hamster whose best qualities include being pocket-sized, puffy, and being able to stuff lots of food in his cheeks. \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "rodent-0"
+	}, {
+		ID: 2,
+		name: "White Cat",
+		member: 1,
+		rarity: 2,
+		flavorText: "This little kitty will follow you anywhere you go, especially if you have some string! Soft and fluffy, the perfect combination of cute! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "cat-0"
+	}, {
+		ID: 3,
+		name: "Tuxedo Cat",
+		member: 1,
+		rarity: 2,
+		flavorText: "This little kitty will follow you anywhere you go, especially if you have some string! Soft and fluffy, the perfect combination of cute! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "cat-1"
+	}, {
+		ID: 4,
+		name: "Shepherd",
+		member: 1,
+		rarity: 2,
+		flavorText: "Adorable, loving, loyal and even housebroken! Man's best friend indeed! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "dog-0"
+	}, {
+		ID: 5,
+		name: "Husky",
+		member: 1,
+		rarity: 2,
+		flavorText: "Adorable, loving, loyal and even housebroken! Man's best friend indeed! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "dog-1"
+	}, {
+		ID: 6,
+		name: "Calico Cat",
+		member: 1,
+		rarity: 2,
+		flavorText: "This little kitty will follow you anywhere you go, especially if you have some string! Soft and fluffy, the perfect combination of cute! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "cat-2"
+	}, {
+		ID: 7,
+		name: "Grey Cat",
+		member: 1,
+		rarity: 2,
+		flavorText: "This little kitty will follow you anywhere you go, especially if you have some string! Soft and fluffy, the perfect combination of cute! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "cat-3"
+	}, {
+		ID: 8,
+		name: "Tabby Cat",
+		member: 1,
+		rarity: 2,
+		flavorText: "This little kitty will follow you anywhere you go, especially if you have some string! Soft and fluffy, the perfect combination of cute! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "cat-4"
+	}, {
+		ID: 9,
+		name: "Siamese Cat",
+		member: 1,
+		rarity: 2,
+		flavorText: "This little kitty will follow you anywhere you go, especially if you have some string! Soft and fluffy, the perfect combination of cute! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "cat-5"
+	}, {
+		ID: 10,
+		name: "Beagle",
+		member: 1,
+		rarity: 2,
+		flavorText: "Adorable, loving, loyal and even housebroken! Man's best friend indeed! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "dog-2"
+	}, {
+		ID: 11,
+		name: "Shiba Inu",
+		member: 1,
+		rarity: 2,
+		flavorText: "Adorable, loving, loyal and even housebroken! Man's best friend indeed! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "dog-3"
+	}, {
+		ID: 12,
+		name: "Spotted Hamster",
+		member: 1,
+		rarity: 2,
+		flavorText: "A friendly hamster whose best qualities include being pocket-sized, puffy, and being able to stuff lots of food in his cheeks. \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "rodent-1"
+	}, {
+		ID: 13,
+		name: "Barn Owl",
+		member: 1,
+		rarity: 2,
+		flavorText: "During the night, this owl is alert and on the prowl. In the day, however, it's super sleepy. \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "bird-0"
+	}, {
+		ID: 14,
+		name: "Blue Parrot",
+		member: 1,
+		rarity: 2,
+		flavorText: "This parrot can mimic your voice, but it only really uses certain words...Polly want a cracker? \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "bird-1"
+	}, {
+		ID: 15,
+		name: "Cockatiel",
+		member: 1,
+		rarity: 2,
+		flavorText: "A very smart bird, cockatiels are known to be able to count and even use math! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "bird-2"
+	}, {
+		ID: 16,
+		name: "Grey Parrot",
+		member: 1,
+		rarity: 2,
+		flavorText: "This parrot can mimic your voice, but it only really uses certain words...Polly want a cracker? \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "bird-3"
+	}, {
+		ID: 17,
+		name: "Horned Owl",
+		member: 1,
+		rarity: 2,
+		flavorText: "During the night, this owl is alert and on the prowl. In the day, however, it's super sleepy. \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "bird-4"
+	}, {
+		ID: 18,
+		name: "Red Parrot",
+		member: 1,
+		rarity: 2,
+		flavorText: "This parrot can mimic your voice, but it only really uses certain words...Polly want a cracker? \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "bird-5"
+	}, {
+		ID: 19,
+		name: "Chameleon",
+		member: 1,
+		rarity: 2,
+		flavorText: "This little lizard can change its colors to blend in with its surroundings, but sometimes just chooses not to. \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "lizard-0"
+	}, {
+		ID: 20,
+		name: "Gecko",
+		member: 1,
+		rarity: 2,
+		flavorText: "A gecko can climb almost any surface and even upside down! This gecko seems to be afraid of heights, though. \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "lizard-1"
+	}, {
+		ID: 21,
+		name: "Leopard Gecko",
+		member: 1,
+		rarity: 2,
+		flavorText: "A gecko can climb almost any surface and even upside down! This gecko seems to be afraid of heights, though. \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "lizard-2"
+	}, {
+		ID: 22,
+		name: "Turtle",
+		member: 1,
+		rarity: 2,
+		flavorText: "Turtles are normally pretty slow, but this one has no issue keeping up with you! \n\nCan be bought at the Pet Shop in Lamplight Town.",
+		tag: "turtle-0"
+	}, {
+		ID: 23,
+		name: "Baby Reindeer",
+		member: 0,
+		rarity: 2,
+		flavorText: "These happy little creatures couldn't possibly be more excited to join you on your quest! They are well-known for being great pals on adventures. \n\nSold during Winterfest.",
+		tag: "reindeer-0"
+	}, {
+		ID: 24,
+		name: "Penguin",
+		member: 1,
+		rarity: 2,
+		flavorText: "What's black and white and chilly all over? Why a penguin of course! This polar pal is ready to explore beyond the cold lands it calls home with you! \n\nSold during Winterfest.",
+		tag: "penguin-0"
+	}, {
+		ID: 25,
+		name: "Baby Snowman",
+		member: 1,
+		rarity: 2,
+		flavorText: "With just a little bit of magic, this snowman came to life, and now, he's looking for a buddy to explore with! Don't worry, he can't melt! \n\nSold during Winterfest.",
+		tag: "snowman-0"
+	}, {
+		ID: 26,
+		name: "Saber-Tooth Cat",
+		member: 1,
+		rarity: 2,
+		flavorText: "This furry friend loves to frolic in the snow and play hide and seek in the caverns deep within Shiverchill Mountains.",
+		tag: "cat-6",
+		spriteOffsets: {
+			tail: {
+				x: -5,
+				y: 17
+			},
+			body: {
+				x: 0,
+				y: 1
+			}
+		},
+		previewIcon: "follow/2",
+		customPrice: 5e3
+	}, {
+		ID: 27,
+		name: "Purple Owl",
+		member: 1,
+		rarity: 2,
+		flavorText: "Shiverchill is home to many interesting creatures. The rare Purple Owl is one of them! Some say that these owls have magical powers.",
+		tag: "bird-6",
+		previewIcon: "follow/13",
+		customPrice: 2e3
+	}, {
+		ID: 28,
+		name: "Steam-Powered Robot Bird 9001",
+		member: 1,
+		rarity: 2,
+		flavorText: "Steam-powered robot birds were created to help workers in Skywatch repair the weather machines.",
+		tag: "bird-7",
+		previewIcon: "follow/13",
+		numWalkAnimFrames: 5,
+		customPrice: 5e3
+	}, {
+		ID: 29,
+		name: "Flower Turtle",
+		member: 1,
+		rarity: 2,
+		flavorText: "Some turtles that live in Firefly Forest fall asleep in soil for long periods of time. When this happens, flowers begin to grow on their shell!",
+		tag: "turtle-1",
+		spriteOffsets: {
+			legs: {
+				x: 0,
+				y: 0
+			}
+		},
+		previewIcon: "follow/19",
+		customPrice: 2e3
+	}, {
+		ID: 30,
+		name: "Rainbow Panda",
+		member: 1,
+		rarity: 2,
+		flavorText: "The rainbow panda is so hard to find in the forest, because it can blend in so well with its environment.",
+		tag: "panda-0",
+		previewIcon: "follow/1",
+		customPrice: 5e3
+	}, {
+		ID: 31,
+		name: "Cloud Sheep",
+		member: 1,
+		rarity: 2,
+		flavorText: "These sheep like to get around by riding on gusts of wind that sweep them up. If you ever see a group of them gathered together, watch out! Their fur can rub together and create lightning storms!",
+		tag: "sheep-0",
+		previewIcon: "follow/1",
+		customPrice: 2e3
+	}, {
+		ID: 32,
+		name: "Cuddly Cactus",
+		member: 1,
+		rarity: 2,
+		flavorText: "This cactus is surprisingly cuddly! The needles on it fall off at a very young age, leaving its soft skin free to cuddle!",
+		tag: "cactus-0",
+		previewIcon: "follow/1",
+		customPrice: 2e3
+	}, {
+		ID: 33,
+		name: "Flame Salamander",
+		member: 1,
+		rarity: 2,
+		flavorText: "These little fiery friends scamper, scurry, and swim through the lava of Bonfire Spire. Because of this, very few people have ever seen one!",
+		tag: "lizard-3",
+		previewIcon: "follow/19",
+		numStandAnimFrames: 4,
+		customPrice: 5e3
+	}, {
+		ID: 34,
+		name: "Fox",
+		member: 0,
+		rarity: 2,
+		flavorText: "A sly fox would usually keep their distance, but this one is happy to follow you anywhere! \n\nReward for linking your account with your parent's account.",
+		tag: "fox-0",
+		previewIcon: "follow/1"
+	}, {
+		ID: 35,
+		name: "Sparkle Hamster",
+		member: 0,
+		rarity: 2,
+		flavorText: "A sparkly pocket-sized friend who loves to stuff lots of food in their cheeks! \n\nCan be won on the Twilight Wheel.",
+		tag: "sparkle-rodent-0",
+		previewIcon: "follow/35"
+	}, {
+		ID: 36,
+		name: "Sparkle Kitty",
+		member: 0,
+		rarity: 2,
+		flavorText: "A sparkly kitty whose glittering fur will be the talk of the town! \n\nCan be won on the Twilight Wheel.",
+		tag: "sparkle-cat-0",
+		previewIcon: "follow/35"
+	}, {
+		ID: 37,
+		name: "Sparkle Puppy",
+		member: 0,
+		rarity: 2,
+		flavorText: "This sparkly best friend is loyal to the end and is happy to follow you anywhere! \n\nCan be won on the Twilight Wheel.",
+		tag: "sparkle-dog-0",
+		previewIcon: "follow/35"
+	}, {
+		ID: 125,
+		name: "Big Hex",
+		rarity: 3,
+		flavorText: "He comes from an unknown place with an unknown name. You've decided to call him Big Hex for the large bolts that seem to hold him together."
+	}, {
+		ID: 126,
+		name: "Florafox",
+		rarity: 3,
+		flavorText: "Florafox can speak with nearby plants and trees by planting itself in the soil. The bulb on Florafox’s tail produces a pollen that can heal any plant, no matter how injured or withered."
+	}, {
+		ID: 127,
+		name: "Arctursus",
+		rarity: 3,
+		flavorText: "The air around Arctursus is always cold. This is because the tips of his fur are made from an ice that can never melt, and so no matter where he goes he is always at a comfortable temperature."
+	}, {
+		ID: 128,
+		name: "Diveodile",
+		rarity: 3,
+		flavorText: "Diveodile's natural magic ability is boosted by the Warden pendant it wears, allowing it to cast strong water spells to generate water, or even control the water around itself!"
+	}, {
+		ID: 129,
+		name: "Magmischief",
+		rarity: 3,
+		flavorText: "While traveling underground, Magmischief can sense movement on the surface, so he knows exactly where to appear and get the biggest scare out of those who have entered Bonfire Spire."
 	}],
 	relic: [{
 		ID: 1,
@@ -27080,6 +34759,134 @@ Monsters.areEqual = function (e, t) {
 			a: 30
 		}],
 		flavorText: "He comes from an unknown place with an unknown name. You've decided to call him Big Hex for the large bolts that seem to hold him together."
+	},
+	126: {
+		ID: 126,
+		name: "Florafox",
+		unique: !0,
+		R: 5,
+		element: "earth",
+		effects: [9, 45],
+		life: "A+",
+		power: "B",
+		growth: "A+",
+		curve: [{
+			lvl: 1,
+			a: 13
+		}, {
+			lvl: 5,
+			a: 14
+		}, {
+			lvl: 10,
+			a: 15
+		}, {
+			lvl: 19,
+			a: 16
+		}, {
+			lvl: 31,
+			a: 17
+		}, {
+			lvl: 48,
+			a: 18
+		}],
+		flavorText: "Florafox can speak with nearby plants and trees by planting itself in the soil. The bulb on Florafox’s tail produces a pollen that can heal any plant, no matter how injured or withered.",
+		adText: ""
+	},
+	127: {
+		ID: 127,
+		name: "Arctursus",
+		unique: !0,
+		R: 5,
+		element: "ice",
+		effects: [9, 45],
+		life: "B",
+		power: "A+",
+		growth: "A+",
+		curve: [{
+			lvl: 1,
+			a: 19
+		}, {
+			lvl: 5,
+			a: 20
+		}, {
+			lvl: 10,
+			a: 21
+		}, {
+			lvl: 19,
+			a: 22
+		}, {
+			lvl: 31,
+			a: 23
+		}, {
+			lvl: 48,
+			a: 24
+		}],
+		flavorText: "The air around Arctursus is always cold. This is because the tips of his fur are made from an ice that can never melt, and so no matter where he goes he is always at a comfortable temperature.",
+		adText: ""
+	},
+	128: {
+		ID: 128,
+		name: "Diveodile",
+		unique: !0,
+		R: 5,
+		element: "water",
+		effects: [9, 45],
+		life: "A+",
+		power: "A",
+		growth: "A",
+		curve: [{
+			lvl: 1,
+			a: 7
+		}, {
+			lvl: 5,
+			a: 8
+		}, {
+			lvl: 10,
+			a: 9
+		}, {
+			lvl: 19,
+			a: 10
+		}, {
+			lvl: 31,
+			a: 11
+		}, {
+			lvl: 48,
+			a: 12
+		}],
+		flavorText: "Diveodile's natural magic ability is boosted by the Warden pendant it wears, allowing it to cast strong water spells to generate water, or even control the water around itself!",
+		adText: ""
+	},
+	129: {
+		ID: 129,
+		name: "Magmischief",
+		unique: !0,
+		R: 5,
+		element: "fire",
+		effects: [9, 45],
+		life: "A",
+		power: "A+",
+		growth: "A",
+		curve: [{
+			lvl: 1,
+			a: 1
+		}, {
+			lvl: 5,
+			a: 2
+		}, {
+			lvl: 10,
+			a: 3
+		}, {
+			lvl: 19,
+			a: 4
+		}, {
+			lvl: 31,
+			a: 5
+		}, {
+			lvl: 48,
+			a: 6
+		}],
+		flavorText: "While traveling underground, Magmischief can sense movement on the surface, so he knows exactly where to appear and get the biggest scare out of those who have entered Bonfire Spire.",
+		adText: ""
 	}
 }, Monsters.process = function () {
 	for (var e = 14549017, t = Monsters.data, i = [4, 4, 4, 4, 4, 4, 4, 12, 30, 30], a = '<table class="confluenceTable relative-table" data-resize-percent="100" style="width: 100%;">', s = 0; s < i.length; s++) a += '<col data-resize-percent="' + i[s] + '" style="width: ' + i[s] + '%;">';
@@ -29913,7 +37720,7 @@ var Appearance = function () {
 	}, e.prototype.getHairStyle = function () {
 		return this.data.hairStyle
 	}, e.prototype.setHairStyle = function (e) {
-		e >= 1 && 15 >= e && (this.data.hairStyle = e), this.updated = !0
+		e >= 1 && 24 >= e && (this.data.hairStyle = e), this.updated = !0
 	}, e.prototype.getHairColor = function () {
 		return this.data.hairColor
 	}, e.prototype.setHairColor = function (e) {
@@ -29933,8 +37740,8 @@ var Appearance = function () {
 	}, e
 }();
 Appearance.hairNames = {
-	male: ["Prince", "Spikes", "Rock Star", "Fever", "Neat", "Slick", "Shaggy", "Bed Head"],
-	female: ["Grace", "Spring", "Fall", "Side Swept", "Winter", "Uplift", "Blossom", "Sunshine", "Excite", "Pizzazz", "Dashing", "Summer", "Lilly", "Sweetheart", "Island Breeze"]
+	male: ["Prince", "Spikes", "Rock Star", "Fever", "Neat", "Slick", "Shaggy", "Bed Head", "Grace", "Pizzazz", "Dashing", "Summer", "Lilly", "Sweetheart", "Island Breeze", "Spring", "Fall", "Side Swept", "Winter", "Uplift", "Blossom", "Sunshine", "Excite", "Baldy"],
+	female: ["Grace", "Spring", "Fall", "Side Swept", "Winter", "Uplift", "Blossom", "Sunshine", "Excite", "Pizzazz", "Dashing", "Summer", "Lilly", "Sweetheart", "Island Breeze", "Prince", "Spikes", "Rock Star", "Fever", "Neat", "Slick", "Shaggy", "Bed Head", "Baldy"]
 };
 var Quests = function () {
 	function e() {
@@ -30772,6 +38579,9 @@ Prodigy.CloudBoss = function (e) {
 			icon: "item/29",
 			bot: "Relics"
 		}, {
+			icon: "buddy",
+			bot: "Buddies"
+		}, {
 			icon: "item/5",
 			bot: "Items"
 		}], !0);
@@ -30793,6 +38603,9 @@ Prodigy.CloudBoss = function (e) {
 			this.itemType = "relic";
 			break;
 		case 5:
+			this.itemType = "follow";
+			break;
+		case 6:
 			this.itemType = "item";
 			break;
 		default:
@@ -30812,7 +38625,7 @@ Prodigy.CloudBoss = function (e) {
 	},
 	reload: function (e) {
 		this.equip.removeAll(!0);
-		for (var t = ["hat", "weapon", "outfit", "boots", "relic", "ring"], i = 0; i < t.length; i++) {
+		for (var t = ["hat", "weapon", "outfit", "boots", "relic", "follow"], i = 0; i < t.length; i++) {
 			var a = {
 					ID: this.player.equipment.getEquipment(t[i]),
 					type: t[i]
@@ -33309,10 +41122,11 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 	close: function (e) {
 		Util.isDefined(e) && e(), Prodigy.Control.Menu.prototype.close.call(this)
 	}
-}), Prodigy.Menu.AttackSelect = function (e, t, i, a, s, r, o, n, h, l, d) {
+}), Prodigy.Menu.AttackSelect = function (e, t, i, a, s, r, o, n, h, l, d, p, c) {
 	this.catchEnabled = Util.isDefined(r) && Util.isDefined(r.catch) ? r.catch : !0, this.mods = r || {
-		run: !0
-	}, this.spellCallback = n, this.runCallback = l, this.swapCallback = h, this.catchCallback = d, this.source = i, this.target = s, this.team = a, this.switchMode = o, Prodigy.Control.Menu.call(this, e, t, 3, {
+		run: !0,
+		potionMode: !0
+	}, this.spellCallback = n, this.runCallback = l, this.swapCallback = h, this.catchCallback = d, this.epicAttackCallback = p, this.source = i, this.target = s, this.team = a, this.switchMode = o, this.epicAttackMode = c, this.potionMode = !Util.isDefined(this.mods.potionMode) || this.mods.potionMode === !0, Prodigy.Control.Menu.call(this, e, t, 3, {
 		hideMenu: !0,
 		hideContent: !1,
 		hideOverlay: !0
@@ -33341,7 +41155,15 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 			x: -10,
 			y: -10
 		}], this.openAttacks.bind(this)));
-		var t = !1;
+		var t = 0;
+		this.potionMode === !0 && (e.push(this.game.prodigy.create.stackButton(this.content, 0, 0, [{
+			tag: "icon-base"
+		}, {
+			tag: "epicAttack",
+			x: -10,
+			y: -10
+		}], this.openEpicAttacks.bind(this))), t = 1);
+		var i = !1;
 		if (this.catchEnabled && this.source instanceof Prodigy.Container.PlayerContainer && this.target.source.canCatch(this.mods)) {
 			e.push(this.game.prodigy.create.stackButton(this.content, 0, 0, [{
 				tag: "icon-base"
@@ -33350,14 +41172,14 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 				x: -10,
 				y: -10
 			}], this.openCatch.bind(this)));
-			var i = this.target.source.catchAttempt > 1,
-				a = this.target.source.getID(),
-				s = Monsters.getItemData(a);
-			this.game.prodigy.player.isMember || 1 !== this.target.source.catchAttempt && !s.member || e[1].addImage("membership", 15, 15);
-			var r = this.target.source.getCurrentHearts(this.game) <= 6 && !i;
-			t = r;
-			var o = e[1];
-			e[1].enable(r)
+			var a = this.target.source.catchAttempt > 1,
+				s = this.target.source.getID(),
+				r = Monsters.getItemData(s);
+			this.game.prodigy.player.isMember || 1 !== this.target.source.catchAttempt && !r.member || e[1 + t].addImage("membership", 15, 15);
+			var o = this.target.source.getCurrentHearts(this.game) <= 60 && !a;
+			i = o;
+			var n = e[1 + t];
+			e[1 + t].enable(o)
 		}
 		e.push(this.game.prodigy.create.stackButton(this.content, 0, 0, [{
 			tag: "icon-base"
@@ -33372,21 +41194,23 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 			x: -10,
 			y: -10
 		}], this.openSwitch.bind(this)));
-		var n = e[e.length - 1];
-		e[e.length - 1].enable(!this.mods.switchDisabled), this.arrangeChoices(e);
-		var h = this.game.prodigy.player;
-		this.dialogue = this.game.prodigy.dialogue.create(), h.tutorial.getMenuValue(this.menuID, 2) < 1 ? (h.tutorial.setMenuValue(this.menuID, 2, 1), this.dialogue.setText(8), this.dialogue.start("noot", !0)) : this.source.source.getCurrentHearts(this.game) < 8 && this.team.length > 1 && h.tutorial.getMenuValue(this.menuID, 0) < 1 ? (h.tutorial.setMenuValue(this.menuID, 0, 1), this.dialogue.setText(9), this.dialogue.setText({
+		var h = e[e.length - 1];
+		e[e.length - 1].enable(!this.mods.switchDisabled), this.potionMode === !0 && (e.push(this.game.prodigy.create.stackButton(this.content, 0, 0, [{
+			tag: "icon-base"
+		}, {
+			tag: "potions",
+			x: -10,
+			y: -10
+		}], this.openPotions.bind(this))), e[e.length - 1].enable(this.game.prodigy.player.tutorial.getMenuValue(this.menuID, 2) >= 1)), this.arrangeChoices(e, e.length > 5 ? -Math.PI / 2 : 0);
+		var l = this.game.prodigy.player;
+		this.dialogue = this.game.prodigy.dialogue.create(), l.tutorial.getMenuValue(this.menuID, 2) < 1 ? (l.tutorial.setMenuValue(this.menuID, 2, 1), this.dialogue.setText(8), this.dialogue.start("noot", !0)) : this.source.source.getCurrentHearts(this.game) < 80 && this.team.length > 1 && l.tutorial.getMenuValue(this.menuID, 0) < 1 ? (l.tutorial.setMenuValue(this.menuID, 0, 1), this.dialogue.setText(9), this.dialogue.setText(10), this.dialogue.setText({
+			callback: Util.highlightAll.bind(Util, [h], !0)
+		}), this.dialogue.start("noot")) : i && l.tutorial.getMenuValue(this.menuID, 1) < 1 && l.getGold() >= 500 && !Util.isDefined(this.mods.catchOverrideMessage) && (l.tutorial.setMenuValue(this.menuID, 1, 1), this.dialogue.setText(11), this.dialogue.setText(12), this.dialogue.setText({
 			callback: Util.highlightAll.bind(Util, [n], !0)
-		}), this.dialogue.setText(10), this.dialogue.setText({
-			callback: Util.highlightAll.bind(Util, [n], !1)
-		}), this.dialogue.start("noot")) : t && h.tutorial.getMenuValue(this.menuID, 1) < 1 && h.getGold() >= 500 && (h.tutorial.setMenuValue(this.menuID, 1, 1), this.dialogue.setText(11), this.dialogue.setText({
-			callback: Util.highlightAll.bind(Util, [o], !0)
-		}), this.dialogue.setText(12), this.dialogue.setText({
-			callback: Util.highlightAll.bind(Util, [o], !1)
-		}), this.dialogue.start("noot")), h.tutorial.getMenuValue(this.menuID, 2) < 2 && e[0].highlight(!0)
+		}), this.dialogue.start("noot")), l.tutorial.getMenuValue(this.menuID, 2) < 2 && e[0].highlight(!0)
 	},
 	openElements: function () {
-		this.openContent("elements", this.openMain.bind(this));
+		this.dialogue.close(!0), this.openContent("elements", this.openMain.bind(this));
 		for (var e = ["wizard", "fire", "water", "earth", "ice", "storm"], t = [], i = 0; i < e.length; i++) t.push(this.game.prodigy.create.stackButton(this.content, 0, 0, [{
 			tag: "icon-base"
 		}, {
@@ -33395,6 +41219,9 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 		this.arrangeChoices(t)
 	},
 	openCatch: function (e) {
+		if (Util.isDefined(this.mods.catchOverrideMessage)) return this.game.prodigy.open.epicErrorMessage.call(this.game.prodigy.open, this.mods.catchOverrideMessage, {
+			showClose: !1
+		}), void 0;
 		if (this.openContent("capture?"), e) {
 			var t = this.source.source.kennel.getPets().length,
 				i = this.target.source.getID(),
@@ -33449,16 +41276,27 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 					tag: "icon-base"
 				}, {
 					tag: a
-				}], this.close.bind(this, this.swapCallback, t))), t < this.team.length / 2) e[t].add(this.game.prodigy.create.sprite(70, 0, "icons", "icon-data")), this.game.prodigy.create.font(e[t], 130, 7, i.getCurrentHearts(this.game) + "\n" + i.getLevel(), {
-				lineHeight: 38
-			});
-			else {
-				var s = e[t].add(this.game.prodigy.create.sprite(10, 0, "icons", "icon-data"));
-				s.scale.x = -1, this.game.prodigy.create.font(e[t], -100, 7, i.getCurrentHearts(this.game) + "\n" + i.getLevel(), {
-					width: 50,
-					align: "right",
-					lineHeight: 38
-				})
+				}], this.close.bind(this, this.swapCallback, t))), t < this.team.length / 2) {
+				e[t].addAt(this.game.prodigy.create.sprite(70, 0, "icons", "icon-data"), 0), this.game.prodigy.create.font(e[t], 110, 7, "" + i.getCurrentHearts(this.game), {
+					width: 70,
+					align: "center"
+				});
+				var s = this.game.prodigy.create.font(e[t], 90, 48, "Lvl. " + i.getLevel(), {
+					width: 90,
+					align: "center"
+				});
+				s.scale.set(.8, .8)
+			} else {
+				var r = e[t].addAt(this.game.prodigy.create.sprite(10, 0, "icons", "icon-data"), 0);
+				r.scale.x = -1, this.game.prodigy.create.font(e[t], -97, 7, "" + i.getCurrentHearts(this.game), {
+					width: 70,
+					align: "center"
+				});
+				var s = this.game.prodigy.create.font(e[t], -80, 48, "Lvl. " + i.getLevel(), {
+					width: 90,
+					align: "center"
+				});
+				s.scale.set(.8, .8)
 			}(i === this.source.source || i.isKnockedOut()) && e[t].enable(!1)
 		}
 		this.arrangeChoices(e)
@@ -33487,6 +41325,61 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 			})), n.inputEnabled = !0, n.events.onInputDown.add(o)
 		}
 		this.arrangeChoices(i), this.game.prodigy.player.tutorial.getMenuValue(this.menuID, 2) < 2 && i[0].highlight(!0, -100)
+	},
+	openEpicAttacks: function () {
+		this.dialogue.close(!0);
+		try {
+			this.game.prodigy.network.sendEvent("epicAttacks", {
+				action: "mainEpicAttackButtonClicked"
+			})
+		} catch (e) {}
+		if ("PVP" === this.game.state.current) this.game.prodigy.open.epicErrorMessage.call(this.game.prodigy.open, "Epic attacks are too powerful for the Wizard Battle Arena!", {
+			showClose: !1
+		}, this);
+		else if (this.epicAttackMode !== !0) Util.isDefined(this.mods.epicArena) ? this.game.prodigy.open.epicErrorMessage.call(this.game.prodigy.open, "Oops! You can only use an Epic attack once per challenge set in the Epic Arena!", {
+			textX: 13,
+			showClose: !1
+		}) : this.game.prodigy.open.epicErrorMessage.call(this.game.prodigy.open, "You can only use one Epic attack per battle!", {
+			showClose: !1
+		});
+		else {
+			this.openContent("epic spell", this.openMain.bind(this));
+			for (var t = [38, 39, 37, 40, 41], i = {
+					1: [0],
+					2: [0, 1],
+					3: [0, 0, 1],
+					4: [0, 0, 1, 1],
+					5: [0, 0, 0, 1, 1],
+					6: [0, 0, 1, 1, 1, 0]
+				}, a = ["hex", "flora", "arc", "dive", "mag"], s = [125, 126, 127, 128, 129], r = [], o = Math.min(6, t.length), n = 0; o > n; n++) {
+				var h = n < t.length ? this.game.prodigy.attacks.getAttack(t[n]) : null;
+				r.push(this.game.prodigy.create.stackButton(this.content, 0, 0, [{
+					tag: "icon-base"
+				}, {
+					tag: "icon-" + a[n]
+				}], this.epicCallback.bind(this, s[n], h)));
+				var l = null;
+				0 === i[o][n] ? (l = r[n].add(this.game.prodigy.create.sprite(70, 0, "icons", "icon-data-2")), this.game.prodigy.create.font(r[n], 90, 7, h.name)) : (l = r[n].add(this.game.prodigy.create.sprite(10, 0, "icons", "icon-data-2")), l.scale.x = -1, this.game.prodigy.create.font(r[n], -260, 7, h.name, {
+					width: 250,
+					align: "right"
+				})), l.inputEnabled = !0, l.events.onInputDown.add(this.epicCallback.bind(this, s[n], h))
+			}
+			this.arrangeChoices(r)
+		}
+	},
+	epicCallback: function (e, t) {
+		try {
+			this.game.prodigy.network.sendEvent("epicAttacks", {
+				action: "attackButtonClicked",
+				petName: Monsters.data[e].name,
+				hasEpic: this.game.prodigy.player.kennel.hasPet(e) ? "yes" : "no"
+			})
+		} catch (i) {}
+		for (var a = !1, s = 125; 130 > s; s++) this.game.prodigy.player.kennel.hasPet(s) && (a = !0);
+		a && !this.game.prodigy.player.kennel.hasPet(e) && this.game.prodigy.network.sendAnalytics("other-epic-attack", "click-other", "Events"), this.game.prodigy.player.kennel.hasPet(e) ? this.close.call(this, this.epicAttackCallback, t) : this.game.prodigy.open.buyToy.call(this.game.prodigy.open, e, !1, "To do this POWERFUL Epic attack, you need this Epic!", "epic attacks!")
+	},
+	openPotions: function () {
+		"PVP" === this.game.state.current ? this.game.prodigy.open.potionPvpPopup.call(this.game.prodigy.open, this) : this.game.prodigy.open.battlePotionSelect.call(this.game.prodigy.open, this)
 	},
 	openAttacks2: function (e) {
 		this.openContent("spells", this.openElements.bind(this));
@@ -33517,6 +41410,10 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 		for (var s = 2 * Math.PI / e.length, r = 174, o = 174, n = 0; n < e.length; n++) e[n].x = Math.floor(r + i * Math.cos(a + s * n)) - 40, e[n].y = Math.floor(o + i * Math.sin(a + s * n)) - 40
 	},
 	close: function (e, t) {
+		if (Util.isDefined(this.popups) && this.popups.length > 0) {
+			for (var i = 0; i < this.popups.length; i++) Util.isDefined(this.popups[i]) && this.popups[i].close.call(this.popups[i]);
+			this.popups = []
+		}
 		Util.isDefined(e) && e(t), Prodigy.Control.Menu.prototype.close.call(this)
 	}
 }), Prodigy.Menu.Catcher = function (e, t, i, a) {
@@ -33548,10 +41445,8 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 		if (a.tutorial.getMenuValue(this.menuID, 0) < 1) {
 			a.tutorial.setMenuValue(this.menuID, 0, 1);
 			var s = this.game.prodigy.dialogue.create();
-			s.setText({
+			s.setText(13), s.setText({
 				callback: Util.highlightAll.bind(Util, [i], !0)
-			}), s.setText(13), s.setText({
-				callback: Util.highlightAll.bind(Util, [i], !1)
 			}), s.start("noot")
 		}
 	},
@@ -33616,7 +41511,7 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 	},
 	setMode: function (e, t) {
 		if (this.page = e, Prodigy.RenderMenu.prototype.setMode.call(this, t), this.content.removeAll(!0), 0 === e) {
-			var i, a = ["hat", "weapon", "relic", "outfit", "boots"];
+			var i, a = ["hat", "weapon", "follow", "relic", "outfit", "boots"];
 			for (i = 0; i < a.length; i++) this.player.userID === this.game.prodigy.player.userID ? this.game.prodigy.create.item(this.content, 260 + i % 3 * 140, 67 + 140 * Math.floor(i / 3), {
 				ID: this.player.equipment.getEquipment(a[i]),
 				type: a[i]
@@ -35166,56 +43061,79 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 	this.item = i, this.itemData = Items.getItemData(this.item.type, this.item.ID), this.player = e.prodigy.player, this.mode = s || "view", this.onClose = a, Prodigy.RenderMenu.call(this, e, t, 0, 0, e.prodigy.textureMenu), this.create()
 }, Prodigy.extends(Prodigy.Menu.ItemInfo, Prodigy.RenderMenu, {
 	constructor: Prodigy.Menu.ItemInfo,
-	create: function () {
-		this.addTransparent(), this.panel = this.game.prodigy.create.panel(this, 260, 140, 19, 11, "shine"), this.panel.setRenderState(!0), this.game.prodigy.create.button(this, this.panel.x + 720, this.panel.y - 10, "icons", "close", this.close.bind(this)), this.game.prodigy.create.item(this, 300, 180, {
-			ID: this.item.ID,
-			type: this.item.type
-		}, "info");
-		var e = Items.getItemData(this.item.type, this.item.ID);
+	create: function() {
+		this.addTransparent(), this.panel = this.game.prodigy.create.panel(this, 260, 140, 19, 11, "shine"), this.panel.setRenderState(!0), this.game.prodigy.create.button(this, this.panel.x + 720, this.panel.y - 10, "icons", "close", this.close.bind(this));
+		var e = this.game.prodigy.create.item(this, 300, 180, {
+				ID: this.item.ID,
+				type: this.item.type
+			}, "info"),
+			t = Items.getItemData(this.item.type, this.item.ID);
 		if ("view" === this.mode);
-		else if ("buy" === this.mode) {
-			var t = Items.getItemPrice(this.item.type, this.item.ID);
-			this.game.prodigy.create.font(this, 320, 385, "[mail-gold] " + t, {
-				align: "center",
-				width: 200,
-				size: 30
-			});
-			var i = "Buy";
-			e.member && !this.game.prodigy.player.isMember && (i = "[membership] " + i), this.game.prodigy.create.textButton(this, 320, 435, {
+		else if ("buy" === this.mode) this.createBuyModeUI(e, t);
+		else if ("equip" === this.mode) {
+			var i = "";
+			this.item.L && !this.game.prodigy.player.isMember && (i = "[membership] "), "hat" === this.item.type || "weapon" === this.item.type || "outfit" === this.item.type || "boots" === this.item.type || "follow" === this.item.type || "relic" === this.item.type || "back" === this.item.type ? this.player.equipment.getEquipment(this.item.type) === this.item.ID ? (i = "follow" === this.item.type ? "hide" : "remove", this.game.prodigy.create.textButton(this, 320, 435, {
 				text: i,
 				size: Prodigy.Control.TextButton.SMALL
-			}, this.buy.bind(this))
-		} else if ("equip" === this.mode) {
-			var i = "";
-			this.item.L && !this.game.prodigy.player.isMember && (i = "[membership] "), "hat" === this.item.type || "weapon" === this.item.type || "outfit" === this.item.type || "boots" === this.item.type || "relic" === this.item.type || "back" === this.item.type ? this.player.equipment.getEquipment(this.item.type) === this.item.ID ? this.game.prodigy.create.textButton(this, 320, 435, {
-				text: "remove",
+			}, this.unequipItem.bind(this))) : (i += "follow" === this.item.type ? "show" : "wear", this.game.prodigy.create.textButton(this, 320, 435, {
+				text: i,
 				size: Prodigy.Control.TextButton.SMALL
-			}, this.unequipItem.bind(this)) : this.game.prodigy.create.textButton(this, 320, 435, {
-				text: i + "wear",
-				size: Prodigy.Control.TextButton.SMALL
-			}, this.equipItem.bind(this)) : e.effect && this.game.prodigy.create.textButton(this, 320, 435, {
+			}, this.equipItem.bind(this))) : t.effect && "potion" !== t.type && this.game.prodigy.create.textButton(this, 320, 435, {
 				text: "use",
 				icon: "up",
 				size: Prodigy.Control.TextButton.SMALL
 			}, this.use.bind(this))
+		} else if ("potion" === this.mode) {
+			var i = "";
+			this.item.L && !this.game.prodigy.player.isMember && (i = "[membership] "), i += "use", this.game.prodigy.create.textButton(this, 320, 435, {
+				text: i,
+				size: Prodigy.Control.TextButton.SMALL
+			}, this.usePotion.bind(this))
 		}
 		Prodigy.RenderMenu.prototype.create.call(this)
 	},
-	use: function () {
+	createBuyModeUI: function(e, t) {
+		var i = "",
+			a = 0,
+			s = 320,
+			r = 435,
+			n = "Buy";
+		Util.isDefined(this.item.cost) ? (a = this.item.cost.N, i = "[" + Items.getItemData(this.item.cost.type, this.item.cost.ID).icon + "] ") : (a = Items.getItemPrice(this.item.type, this.item.ID), i = "[mail-gold] "), this.game.prodigy.create.font(this, s, 385, i + a, {
+			align: "center",
+			width: 200,
+			size: 30
+		}), t.member && !this.game.prodigy.player.isMember && (n = "[membership] " + n), this.game.prodigy.create.textButton(this, s, r, {
+			text: n,
+			size: Prodigy.Control.TextButton.SMALL
+		}, this.buy.bind(this))
+	},
+	use: function() {
 		var e = Items.getItemData(this.item.type, this.item.ID),
 			t = !1;
 		e.effect.hp ? (this.game.prodigy.audio.playSFX("heart"), this.game.prodigy.player.healTeam(e.effect.hp)) : e.effect.fx && (this.game.prodigy.player.fx(e.effect.fx, !0), t = !0), this.player.backpack.consume(this.item.type, this.item.ID), this.close(t)
 	},
-	buy: function () {
+	usePotion: function() {
+		this.data = Items.getItemData(this.item.type, this.item.ID), this.battle = this.game.state.states.Battle, this.current = this.battle.combatManager.teams[0].current, this.target = this.battle.teams[0].current.source, Util.isDefined(this.item.L) && this.item.L === !0 && !this.game.prodigy.player.isMember ? this.game.prodigy.open.membership(Prodigy.Menu.MemberAd.POTIONS) : Util.isDefined(this.current.potionIcon) ? this.game.prodigy.open.confirmPotionUse.call(this.game.prodigy.open, this, this.current) : this.confirmPotionUse.call(this)
+	},
+	confirmPotionUse: function() {
+		this.onClose = this.callback(!0), Util.isDefined(this.current.potionIcon) && this.current.potionIcon.destroy.call(this.current.potionIcon), Util.isDefined(this.current.potencyIcon) && this.current.potencyIcon.destroy.call(this.current.potencyIcon), this.target.updateModifier.call(this.target, "potion", this.item.ID);
+		var e = this.game.prodigy.event.create();
+		e.explode(160, 300, 160, 320, 1, !1, !0), e.function(this.addPotionIcon.bind(this, this.data, this.game, this.battle)), e.function(this.battle.combatManager.opponentTurn.bind(this.battle.combatManager)), e.start(), this.player.backpack.consume(this.item.type, this.item.ID), this.close()
+	},
+	addPotionIcon: function(e, t, i) {
+		var a = i.combatManager.teams[0].current;
+		a.potionIcon = a.sprites.add(t.prodigy.create.sprite(-20, 0, "icons", "potion-buff-" + e.element)), 2 === e.potency && (a.potencyIcon = a.sprites.add(t.prodigy.create.sprite(30, 10, "icons", "bonus-arrow")))
+	},
+	buy: function() {
 		this.close(!0)
 	},
-	equipItem: function () {
+	equipItem: function() {
 		this.item.L ? this.game.prodigy.open.membership(Prodigy.Menu.MemberAd.PREMIUM_ITEM) : (this.player.equip(this.item.ID, this.item.type) && (this.player.appearanceChanged = !0, this.game.prodigy.audio.playSFX("whoosh")), this.close())
 	},
-	unequipItem: function () {
+	unequipItem: function() {
 		this.player.unEquip(this.item.type) && (this.player.appearanceChanged = !0, this.game.prodigy.audio.playSFX("blop")), this.close()
 	},
-	throwItem: function () {
+	throwItem: function() {
 		("hat" === this.item.type || "outfit" === this.item.type || "weapon" === this.item.type || "boots" === this.item.type || "relics" === this.item.type) && this.player.equipment.getEquipment(this.item.type) === this.item.ID && this.unequipItem(), this.player.backpack.consume(this.item.type, this.item.ID), this.close()
 	}
 }), Prodigy.Menu.Pets = function (e, t, i, a) {
@@ -35476,7 +43394,20 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 		align: "center",
 		size: 16
 	}), this.name.oldY = this.name.y
-}, Prodigy.extends(Prodigy.Container.CreatureContainer, Prodigy.Control.Element, {
+}, Prodigy.Menu.EpicErrorMessage = function(e, t, i, a, s) {
+	Prodigy.RenderMenu.call(this, e, t, 0, 0, e.prodigy.textureMenu), this.message = i, this.attributes = a || {}, Util.isDefined(s) && (Util.isDefined(s.popups) || (s.popups = []), s.popups.push(this)), this.create()
+}, Prodigy.extends(Prodigy.Menu.EpicErrorMessage, Prodigy.RenderMenu, {
+	constructor: Prodigy.Menu.EpicErrorMessage,
+	create: function() {
+		this.addTransparent(), this.content = this.game.prodigy.create.element(this, 350, 150), this.panel = this.game.prodigy.create.panel(this, 330, 200, 15, 8, "stat"), this.panel.setRenderState(!0), Util.isDefined(this.attributes.showClose) && !1 === this.attributes.showClose || this.game.prodigy.create.button(this, this.panel.x + 560, this.panel.y - 10, "icons", "close", this.close.bind(this)), this.game.prodigy.create.font(this.content, Util.isDefined(this.attributes.textX) ? this.attributes.textX : 30, 100, this.message, {
+			size: 30,
+			width: 540
+		}), this.game.prodigy.create.textButton(this, this.panel.x + 200, this.panel.y + 200, {
+			text: "OKAY",
+			textY: 4
+		}, this.close.bind(this)), Prodigy.RenderMenu.prototype.create.call(this)
+	}
+}), Prodigy.extends(Prodigy.Container.CreatureContainer, Prodigy.Control.Element, {
 	constructor: Prodigy.Container.CreatureContainer,
 	reload: function (e) {
 		this.outOfDate = !0, this.loadedCallback = e
@@ -36765,6 +44696,647 @@ Prodigy.Menu.LeaderPrompt = function (e, t) {
 	},
 	finish: function () {
 		console.log("finished"), this.callback()
+	}
+}), Prodigy.Container.FlyingStars = function(e, t, i) {
+	this.game = e, this.x = t - 10, this.y = i - 10, this.animate()
+}, Prodigy.Container.FlyingStars.prototype = {
+	constructor: Prodigy.Container.FlyingStars,
+	animate: function() {
+		for (var e = 0; 10 > e; e++) this.addStar(80 * e + 50 * Math.random(), 9 === e)
+	},
+	finish: function() {
+		this.game.broadcaster.broadcast(Prodigy.Events.FlyingStars.DONE, this.game, null)
+	},
+	addStar: function(e, t) {
+		var i = this.game.prodigy.create.sprite(this.x + 20 * Math.random(), this.y + 20 * Math.random(), "core-2", "user-star");
+		i.anchor.setTo(.5, .5), i.scale.setTo(0, 0), i.angle += Math.round(90 * Math.random()), this.game.broadcaster.broadcast(Prodigy.Events.Screen.ADD_CHILD, this.game, [i, "overlay"]);
+		var a = .3 * Math.random(),
+			s = this.game.add.tween(i.scale).to({
+				x: 1,
+				y: 1
+			}, 200, Phaser.Easing.Quadratic.Out).delay(e),
+			r = this.game.add.tween(i.scale).to({
+				x: 1.3,
+				y: 1.3
+			}, 250, Phaser.Easing.Quadratic.InOut),
+			n = this.game.add.tween(i.scale).to({
+				x: 1 + a,
+				y: 1 + a
+			}, 250, Phaser.Easing.Quadratic.InOut),
+			o = this.game.add.tween(i.scale).to({
+				x: 0,
+				y: 0
+			}, 200, Phaser.Easing.Quadratic.In);
+		o.onComplete.add(function() {
+			i.kill()
+		}, i), t && o.onComplete.add(function() {
+			this.finish()
+		}, this), s.chain(r), r.chain(n), n.chain(o), this.game.add.tween(i).to({
+			y: 90 + 10 * Math.random()
+		}, 900, Phaser.Easing.Quadratic.In).delay(e).start(), this.game.add.tween(i).to({
+			x: 279 + 40 * Math.random()
+		}, 900, Phaser.Easing.Quadratic.Out).delay(e).start(), s.start()
+	}
+}, Prodigy.Container.Pet = function(e, t, i, a, s) {
+	Prodigy.Container.CreatureContainer.call(this, e, t, {
+		name: "",
+		npc: !0
+	}, null, a.x, a.y - 1), this._mode = -1, this._tweens = [], this._data = Items.getItemData("follow", i), this.assets = ["pets"], this.path = s, this.player = a, this.coords = []
+}, Prodigy.extends(Prodigy.Container.Pet, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.Pet,
+	startLoad: function() {
+		Prodigy.Container.CreatureContainer.prototype.startLoad.call(this), this.loading = !0, this.assets = ["pets"], this.game.prodigy.load.assets(this.assets, this.setup.bind(this))
+	},
+	setup: function(e, t) {
+		if (Util.isDefined(this.game) && t && Util.isDefined(this.assets)) {
+			var e = this._data.tag;
+			this.sprite = this.game.prodigy.create.element(this.sprites, 0, 0), e.indexOf("cat") > -1 ? e.indexOf("sparkle") > -1 ? this.createSparkleCat(e, this._data.spriteOffsets) : this.createCat(e, this._data.spriteOffsets) : e.indexOf("dog") > -1 ? e.indexOf("sparkle") > -1 ? this.createSparkleDog(e) : this.createDog(e) : e.indexOf("rodent") > -1 ? e.indexOf("sparkle") > -1 ? this.createSparkleRodent(e) : this.createRodent(e) : e.indexOf("bird") > -1 ? this.createBird(e) : e.indexOf("lizard") > -1 ? this.createLizard(e) : e.indexOf("turtle") > -1 ? this.createTurtle(e, this._data.spriteOffsets) : e.indexOf("reindeer") > -1 ? this.createReindeer(e) : e.indexOf("penguin") > -1 ? this.createPenguin(e) : e.indexOf("snowman") > -1 ? this.createSnowman(e) : e.indexOf("panda") > -1 ? this.createPanda(e) : e.indexOf("sheep") > -1 ? this.createSheep(e) : e.indexOf("cactus") > -1 ? this.createCactus(e) : e.indexOf("fox") > -1 && this.createFox(e), Util.isDefined(this._data.extraAnims) && this._data.extraAnims.forEach(function(t) {
+				var i = this.sprite.add(this.game.prodigy.create.sprite(t.offsets.x, t.offsets.y, "pets", e + "/" + t.animFrames[0])),
+					a = null;
+				a = "walk" === t.targetCycle ? this._walkTween : this._standTween, a.push(new Prodigy.TweenController(this.game, i)), a[a.length - 1].set("frameName", t.animFrames.map(function(t) {
+					return e + "/" + t
+				}, this), 80, 9999)
+			}, this), this.complete = !0, this.loading = !1, Util.isDefined(this.loadedCallback) && this.loadedCallback()
+		}
+	},
+	setupWalk: function(e) {
+		var t = e + "/walk/";
+		this._walkTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[0].set("y", [this._body.y, this._body.y + 1], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._legs)), this._walkTween[1].set("frameName", [t + "legs-0", t + "legs-1", t + "legs-2", t + "legs-3"], 150, 9999), Util.isDefined(this._tail) && (this._walkTween.push(new Prodigy.TweenController(this.game, this._tail)), this._walkTween[2].set("frameName", [t + "tail-0", t + "tail-1"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._tail)), this._walkTween[3].set("y", [this._tail.y, this._tail.y + 1], 150, 9999))
+	},
+	setupStand: function(e) {
+		var t = e + "/idle/";
+		this._standTween = [], Util.isDefined(this._tail) && (this._standTween.push(new Prodigy.TweenController(this.game, this._tail)), this._standTween[0].set("y", [this._tail.y + 6], 1e4, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._tail)), this._standTween[1].set("frameName", [t + "tail-0", t + "tail-1", t + "tail-2"], 150, 9999))
+	},
+	setSpriteDefaults: function(e) {
+		var t = function(e, t) {
+			Util.isDefined(t) && (Util.isDefined(t._defaultAnims) && (t.frameName = t._defaultAnims[e]), Util.isDefined(t._defaultVisibility) && (t.visible = t._defaultVisibility[e]), Util.isDefined(t._defaults) && (t.x = t._defaults[e][0], t.y = t._defaults[e][1]))
+		};
+		t(e, this._head), t(e, this._body), t(e, this._legs), t(e, this._tail)
+	},
+	createCat: function(e, t) {
+		var i = 0,
+			a = 0,
+			s = Util.isDefined(t) ? t : {};
+		Util.isDefined(s.tail) || (s.tail = {
+			x: -12,
+			y: 1
+		}), Util.isDefined(s.body) || (s.body = {
+			x: 0,
+			y: 0
+		}), Util.isDefined(s.legs) || (s.legs = {
+			x: -1,
+			y: 29
+		}), this._tail = this.sprite.add(this.game.prodigy.create.sprite(i + s.tail.x, a + s.tail.y, "pets", e + "/walk/tail-0")), this._body = this.sprite.add(this.game.prodigy.create.sprite(i + s.body.x, a + s.body.y, "pets", e + "/walk/body-0")), this._legs = this.sprite.add(this.game.prodigy.create.sprite(i + s.legs.x, a + s.legs.y, "pets", e + "/walk/legs-0")), this.sprite.y = -this._body.height - this._legs.height, this.sprite.x = -Math.floor(this._body.width / 2), this.setupWalk(e), this.setupStand(e)
+	},
+	createSparkleCat: function(e, t) {
+		var i = 0,
+			a = 0,
+			s = Util.isDefined(t) ? t : {};
+		Util.isDefined(s.tail) || (s.tail = {
+			x: -12,
+			y: 1
+		}), Util.isDefined(s.body) || (s.body = {
+			x: 0,
+			y: 0
+		}), Util.isDefined(s.legs) || (s.legs = {
+			x: -1,
+			y: 29
+		}), this._tail = this.sprite.add(this.game.prodigy.create.sprite(i + s.tail.x, a + s.tail.y, "pets", e + "/walk/tail-0")), this._tail._defaultVisibility = {
+			walk: !0,
+			stand: !1
+		}, this._body = this.sprite.add(this.game.prodigy.create.sprite(i + s.body.x, a + s.body.y, "pets", e + "/walk/body-0")), this._body._defaults = {
+			walk: [i, a],
+			stand: [i - 12, a]
+		}, this._legs = this.sprite.add(this.game.prodigy.create.sprite(i + s.legs.x, a + s.legs.y, "pets", e + "/walk/legs-0")), this._legs._defaultVisibility = {
+			walk: !0,
+			stand: !1
+		}, this.sprite.y = -this._body.height - this._legs.height, this.sprite.x = -Math.floor(.5 * this._body.width), this.setupWalk(e);
+		var r = e + "/idle/";
+		this._standTween = [], this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[0].set("frameName", [r + "body-0", r + "body-1", r + "body-2", r + "body-3"], 150, 9999)
+	},
+	createDog: function(e) {
+		var t = 0,
+			i = 0;
+		this._tail = this.sprite.add(this.game.prodigy.create.sprite(t - 12, i + 9, "pets", e + "/walk/tail-0")), this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/body-0")), this._legs = this.sprite.add(this.game.prodigy.create.sprite(t - 1, i + 33, "pets", e + "/walk/legs-0")), this.sprite.y = -this._body.height - this._legs.height, this.sprite.x = -Math.floor(this._body.width / 2), this.setupWalk(e), this.setupStand(e)
+	},
+	createSparkleDog: function(e) {
+		var t = 0,
+			i = 0;
+		this._tail = this.sprite.add(this.game.prodigy.create.sprite(t - 12, i + 9, "pets", e + "/walk/tail-0")), this._tail._defaultVisibility = {
+			walk: !0,
+			stand: !1
+		}, this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/body-0")), this._body._defaults = {
+			walk: [t, i],
+			stand: [t - 12, i]
+		}, this._legs = this.sprite.add(this.game.prodigy.create.sprite(t - 1, i + 33, "pets", e + "/walk/legs-0")), this._legs._defaultVisibility = {
+			walk: !0,
+			stand: !1
+		}, this.sprite.y = -this._body.height - this._legs.height, this.sprite.x = -Math.floor(.5 * this._body.width), this.setupWalk(e);
+		var a = e + "/idle/";
+		this._standTween = [], this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[0].set("frameName", [a + "body-0", a + "body-1", a + "body-2", a + "body-3"], 150, 9999)
+	},
+	createRodent: function(e) {
+		var t = 0,
+			i = 0;
+		this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/body-0")), this._legs = this.sprite.add(this.game.prodigy.create.sprite(t + 2, i + 18, "pets", e + "/walk/legs-0")), this.sprite.y = -this._body.height - this._legs.height, this.sprite.x = -Math.floor(this._body.width / 2), this.setupWalk(e), this.setupStand(e)
+	},
+	createSparkleRodent: function(e) {
+		var t = 0,
+			i = 0;
+		this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/body-0")), this.sprite.y = -this._body.height, this.sprite.x = -Math.floor(.5 * this._body.width);
+		var a = e + "/walk/";
+		this._walkTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[0].set("frameName", [a + "body-0", a + "body-1", a + "body-2", a + "body-3"], 150, 9999);
+		var s = e + "/idle/";
+		this._standTween = [], this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[0].set("frameName", [s + "body-0", s + "body-1", s + "body-2", s + "body-3"], 150, 9999)
+	},
+	createBird: function(e) {
+		var t = 0,
+			i = 0,
+			a = Util.isDefined(this._data.numWalkAnimFrames) ? this._data.numWalkAnimFrames : 4;
+		this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/body-0")), this.sprite.y = -this._body.height - 30, this.sprite.x = -Math.floor(this._body.width / 2);
+		var s = e + "/walk/";
+		this._walkTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._body));
+		for (var r = [], n = 0; a > n; n++) r.push(s + "body-" + n);
+		this._walkTween[0].set("frameName", r, 80, 9999), this._standTween = this._walkTween
+	},
+	createLizard: function(e) {
+		var t = 0,
+			i = 0,
+			a = Util.isDefined(this._data.numStandAnimFrames) ? this._data.numStandAnimFrames : 0,
+			s = e + "/walk/",
+			r = e + "/idle/",
+			n = [],
+			o = [];
+		if (this._walkTween = [], this._standTween = [], this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/body-0")), this._tail = this.sprite.add(this.game.prodigy.create.sprite(t - 16, i + 6, "pets", e + "/walk/tail-0")), this._head = this.sprite.add(this.game.prodigy.create.sprite(t + 22, i, "pets", e + "/walk/head-0")), this._head._defaultVisibility = {
+				walk: !0,
+				stand: !1
+			}, this.sprite.y = -this._body.height, this.sprite.x = -Math.floor(this._body.width / 2), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[0].set("frameName", [s + "body-0", s + "body-1", s + "body-2", s + "body-3"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._tail)), this._walkTween[1].set("frameName", [s + "tail-0", s + "tail-1"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[2].set("y", [this._tail.y, this._tail.y - 1], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[3].set("y", [this._head.y, this._head.y + 1], 150, 9999), a > 0) {
+			this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween.push(new Prodigy.TweenController(this.game, this._tail));
+			for (var h = 0; a > h; h++) n.push(r + "body-" + h), o.push(r + "tail-" + h);
+			this._standTween[0].set("frameName", n, 150, 9999), this._standTween[1].set("frameName", o, 150, 9999)
+		}
+	},
+	createTurtle: function(e, t) {
+		var i = Util.isDefined(t) ? t : {};
+		Util.isDefined(i.body) || (i.body = {
+			x: 0,
+			y: 0
+		}), Util.isDefined(i.legs) || (i.legs = {
+			x: 0,
+			y: 0
+		}), this._body = this.sprite.add(this.game.prodigy.create.sprite(i.body.x, i.body.y, "pets", e + "/walk/body-0")), this._legs = this.sprite.add(this.game.prodigy.create.sprite(i.legs.x, i.legs.y + this._body.height, "pets", e + "/walk/legs-0")), this.sprite.y = -(this._body.height + this._legs.height), this.sprite.x = -Math.floor(this._body.width / 2);
+		var a = e + "/walk/";
+		this._walkTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[0].set("frameName", [a + "body-0"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._legs)), this._walkTween[1].set("frameName", [a + "legs-0", a + "legs-1", a + "legs-2", a + "legs-3"], 150, 9999), this._standTween = []
+	},
+	createReindeer: function(e) {
+		var t = 0,
+			i = 0;
+		this._body = this.sprite.add(this.game.prodigy.create.sprite(t + 7, i, "pets", e + "/walk/body-0")), this._legs = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/legs-0")), this._tail = this.sprite.add(this.game.prodigy.create.sprite(t, i + 26, "pets", e + "/walk/tail-0")), this._body._defaults = {
+			walk: [t + 3, i],
+			stand: [t + 7, i]
+		}, this._legs._defaults = {
+			walk: [t + 3, i + 32],
+			stand: [t, i]
+		}, this._tail._defaults = {
+			walk: [t, i + 18],
+			stand: [t, i + 26]
+		}, this.sprite.y = -(this._body.height + this._legs.height), this.sprite.x = -Math.floor(this._body.width / 2);
+		var a = e + "/walk/";
+		this._walkTween = [], this.setSpriteDefaults("walk"), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[0].set("frameName", [a + "body-0"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._legs)), this._walkTween[1].set("frameName", [a + "legs-0", a + "legs-1", a + "legs-2", a + "legs-3"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._tail)), this._walkTween[2].set("frameName", [a + "tail-0", a + "tail-1", a + "tail-0", a + "tail-1"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[3].set("y", [this._body.y, this._body.y + 1, this._body.y, this._body.y + 1], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._tail)), this._walkTween[4].set("y", [this._tail.y, this._tail.y + 1, this._tail.y, this._tail.y + 1], 150, 9999);
+		var s = e + "/idle/";
+		this._standTween = [], this.setSpriteDefaults("stand"), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[0].set("frameName", [s + "body-0"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._tail)), this._standTween[1].set("frameName", [s + "tail-0", s + "tail-2", s + "tail-1", s + "tail-2"], 150, 9999)
+	},
+	createPenguin: function(e) {
+		var t = 0,
+			i = 0;
+		this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/body-0")), this._head = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/head-0")), this._body._defaults = {
+			walk: [t, i + 15],
+			stand: [t, i + 15]
+		}, this._head._defaults = {
+			walk: [t + 8, i + 0],
+			stand: [t + 5, i]
+		}, this.sprite.y = -this._body.height, this.sprite.x = -Math.floor(this._body.width / 2);
+		var a = e + "/walk/";
+		this._walkTween = [], this.setSpriteDefaults("walk"), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[0].set("frameName", [a + "body-0", a + "body-1", a + "body-2", a + "body-3"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[1].set("frameName", [a + "head-0"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[2].set("y", [this._head.y, this._head.y + 1, this._head.y, this._head.y + 1], 150, 9999);
+		var s = e + "/idle/";
+		this._standTween = [], this.setSpriteDefaults("stand"), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[0].set("frameName", [s + "body-0", s + "body-1", s + "body-2"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._head)), this._standTween[1].set("frameName", [s + "head-0"], 150, 9999)
+	},
+	createSnowman: function(e) {
+		var t = 0,
+			i = 0;
+		this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/body-0")), this._head = this.sprite.add(this.game.prodigy.create.sprite(t, i, "pets", e + "/walk/head-0")), this._body._defaults = {
+			walk: [t, i + 17],
+			stand: [t, i + 18]
+		}, this._head._defaults = {
+			walk: [t + 8, i + 0],
+			stand: [t + 8, i]
+		}, this.sprite.y = -this._body.height, this.sprite.x = -Math.floor(this._body.width / 2);
+		var a = e + "/walk/";
+		this._walkTween = [], this.setSpriteDefaults("walk"), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[0].set("frameName", [a + "body-0", a + "body-1", a + "body-2", a + "body-3"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[1].set("frameName", [a + "head-0"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[2].set("x", [this._head.x, this._head.x + 1, this._head.x + 2, this._head.x + 1], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[3].set("y", [this._head.y, this._head.y - 1, this._head.y - 1, this._head.y], 150, 9999);
+		var s = e + "/idle/";
+		this._standTween = [], this.setSpriteDefaults("stand"), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[0].set("frameName", [s + "body-0", s + "body-1", s + "body-1", s + "body-0"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._head)), this._standTween[1].set("frameName", [s + "head-0"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._head)), this._standTween[2].set("y", [this._head.y, this._head.y - 1, this._head.y - 2, this._head.y - 1], 150, 9999)
+	},
+	createPanda: function(e) {
+		var t = e + "/walk/",
+			i = e + "/idle/";
+		this._body = this.sprite.add(this.game.prodigy.create.sprite(0, 0, "pets", t + "body-0")), this.sprite.y = -this._body.height, this.sprite.x = -Math.floor(this._body.width / 2), this._walkTween = [new Prodigy.TweenController(this.game, this._body)], this._walkTween[this._walkTween.length - 1].set("frameName", [t + "body-0", t + "body-1", t + "body-2", t + "body-3"], 150, 9999), this._standTween = [new Prodigy.TweenController(this.game, this._body)], this._standTween[this._standTween.length - 1].set("frameName", [i + "body-0", i + "body-1", i + "body-2"], 150, 9999)
+	},
+	createSheep: function(e) {
+		var t = e + "/walk/",
+			i = e + "/idle/";
+		this._walkTween = [], this._standTween = [], this._body = this.sprite.add(this.game.prodigy.create.sprite(0, 0, "pets", t + "body-0")), this._legs = this.sprite.add(this.game.prodigy.create.sprite(0, 0, "pets", t + "shadow-0")), this._legs._defaults = {
+			walk: [15, 43],
+			stand: [13, 29]
+		}, this._legs._defaultAnims = {
+			walk: t + "shadow-0",
+			stand: i + "legs-0"
+		}, this._legs._defaultVisibility = {
+			walk: !0,
+			stand: !0
+		}, this.sprite.y = -(this._body.height + this._legs.height), this.sprite.x = -Math.floor(this._body.width / 2), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[this._walkTween.length - 1].set("frameName", [t + "body-0", t + "body-1", t + "body-1", t + "body-0"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[this._walkTween.length - 1].set("y", [this._body.y, this._body.y - 1, this._body.y - 2, this._body.y - 1], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._legs)), this._walkTween[this._walkTween.length - 1].set("frameName", [t + "shadow-0"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[this._standTween.length - 1].set("frameName", [i + "body-0", i + "body-0", i + "body-1", i + "body-1"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[this._standTween.length - 1].set("y", [this._body.y, this._body.y - 1, this._body.y, this._body.y + 1], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._legs)), this._standTween[this._standTween.length - 1].set("frameName", [i + "legs-0", i + "legs-1", i + "legs-2", i + "legs-3"], 150, 9999), this.setSpriteDefaults("walk"), this.setSpriteDefaults("stand")
+	},
+	createCactus: function(e) {
+		var t = e + "/walk/",
+			i = e + "/idle/";
+		this._body = this.sprite.add(this.game.prodigy.create.sprite(0, 0, "pets", t + "body-0")), this._head = this.sprite.add(this.game.prodigy.create.sprite(0, 0, "pets", t + "flower-0")), this._head._defaults = {
+			walk: [11, -17],
+			stand: [11, -17]
+		}, this._head._defaultAnims = {
+			walk: t + "flower-0",
+			stand: i + "flower-0"
+		}, this.sprite.y = -this._body.height, this.sprite.x = -Math.floor(this._body.width / 2), this._walkTween = [], this._standTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[this._walkTween.length - 1].set("frameName", [t + "body-0", t + "body-1", t + "body-2", t + "body-3"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[this._walkTween.length - 1].set("frameName", [t + "flower-0", t + "flower-1", t + "flower-2", t + "flower-3"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[this._standTween.length - 1].set("frameName", [i + "body-0", i + "body-1", i + "body-2", i + "body-3"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._head)), this._standTween[this._standTween.length - 1].set("frameName", [i + "flower-0", i + "flower-1", i + "flower-2", i + "flower-3"], 150, 9999), this.setSpriteDefaults("walk"), this.setSpriteDefaults("stand")
+	},
+	createFox: function(e) {
+		var t = 0,
+			i = 0,
+			a = e + "/walk/",
+			s = e + "/idle/";
+		this._tail = this.sprite.add(this.game.prodigy.create.sprite(t, i + 14, "pets", e + "/walk/tail-0")), this._body = this.sprite.add(this.game.prodigy.create.sprite(t + 19, i, "pets", e + "/walk/body-0")), this._legs = this.sprite.add(this.game.prodigy.create.sprite(t + 18, i + 30, "pets", e + "/walk/legs-0")), this._tail._defaults = {
+			walk: [0, 14],
+			stand: [0, 13]
+		}, this._body._defaults = {
+			walk: [19, 0],
+			stand: [13, 0]
+		}, this._legs._defaults = {
+			walk: [18, 30],
+			stand: [0, 0]
+		}, this.sprite.y = -this._body.height - this._legs.height, this.sprite.x = -Math.floor(.5 * this._body.width), this._standTween = [], this._walkTween = [];
+		for (var r = [], n = Math.round(2350 / 150), o = 0; n > o; o++) r.push(s + "body-0");
+		r.push(s + "body-1");
+		var h = [],
+			l = Math.round(850 / 150);
+		for (o = 0; l > o; o++) h.push(s + "tail-0");
+		h.push(s + "tail-1"), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[this._standTween.length - 1].set("frameName", r, 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._tail)), this._standTween[this._standTween.length - 1].set("frameName", h, 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[this._walkTween.length - 1].set("y", [this._body.y, this._body.y + 1], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._legs)), this._walkTween[this._walkTween.length - 1].set("frameName", [a + "legs-0", a + "legs-1", a + "legs-2", a + "legs-3"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._tail)), this._walkTween[this._walkTween.length - 1].set("frameName", [a + "tail-0", a + "tail-1"], 150, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._tail)), this._walkTween[this._walkTween.length - 1].set("y", [this._tail.y, this._tail.y + 1], 150, 9999), this.setSpriteDefaults("stand"), this.setSpriteDefaults("walk")
+	},
+	update: function() {
+		if (Prodigy.Container.CreatureContainer.prototype.update.call(this), this.complete) {
+			if (Util.isDefined(this._tweens))
+				for (var e = 0; e < this._tweens.length; e++) this._tweens[e].update();
+			if (Util.isDefined(this.player)) {
+				var t = this.coords[this.coords.length - 1],
+					i = Math.round(this.player.x),
+					a = Math.round(this.player.y);
+				Util.isDefined(t) && t.x === this.player.x && t.y === this.player.y || this.coords.push({
+					x: i,
+					y: a
+				}), this.coords.length > 20 ? (this.x < this.coords[0].x ? this.sprites.scale.x = 1 : this.x > this.coords[0].x && (this.sprites.scale.x = -1), this.x = this.coords[0].x, this.y = this.coords[0].y, this.walk(), this.coords.splice(0, 1)) : this.stand()
+			}
+		}
+	},
+	walk: function() {
+		if (0 !== this._mode) {
+			this._mode = 0, Util.isDefined(this._legs) && (this._legs.visible = !0), Util.isDefined(this._body) && (this._body.frameName = this._data.tag + "/walk/body-0"), this.setSpriteDefaults("walk"), this._tweens = this._walkTween;
+			for (var e = 0; e < this._tweens.length; e++) this._tweens[e].start()
+		}
+	},
+	stand: function() {
+		if (1 !== this._mode) {
+			this._mode = 1, Util.isDefined(this._legs) && (this._legs.visible = !1), Util.isDefined(this._body) && (this._body.frameName = this._data.tag + "/idle/body-0"), this.setSpriteDefaults("stand"), this._tweens = this._standTween;
+			for (var e = 0; e < this._tweens.length; e++) this._tweens[e].start()
+		}
+	}
+}), Prodigy.Container.Pippit = function(e, t, i, a) {
+	Prodigy.Container.CreatureContainer.call(this, e, t, {
+		name: "Pippit",
+		npc: !0
+	}, null, i, a), this._tweens = [], this._setup()
+}, Prodigy.extends(Prodigy.Container.Pippit, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.Pippit,
+	_setup: function() {
+		var e = "npc-sprite-pippit",
+			t = -20,
+			i = -36;
+		this.sprite = this.game.prodigy.create.element(this.sprites, 0, 0), this._torso = this.sprite.add(this.game.prodigy.create.sprite(t, i, e, "torso")), this._head = this.sprite.add(this.game.prodigy.create.sprite(t - 33, i - 62, e, "head-0")), this._face = this.sprite.add(this.game.prodigy.create.sprite(t + 7, i - 31, e, "face-0")), this._handL = this.sprite.add(this.game.prodigy.create.sprite(t - 27, i + 5, e, "hand-l-0")), this._handR = this.sprite.add(this.game.prodigy.create.sprite(t + 48, i, e, "hand-r-0")), this._feet = this.sprite.add(this.game.prodigy.create.sprite(t - 13, i + 36, e, "feet")), this._walkTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[0].set("frameName", ["head-0", "head-0", "head-0", "head-1", "head-2", "head-0"], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[1].set("y", [this._head.y, this._head.y, this._head.y + 1, this._head.y + 3, this._head.y + 2, this._head.y + 1], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._face)), this._walkTween[2].set("frameName", ["face-0", "face-0", "face-2", "face-0", "face-1", "face-1"], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._face)), this._walkTween[3].set("y", [this._face.y, this._face.y, this._face.y + 1, this._face.y + 3, this._face.y + 2, this._face.y + 1], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._torso)), this._walkTween[4].set("y", [this._torso.y, this._torso.y, this._torso.y, this._torso.y + 1, this._torso.y + 1, this._torso.y], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._handL)), this._walkTween[5].set("frameName", ["hand-l-0", "hand-l-0", "hand-l-0", "hand-l-1", "hand-l-2", "hand-l-1"], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._handL)), this._walkTween[6].set("y", [this._handL.y, this._handL.y, this._handL.y, this._handL.y + 1, this._handL.y + 1, this._handL.y + 1], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._handR)), this._walkTween[7].set("frameName", ["hand-r-0", "hand-r-0", "hand-r-0", "hand-r-1", "hand-r-2", "hand-r-1"], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._handR)), this._walkTween[8].set("y", [this._handR.y, this._handR.y, this._handR.y, this._handR.y + 2, this._handR.y + 2, this._handR.y + 2], 133, 9999), this.stand()
+	},
+	update: function() {
+		Prodigy.Container.CreatureContainer.prototype.update.call(this);
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].update()
+	},
+	walk: function() {
+		this.stand()
+	},
+	stand: function() {
+		this._tweens = this._walkTween;
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].start()
+	}
+}), Prodigy.Container.PuppetMaster = function(e, t, i, a) {
+	Prodigy.Container.CreatureContainer.call(this, e, t, {
+		name: "Puppetmaster",
+		npc: !0
+	}, null, i, a), this._tweens = [], this._setup()
+}, Prodigy.extends(Prodigy.Container.PuppetMaster, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.PuppetMaster,
+	_setup: function() {
+		var e = "npc-sprite-puppetmaster",
+			t = -61,
+			i = -150;
+		this.sprite = this.game.prodigy.create.element(this.sprites, 0, 0), this._armR = this.sprite.add(this.game.prodigy.create.sprite(t - 12, i + 26, e, "arm-right")), this._handR = this.sprite.add(this.game.prodigy.create.sprite(t - 22, i + 12, e, "hand-1")), this._staff = this.sprite.add(this.game.prodigy.create.sprite(t - 53, i - 70, e, "staff-0")), this._body = this.sprite.add(this.game.prodigy.create.sprite(t, i, e, "body-0")), this._armL = this.sprite.add(this.game.prodigy.create.sprite(t + 70, i + 18, e, "arm-left")), this._handL = this.sprite.add(this.game.prodigy.create.sprite(t + 123, i + 18, e, "hand-0")), this._fingersL = this.sprite.add(this.game.prodigy.create.sprite(t + 105, i - 13, e, "fingers-0")), this._head = this.sprite.add(this.game.prodigy.create.sprite(t + 20, i - 36, e, "head")), this._walkTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[0].set("y", [this._head.y, this._head.y - 2, this._head.y - 3, this._head.y - 2], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[1].set("frameName", ["body-0", "body-1", "body-2", "body-3"], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[2].set("y", [this._body.y, this._body.y - 4, this._body.y - 4, this._body.y - 2], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._armR)), this._walkTween[3].set("y", [this._armR.y, this._armR.y - 5, this._armR.y - 5, this._armR.y - 2], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._armR)), this._walkTween[4].set("x", [this._armR.x, this._armR.x + 1, this._armR.x, this._armR.x - 1], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._handR)), this._walkTween[5].set("y", [this._handR.y, this._handR.y - 3, this._handR.y - 3, this._handR.y - 1], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._handR)), this._walkTween[6].set("x", [this._handR.x, this._handR.x - 2, this._handR.x - 3, this._handR.x - 2], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._staff)), this._walkTween[7].set("y", [this._staff.y, this._staff.y - 3, this._staff.y - 4, this._staff.y - 3], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._armL)), this._walkTween[8].set("y", [this._armL.y, this._armL.y - 4, this._armL.y - 3, this._armL.y - 1], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._armL)), this._walkTween[9].set("x", [this._armL.x, this._armL.x - 1, this._armL.x - 1, this._armL.x - 1], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._handL)), this._walkTween[10].set("y", [this._handL.y, this._handL.y - 2, this._handL.y - 1, this._handL.y + 1], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._handL)), this._walkTween[11].set("x", [this._handL.x, this._handL.x - 1, this._handL.x - 1, this._handL.x], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._fingersL)), this._walkTween[12].set("frameName", ["fingers-0", "fingers-1", "fingers-2", "fingers-1"], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._fingersL)), this._walkTween[13].set("y", [this._fingersL.y, this._fingersL.y - 1, this._fingersL.y, this._fingersL.y + 1], 200, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._fingersL)), this._walkTween[11].set("x", [this._fingersL.x, this._fingersL.x + 1, this._fingersL.x + 1, this._fingersL.x], 200, 9999), this.stand()
+	},
+	update: function() {
+		Prodigy.Container.CreatureContainer.prototype.update.call(this);
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].update()
+	},
+	walk: function() {
+		this.stand()
+	},
+	stand: function() {
+		this._tweens = this._walkTween;
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].start()
+	}
+}), Prodigy.Container.MamaStar = function(e, t, i, a) {
+	Prodigy.Container.CreatureContainer.call(this, e, t, {
+		name: "Mama Star",
+		npc: !0
+	}, null, i, a), this._tweens = [], this._setup()
+}, Prodigy.extends(Prodigy.Container.MamaStar, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.MamaStar,
+	_setup: function() {
+		var e = "npc-sprite-mama_star",
+			t = 0,
+			i = 33;
+		this.sprite = this.game.prodigy.create.element(this.sprites, 0, 0), this._feet = this.sprite.add(this.game.prodigy.create.sprite(t - 12, i - 40, e, "feet_0")), this._arms = this.sprite.add(this.game.prodigy.create.sprite(t - 26, i - 63, e, "arms_0")), this._legs = this.sprite.add(this.game.prodigy.create.sprite(t - 12.5, i - 59, e, "dress_0")), this._body = this.sprite.add(this.game.prodigy.create.sprite(t - 20, i - 75, e, "shawl_0")), this._head = this.sprite.add(this.game.prodigy.create.sprite(t - 33.5, i - 123, e, "head_0")), this._eyes = this.sprite.add(this.game.prodigy.create.sprite(t - 7.5, i - 89, e, "eyes_0")), this._eyebrows = this.sprite.add(this.game.prodigy.create.sprite(t - 11, i - 98, e, "eyebrows_0")), this._mouth = this.sprite.add(this.game.prodigy.create.sprite(t - 4.5, i - 80, e, "mouth_0")), this._walkTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._head)), this._walkTween[0].set("y", [this._head.y, this._head.y - 1, this._head.y - 1, this._head.y - 3, this._head.y - 2, this._head.y - 1], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._mouth)), this._walkTween[1].set("y", [this._mouth.y, this._mouth.y - 1, this._mouth.y - 1, this._mouth.y - 2, this._mouth.y - 1, this._mouth.y], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._eyes)), this._walkTween[2].set("frameName", ["eyes_0", "eyes_0", "eyes_0", "eyes_1", "eyes_2", "eyes_0"], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._eyes)), this._walkTween[3].set("y", [this._eyes.y, this._eyes.y - 1, this._eyes.y - 1, this._eyes.y - 1, this._eyes.y - 1, this._eyes.y - 1], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._eyebrows)), this._walkTween[4].set("y", [this._eyebrows.y, this._eyebrows.y - 1, this._eyebrows.y + 3, this._eyebrows.y + 2, this._eyebrows.y - 2, this._eyebrows.y], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._body)), this._walkTween[5].set("y", [this._body.y, this._body.y - 1, this._body.y - 1, this._body.y - 2, this._body.y - 1, this._body.y], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._arms)), this._walkTween[6].set("y", [this._arms.y, this._arms.y - 1, this._arms.y - 1, this._arms.y - 2, this._arms.y - 1, this._arms.y], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._legs)), this._walkTween[7].set("y", [this._legs.y, this._legs.y - 1, this._legs.y - 1, this._legs.y - 2, this._legs.y - 1, this._legs.y], 133, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._feet)), this._walkTween[8].set("frameName", ["feet_0", "feet_0", "feet_0", "feet_1", "feet_0", "feet_0"], 133, 9999), this.stand(), this.showName(!0, "Mama Star"), this.name.y += 30
+	},
+	update: function() {
+		Prodigy.Container.CreatureContainer.prototype.update.call(this);
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].update()
+	},
+	walk: function() {
+		this.stand()
+	},
+	stand: function() {
+		this._tweens = this._walkTween;
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].start()
+	}
+}), Prodigy.Container.HowardCornelius = function(e, t, i, a) {
+	Prodigy.Container.CreatureContainer.call(this, e, t, {
+		name: "Howard Cornelius",
+		npc: !0
+	}, null, i, a), this._tweens = [], this._setup()
+}, Prodigy.extends(Prodigy.Container.HowardCornelius, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.HowardCornelius,
+	_setup: function() {
+		var e = "npc-sprite-howard_cornelius",
+			t = -80,
+			i = -225;
+		this.sprite = this.game.prodigy.create.element(this.sprites, 0, 0), this._hansBackpack = this.sprite.add(this.game.prodigy.create.sprite(t + 100, i + 24, e, "hans_backpack-0")), this._hansBody = this.sprite.add(this.game.prodigy.create.sprite(t + 85, i + 30, e, "hans_body-0")), this._hansHead = this.sprite.add(this.game.prodigy.create.sprite(t + 62, i + 7, e, "hans_head-0")), this._hansEyes = this.sprite.add(this.game.prodigy.create.sprite(t + 78, i + 22, e, "hans_eyes-0")), this.sprite.add(this.game.prodigy.create.sprite(t + 26, i + 208, e, "feet-0")), this._corneliusLegs = this.sprite.add(this.game.prodigy.create.sprite(t + 53, i + 191, e, "legs-0")), this._corneliusBody = this.sprite.add(this.game.prodigy.create.sprite(t + 36, i + 59, e, "body-0")), this._corneliusLeftArm = this.sprite.add(this.game.prodigy.create.sprite(t, i + 99, e, "left_arm-0")), this._corneliusRightArm = this.sprite.add(this.game.prodigy.create.sprite(t + 102, i + 106, e, "right_arm-0")), this._corneliusHead = this.sprite.add(this.game.prodigy.create.sprite(t + 53, i + 42, e, "head-0")), this._corneliusEyes = this.sprite.add(this.game.prodigy.create.sprite(t + 67, i + 65, e, "eyes-0")), this._corneliusMouth = this.sprite.add(this.game.prodigy.create.sprite(t + 42, i + 81, e, "mouth-0")), this._corneliusMustache = this.sprite.add(this.game.prodigy.create.sprite(t + 39, i + 74, e, "mustache-0")), this._corneliusEyebrows = this.sprite.add(this.game.prodigy.create.sprite(t + 54, i + 57, e, "eyebrows-0")), this._walkTween = [], this._walkTween.push(new Prodigy.TweenController(this.game, this._hansHead)), this._walkTween[0].set("y", [this._hansHead.y, this._hansHead.y, this._hansHead.y - 1, this._hansHead.y - 2, this._hansHead.y - 4, this._hansHead.y - 5, this._hansHead.y - 6, this._hansHead.y - 7, this._hansHead.y - 7, this._hansHead.y - 5, this._hansHead.y - 3, this._hansHead.y - 2, this._hansHead.y - 1, this._hansHead.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._hansEyes)), this._walkTween[1].set("frameName", ["hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-0", "hans_eyes-1", "hans_eyes-2"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._hansEyes)), this._walkTween[2].set("y", [this._hansEyes.y, this._hansEyes.y, this._hansEyes.y - 1, this._hansEyes.y - 2, this._hansEyes.y - 4, this._hansEyes.y - 5, this._hansEyes.y - 6, this._hansEyes.y - 7, this._hansEyes.y - 7, this._hansEyes.y - 5, this._hansEyes.y - 3, this._hansEyes.y - 2, this._hansEyes.y - 1, this._hansEyes.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._hansBody)), this._walkTween[3].set("frameName", ["hans_body-0", "hans_body-0", "hans_body-0", "hans_body-0", "hans_body-1", "hans_body-2", "hans_body-2", "hans_body-2", "hans_body-2", "hans_body-3", "hans_body-4", "hans_body-5", "hans_body-6", "hans_body-6"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._hansBody)), this._walkTween[4].set("y", [this._hansBody.y, this._hansBody.y, this._hansBody.y - 1, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 2, this._hansBody.y - 1], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._hansBackpack)), this._walkTween[5].set("frameName", ["hans_backpack-0", "hans_backpack-0", "hans_backpack-0", "hans_backpack-0", "hans_backpack-0", "hans_backpack-0", "hans_backpack-0", "hans_backpack-1", "hans_backpack-2", "hans_backpack-3", "hans_backpack-4", "hans_backpack-5", "hans_backpack-5", "hans_backpack-5"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._hansBackpack)), this._walkTween[6].set("y", [this._hansBackpack.y, this._hansBackpack.y, this._hansBackpack.y - 1, this._hansBackpack.y - 2, this._hansBackpack.y - 4, this._hansBackpack.y - 5, this._hansBackpack.y - 5, this._hansBackpack.y - 5, this._hansBackpack.y - 5, this._hansBackpack.y - 4, this._hansBackpack.y - 3, this._hansBackpack.y - 2, this._hansBackpack.y - 1, this._hansBackpack.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusHead)), this._walkTween[7].set("frameName", ["head-0", "head-0", "head-1", "head-2", "head-3", "head-4", "head-5", "head-5", "head-5", "head-6", "head-7", "head-8", "head-7", "head-7"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusHead)), this._walkTween[8].set("y", [this._corneliusHead.y, this._corneliusHead.y, this._corneliusHead.y - 1, this._corneliusHead.y - 2, this._corneliusHead.y - 4, this._corneliusHead.y - 5, this._corneliusHead.y - 5, this._corneliusHead.y - 5, this._corneliusHead.y - 5, this._corneliusHead.y - 4, this._corneliusHead.y - 3, this._corneliusHead.y - 2, this._corneliusHead.y - 1, this._corneliusHead.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusEyebrows)), this._walkTween[9].set("y", [this._corneliusEyebrows.y, this._corneliusEyebrows.y, this._corneliusEyebrows.y - 3, this._corneliusEyebrows.y - 7, this._corneliusEyebrows.y - 6, this._corneliusEyebrows.y - 5, this._corneliusEyebrows.y - 5, this._corneliusEyebrows.y - 5, this._corneliusEyebrows.y - 5, this._corneliusEyebrows.y - 4, this._corneliusEyebrows.y - 3, this._corneliusEyebrows.y - 2, this._corneliusEyebrows.y - 1, this._corneliusEyebrows.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusMustache)), this._walkTween[10].set("y", [this._corneliusMustache.y, this._corneliusMustache.y, this._corneliusMustache.y - 1, this._corneliusMustache.y - 2, this._corneliusMustache.y - 4, this._corneliusMustache.y - 5, this._corneliusMustache.y - 5, this._corneliusMustache.y - 6, this._corneliusMustache.y - 5, this._corneliusMustache.y - 4, this._corneliusMustache.y - 3, this._corneliusMustache.y - 2, this._corneliusMustache.y - 1, this._corneliusMustache.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusMouth)), this._walkTween[11].set("frameName", ["mouth-0", "mouth-0", "mouth-0", "mouth-0", "mouth-0", "mouth-1", "mouth-2", "mouth-3", "mouth-4", "mouth-5", "mouth-0", "mouth-0", "mouth-0", "mouth-0"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusMouth)), this._walkTween[12].set("y", [this._corneliusMouth.y, this._corneliusMouth.y, this._corneliusMouth.y - 1, this._corneliusMouth.y - 2, this._corneliusMouth.y - 4, this._corneliusMouth.y - 5, this._corneliusMouth.y - 5, this._corneliusMouth.y - 6, this._corneliusMouth.y - 5, this._corneliusMouth.y - 4, this._corneliusMouth.y - 3, this._corneliusMouth.y - 2, this._corneliusMouth.y - 1, this._corneliusMouth.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusEyes)), this._walkTween[13].set("frameName", ["eyes-0", "eyes-0", "eyes-0", "eyes-0", "eyes-0", "eyes-0", "eyes-1", "eyes-2", "eyes-0", "eyes-0", "eyes-0", "eyes-0", "eyes-0", "eyes-0"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusEyes)), this._walkTween[14].set("y", [this._corneliusEyes.y, this._corneliusEyes.y, this._corneliusEyes.y - 1, this._corneliusEyes.y - 2, this._corneliusEyes.y - 4, this._corneliusEyes.y - 5, this._corneliusEyes.y - 5, this._corneliusEyes.y - 5, this._corneliusEyes.y - 5, this._corneliusEyes.y - 4, this._corneliusEyes.y - 3, this._corneliusEyes.y - 3, this._corneliusEyes.y - 2, this._corneliusEyes.y - 1], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusRightArm)), this._walkTween[15].set("frameName", ["right_arm-0", "right_arm-1", "right_arm-2", "right_arm-2", "right_arm-2", "right_arm-2", "right_arm-2", "right_arm-2", "right_arm-2", "right_arm-2", "right_arm-2", "right_arm-3", "right_arm-4", "right_arm-5"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusRightArm)), this._walkTween[16].set("y", [this._corneliusRightArm.y, this._corneliusRightArm.y, this._corneliusRightArm.y - 1, this._corneliusRightArm.y - 2, this._corneliusRightArm.y - 3, this._corneliusRightArm.y - 3, this._corneliusRightArm.y - 3, this._corneliusRightArm.y - 3, this._corneliusRightArm.y - 3, this._corneliusRightArm.y - 3, this._corneliusRightArm.y - 3, this._corneliusRightArm.y - 2, this._corneliusRightArm.y - 2, this._corneliusRightArm.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusLeftArm)), this._walkTween[17].set("frameName", ["left_arm-0", "left_arm-0", "left_arm-0", "left_arm-0", "left_arm-0", "left_arm-0", "left_arm-0", "left_arm-0", "left_arm-0", "left_arm-0", "left_arm-0", "left_arm-1", "left_arm-2", "left_arm-3"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusLeftArm)), this._walkTween[18].set("y", [this._corneliusLeftArm.y, this._corneliusLeftArm.y, this._corneliusLeftArm.y - 1, this._corneliusLeftArm.y - 2, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 3, this._corneliusLeftArm.y - 1], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusLegs)), this._walkTween[19].set("frameName", ["legs-0", "legs-0", "legs-1", "legs-2", "legs-3", "legs-3", "legs-3", "legs-3", "legs-3", "legs-3", "legs-3", "legs-3", "legs-1", "legs-0"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusLegs)), this._walkTween[20].set("y", [this._corneliusLegs.y, this._corneliusLegs.y, this._corneliusLegs.y - 1, this._corneliusLegs.y - 2, this._corneliusLegs.y - 2, this._corneliusLegs.y - 2, this._corneliusLegs.y - 2, this._corneliusLegs.y - 2, this._corneliusLegs.y - 2, this._corneliusLegs.y - 2, this._corneliusLegs.y - 2, this._corneliusLegs.y - 2, this._corneliusLegs.y - 1, this._corneliusLegs.y], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusLegs)), this._walkTween[21].set("x", [this._corneliusLegs.x, this._corneliusLegs.x, this._corneliusLegs.x + 1, this._corneliusLegs.x + 2, this._corneliusLegs.x + 2, this._corneliusLegs.x + 2, this._corneliusLegs.x + 2, this._corneliusLegs.x + 2, this._corneliusLegs.x + 2, this._corneliusLegs.x + 2, this._corneliusLegs.x + 2, this._corneliusLegs.x + 2, this._corneliusLegs.x + 1, this._corneliusLegs.x], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusBody)), this._walkTween[22].set("frameName", ["body-0", "body-1", "body-2", "body-2", "body-3", "body-4", "body-5", "body-6", "body-7", "body-8", "body-9", "body-10", "body-11", "body-12"], 100, 9999), this._walkTween.push(new Prodigy.TweenController(this.game, this._corneliusBody)), this._walkTween[23].set("y", [this._corneliusBody.y, this._corneliusBody.y, this._corneliusBody.y - 1, this._corneliusBody.y - 2, this._corneliusBody.y - 3, this._corneliusBody.y - 3, this._corneliusBody.y - 3, this._corneliusBody.y - 3, this._corneliusBody.y - 3, this._corneliusBody.y - 3, this._corneliusBody.y - 3, this._corneliusBody.y - 2, this._corneliusBody.y - 1, this._corneliusBody.y], 100, 9999), this.stand(), this.showName(!0, "Howard Cornelius"), this.name.y -= 95
+	},
+	update: function() {
+		Prodigy.Container.CreatureContainer.prototype.update.call(this);
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].update()
+	},
+	walk: function() {
+		this.stand()
+	},
+	stand: function() {
+		this._tweens = this._walkTween;
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].start()
+	}
+}), Prodigy.Container.ToyMerchant = function(e, t, i, a, s, r) {
+	Prodigy.Container.CreatureContainer.call(this, e, t, {
+		name: "Toy Merchant",
+		npc: !0
+	}, null, i, a), this._tweens = [], this.type = s, this.zone = r, this._setup()
+}, Prodigy.extends(Prodigy.Container.ToyMerchant, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.ToyMerchant,
+	_setup: function() {
+		var e = "npc-sprite-toy",
+			t = "machav2-";
+		this.sprite = this.game.prodigy.create.element(this.sprites, 0, 0), this._shadow = this.sprite.add(this.game.prodigy.create.sprite(19, 19, e, t + "shadow")), this._shadow.anchor.setTo(.5, .5), this._body = this.sprite.add(this.game.prodigy.create.sprite(-4, -43, e, t + "body1")), this._head = this.sprite.add(this.game.prodigy.create.sprite(-17, -107, e, t + "head1")), Util.isDefined(this.type) && "default" !== this.type || (this._cart = this.sprite.add(this.game.prodigy.create.sprite(50, -150, e, "toy-merchant-cart")));
+		for (var i = 0; i < this.sprite.children.length; i++) this.sprite.children[i].inputEnabled = !0, Util.isDefined(this.type) && Util.isDefined(this.zone) && "default" !== this.type || this.sprite.children[i].events.onInputDown.add(this.clicked.bind(this));
+		this.sprite.x -= Math.floor(this.sprite.width / 2), this._standTween = [], this._standTween.push(new Prodigy.TweenController(this.game, this._head)), this._standTween[0].set("y", [this._head.y, this._head.y + 1, this._head.y + 2, this._head.y + 3, this._head.y + 4, this._head.y + 3, this._head.y + 2, this._head.y + 1], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._head)), this._standTween[1].set("frameName", [t + "head1", t + "head2", t + "head3", t + "head4", t + "head1", t + "head6", t + "head7", t + "head8"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[2].set("y", [this._body.y, this._body.y + 1, this._body.y + 2, this._body.y + 3, this._body.y + 4, this._body.y + 3, this._body.y + 2, this._body.y + 1], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._body)), this._standTween[3].set("frameName", [t + "body1", t + "body2", t + "body1", t + "body2", t + "body1", t + "body2", t + "body1", t + "body2"], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._shadow)), this._standTween[4].set("scale", [{
+			x: 1,
+			y: 1
+		}, {
+			x: 1.1,
+			y: 1.1
+		}, {
+			x: 1.2,
+			y: 1.2
+		}, {
+			x: 1.3,
+			y: 1.3
+		}, {
+			x: 1.3,
+			y: 1.3
+		}, {
+			x: 1.2,
+			y: 1.2
+		}, {
+			x: 1.1,
+			y: 1.1
+		}, {
+			x: 1,
+			y: 1
+		}], 150, 9999), this._standTween.push(new Prodigy.TweenController(this.game, this._shadow)), this._standTween[5].set("alpha", [.2, .3, .4, .5, .5, .4, .3, .2], 150, 9999), this.stand()
+	},
+	update: function() {
+		Prodigy.Container.CreatureContainer.prototype.update.call(this);
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].update()
+	},
+	walk: function() {
+		this.stand()
+	},
+	stand: function() {
+		this._tweens = this._standTween;
+		for (var e = 0; e < this._tweens.length; e++) this._tweens[e].start()
+	},
+	clicked: function() {
+		var e = this.game.prodigy.event.create();
+		Util.isDefined(this.type) && Util.isDefined(this.zone) && "default" !== this.type ? "Arctursus" === this.type ? Util.isDefined(this.zone.getState("a1Visited")) && this.zone.getState("a1Visited") !== !1 ? e.text(8, "toy") : (e.text(3, "toy"), e.function(this.zone.setState.bind(this.zone, "a1Visited", !0))) : "Florafox" === this.type ? Util.isDefined(this.zone.getState("a2Visited")) && this.zone.getState("a2Visited") !== !1 ? e.text(8, "toy") : (e.text(4, "toy"), e.function(this.zone.setState.bind(this.zone, "a2Visited", !0))) : "BigHex" === this.type ? Util.isDefined(this.zone.getState("b1Visited")) && this.zone.getState("b1Visited") !== !1 ? e.text(8, "toy") : (e.text(5, "toy"), e.function(this.zone.setState.bind(this.zone, "b1Visited", !0))) : "Magmischief" === this.type ? Util.isDefined(this.zone.getState("c1Visited")) && this.zone.getState("c1Visited") !== !1 ? e.text(8, "toy") : (e.text(6, "toy"), e.function(this.zone.setState.bind(this.zone, "c1Visited", !0))) : "Diveodile" === this.type ? Util.isDefined(this.zone.getState("c2Visited")) && this.zone.getState("c2Visited") !== !1 ? e.text(8, "toy") : (e.text(7, "toy"), e.function(this.zone.setState.bind(this.zone, "c2Visited", !0))) : "Arena" === this.type && e.text(8, "toy") : (e.text(0, "toy"), e.text(1, "toy"), e.function(this.game.prodigy.open.toyStore.bind(this.game.prodigy.open))), e.start()
+	}
+}), Prodigy.Container.SirVey = function(e, t, i, a) {
+	Prodigy.Container.CreatureContainer.call(this, e, t.content, {
+		name: "Sir Vey",
+		npc: !0
+	}, null, i, a), this.screen = t, this.setup()
+}, Prodigy.extends(Prodigy.Container.SirVey, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.SirVey,
+	setup: function() {
+		this.game.broadcaster.addAppListener(Prodigy.Events.Survey.ON_GET_DATA_COMPLETE, this.onGetDataComplete.bind(this), this, this.game), this.sprite = this.game.prodigy.create.element(this.sprites, 0, 0), this.sirveySpine = this.game.add.spine(0, 0, "npc-sir-vey"), this.sirveySpine.setAnimationByName(0, "idle", !0), this.sprite.add(this.sirveySpine), this.setupCollisionBlock(), this.showName(!0, "Sir Vey"), this.name.y = -115, this.game.prodigy.surveyController.requestSurveyData()
+	},
+	attention: function() {
+		Util.isDefined(this.exclamation) && (this.sirveySpine.setAnimationByName(0, "jump", !1), this.sirveySpine.addAnimationByName(0, "idle", !0), this.game.time.events.add(5e3 + 3e3 * Math.random(), this.attention.bind(this), this))
+	},
+	onGetDataComplete: function(e) {
+		if (this.surveyData = e, Util.isDefined(this.surveyData) && Util.isDefined(this.surveyData.id)) {
+			var t = this.sprite.height + 60;
+			this.exclamation = this.add(this.game.prodigy.create.sprite(-20, -t, "icons", "exclamation")), this.game.add.tween(this.exclamation).to({
+				y: -(t + 10)
+			}, 400, Phaser.Easing.Linear.In, !0, 0, Number.MAX_VALUE, !0), this.game.time.events.add(5e3, this.attention.bind(this), this)
+		} else Util.isDefined(this.exclamation) && (this.exclamation.destroy(), this.exclamation = null)
+	},
+	setupCollisionBlock: function() {
+		this.collisionBlock = this.sprite.add(this.game.prodigy.create.sprite(-(.5 * this.sprite.width), -this.sprite.height, "core", "empty")), this.collisionBlock.width = this.sprite.width, this.collisionBlock.height = this.sprite.height, this.collisionBlock.inputEnabled = !0, this.collisionBlock.events.onInputDown.add(this.onClicked.bind(this))
+	},
+	onClicked: function() {
+		var e = function(e) {
+			Util.isDefined(e) && this.screen.user.setPath(e, this.encounter.bind(this))
+		};
+		this.screen.path.findPath(this.screen.user.x, this.screen.user.y, this.x - 20, this.y + 20, e.bind(this))
+	},
+	encounter: function() {
+		var e = this.game.prodigy.dialogue.create();
+		Util.isDefined(this.surveyData) && Util.isDefined(this.surveyData.id) ? (e.setText(1), e.setText({
+			callback: this.showSurveyPanel.bind(this)
+		})) : e.setText(0), e.start("sir-vey")
+	},
+	showSurveyPanel: function() {
+		this.game.prodigy.open.survey(this.surveyData)
+	},
+	update: function() {
+		Prodigy.Container.CreatureContainer.prototype.update.call(this)
+	},
+	walk: function() {
+		this.stand()
+	},
+	stand: function() {
+		Util.log("[SirVey] Stand called!")
+	}
+}), Prodigy.Container.MozzaElla = function(e, t, i, a) {
+	Prodigy.Container.CreatureContainer.call(this, e, t, {
+		name: "Mozza Ella",
+		npc: !0
+	}, null, i, a), this.currentTweens = [], this.idleTweens = [], this.spriteLoadCount = 0, this.setup()
+}, Prodigy.extends(Prodigy.Container.MozzaElla, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.MozzaElla,
+	setup: function() {
+		var e = "npc-sprite-mozza-ella",
+			t = this.sprites.add(this.game.prodigy.create.sprite(33, 64, e, "tail-0", null, this.onSpriteLoaded.bind(this), 28, 18)),
+			i = this.sprites.add(this.game.prodigy.create.sprite(0, 0, e, "head-0", null, this.onSpriteLoaded.bind(this), 44, 54)),
+			a = this.sprites.add(this.game.prodigy.create.sprite(4, 43, e, "arm-right-0", null, this.onSpriteLoaded.bind(this), 8, 26)),
+			s = this.sprites.add(this.game.prodigy.create.sprite(4, 64, e, "legs-0", null, this.onSpriteLoaded.bind(this), 34, 28)),
+			r = this.sprites.add(this.game.prodigy.create.sprite(8, 38, e, "torso-0", null, this.onSpriteLoaded.bind(this), 34, 28));
+		this.idleTweens.push(new Prodigy.TweenController(this.game, r)), this.idleTweens[this.idleTweens.length - 1].set("y", [r.y, r.y - 1, r.y - 1, r.y], 200, 9999), this.idleTweens.push(new Prodigy.TweenController(this.game, s)), this.idleTweens[this.idleTweens.length - 1].set("frameName", ["legs-0", "legs-1", "legs-1", "legs-0"], 200, 9999), this.idleTweens.push(new Prodigy.TweenController(this.game, a)), this.idleTweens[this.idleTweens.length - 1].set("y", [a.y, a.y - 1, a.y - 1, a.y], 200, 9999), this.idleTweens.push(new Prodigy.TweenController(this.game, a)), this.idleTweens[this.idleTweens.length - 1].set("frameName", ["arm-right-0", "arm-right-0", "arm-right-0", "arm-right-1"], 200, 9999), this.idleTweens.push(new Prodigy.TweenController(this.game, i)), this.idleTweens[this.idleTweens.length - 1].set("y", [i.y, i.y - 1, i.y - 1, i.y], 200, 9999), this.idleTweens.push(new Prodigy.TweenController(this.game, i)), this.idleTweens[this.idleTweens.length - 1].set("frameName", ["head-0", "head-1", "head-0", "head-2"], 200, 9999), this.idleTweens.push(new Prodigy.TweenController(this.game, t)), this.idleTweens[this.idleTweens.length - 1].set("y", [t.y, t.y, t.y - 1, t.y - 1], 200, 9999), this.idleTweens.push(new Prodigy.TweenController(this.game, t)), this.idleTweens[this.idleTweens.length - 1].set("frameName", ["tail-0", "tail-1", "tail-0", "tail-2"], 200, 9999), this.visible = !1, this.tryToStartAnimations()
+	},
+	onSpriteLoaded: function() {
+		this.spriteLoadCount++, this.tryToStartAnimations()
+	},
+	tryToStartAnimations: function() {
+		this.spriteLoadCount >= this.sprites.length && (this.visible = !0, this.stand())
+	},
+	update: function() {
+		Prodigy.Container.CreatureContainer.prototype.update.call(this);
+		for (var e = 0; e < this.currentTweens.length; e++) this.currentTweens[e].update()
+	},
+	walk: function() {
+		this.stand()
+	},
+	stand: function() {
+		this.currentTweens = this.idleTweens;
+		for (var e = 0; e < this.currentTweens.length; e++) this.currentTweens[e].start()
+	}
+}), Prodigy.Container.ScientistSlimerella = function(e, t, i, a, s, r) {
+	Prodigy.Container.CreatureContainer.call(this, e, t, {
+		name: "Scientist Slimerella",
+		npc: !0
+	}, null, i, a), this.tweens = [], this.content = t, this.firstTime = s, this.zone = r, this.coords = {
+		x: i,
+		y: a
+	}, this.store = {
+		name: "Potion Shop",
+		items: [{
+			ID: 96,
+			type: "item"
+		}, {
+			ID: 98,
+			type: "item"
+		}, {
+			ID: 100,
+			type: "item"
+		}, {
+			ID: 102,
+			type: "item"
+		}, {
+			ID: 104,
+			type: "item"
+		}, {
+			ID: 106,
+			type: "item"
+		}, {
+			ID: 108,
+			type: "item"
+		}, {
+			ID: 97,
+			type: "item"
+		}, {
+			ID: 99,
+			type: "item"
+		}, {
+			ID: 101,
+			type: "item"
+		}, {
+			ID: 103,
+			type: "item"
+		}, {
+			ID: 105,
+			type: "item"
+		}, {
+			ID: 107,
+			type: "item"
+		}, {
+			ID: 110,
+			type: "item"
+		}, {
+			ID: 109,
+			type: "item"
+		}, {
+			ID: 111,
+			type: "item"
+		}]
+	}, this.setup()
+}, Prodigy.extends(Prodigy.Container.ScientistSlimerella, Prodigy.Container.CreatureContainer, {
+	constructor: Prodigy.Container.ScientistSlimerella,
+	setup: function() {
+		var e = "npc-sprite-potion",
+			t = "body_";
+		this.body = this.content.add(this.game.prodigy.create.sprite(this.coords.x, this.coords.y, e, t + "0")), this.body.anchor.setTo(.5, 1), this.body.inputEnabled = !0, this.body.events.onInputDown.add(this.clicked.bind(this)), this.standTween = [], this.standTween.push(new Prodigy.TweenController(this.game, this.body)), this.standTween[0].set("frameName", [t + "0", t + "0", t + "0", t + "0", t + "1", t + "2", t + "2", t + "2", t + "1", t + "0", t + "0", t + "0", t + "0", t + "0"], 150, 9999), this.stand()
+	},
+	update: function() {
+		Prodigy.Container.CreatureContainer.prototype.update.call(this);
+		for (var e = 0; e < this.tweens.length; e++) this.tweens[e].update()
+	},
+	walk: function() {
+		this.stand()
+	},
+	stand: function() {
+		this.tweens = this.standTween;
+		for (var e = 0; e < this.tweens.length; e++) this.tweens[e].start()
+	},
+	clicked: function() {
+		var e = this.game.prodigy.event.create();
+		this.firstTime ? (this.game.prodigy.network.sendAnalytics("potion-store-activity", "access-store", "Events"), e.text(0, "potion"), e.text(1, "potion"), e.text(2, "potion"), e.text(3, "potion"), e.function(this.zone.setState.bind(this.zone, "firstPotion", !1)), e.set(this, "firstTime", !1), e.reward([{
+			type: "item",
+			ID: 110,
+			N: 1
+		}]), e.text(4, "potion")) : (e.text(6, "potion"), e.text(7, "potion"));
+		var t = {
+			shopkeeperTag: "npc-face-potion",
+			shopkeeperFrame: "face_0",
+			scaleX: 1,
+			scaleY: 1,
+			Y: 40
+		};
+		e.function(this.game.prodigy.open.store.bind(this.game.prodigy.open, this.store, null, t)), e.start()
 	}
 }), Prodigy.Container.MilestoneContainer = function (e, t, i, a, s, r) {
 	Prodigy.Control.Element.call(this, e, t, i, a), this.player = this.game.prodigy.player, this.refresh(s, r)
@@ -48963,7 +57535,7 @@ var Forest = function () {
 		WalkableScreen.call(this, t, e.DATA), this.assets = ["tileset-core", "npc-sprite-flora", "npc-sprite-noot", "npc-face-noot", "npc-sprite-merchant"], this.area = [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 4, 4, 4, 4, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 4, 4, 4, 4, 4, 4, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 4, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3]], this.playerX = 646, this.playerY = 380
 	}
 	return e.prototype = Object.create(WalkableScreen.prototype), e.prototype.create = function () {
-		WalkableScreen.prototype.create.call(this, [], "Forest")
+		WalkableScreen.prototype.create.call(this, [], "forest-0")
 	}, e.prototype.screenSetup = function () {
 		WalkableScreen.prototype.screenSetup.call(this), new Prodigy.Container.QuestNPC(this.game, this.content, 345, 530, e.DATA, {
 			name: "Flora",
@@ -55940,7 +64512,7 @@ Dorm.ZONE_ID = 8, Dorm.BG_STORE = [{
 	},
 	apply: function () {}
 }, Prodigy.October = function () {
-	Prodigy.Skin.call(this, "event-october", ["volcano-0", "mountain-0", "cloud-0", "town-0", "dino-0", "pirate-0", "tech-0", "forest-C8"])
+	Prodigy.Skin.call(this, "event-october", ["volcano-0", "mountain-0", "cloud-0", "town-0", "dino-0", "pirate-0", "forest-0","tech-0", "forest-C8"])
 }, Prodigy.extends(Prodigy.October, Prodigy.Skin, {
 	constructor: Prodigy.October,
 	getStoreData: function () {
@@ -56185,7 +64757,7 @@ Dorm.ZONE_ID = 8, Dorm.BG_STORE = [{
 		return 10 > t && (t = "0" + t), 10 > i && (i = "0" + i), i + "/" + t + "/" + a
 	}
 }), Prodigy.Hex = function () {
-	Prodigy.Skin.call(this, "", ["volcano-0", "mountain-0", "cloud-0", "town-0", "dino-0", "pirate-0", "tech-0", "dino-1", "town-2", "cloud-1", "tower-0"]), this.chance = 0
+	Prodigy.Skin.call(this, "", ["volcano-0", "mountain-0", "cloud-0", "town-0", "dino-0", "pirate-0", "forest-0", "tech-0", "dino-1", "town-2", "cloud-1", "tower-0"]), this.chance = 0
 }, Prodigy.extends(Prodigy.Hex, Prodigy.Skin, {
 	constructor: Prodigy.Hex,
 	active: function () {
@@ -58709,6 +67281,39 @@ Prodigy.Controller.BattleController = function (e) {
 	},
 	levelUp: function (e, t) {
 		this._menus.push(new Prodigy.Menu.LevelUp(this.game, this.menuLayer, e, t))
+	},
+	buyToy: function(e, t, i, a) {
+		this.menus.push(new Prodigy.Menu.BuyToy(this.game, this.menuLayer, e, t, i, a))
+	},
+	slotMachine: function(e, t, i) {
+		this.menus.push(new Prodigy.Menu.SlotMachine(this.game, this.menuLayer, 414, 168, e, t, i))
+	},
+	battleSummary: function(e, t) {
+		t.type = Prodigy.Menu.BattleBase.SUMMARY, this.menus.push(new Prodigy.Menu.BattleBase(this.game, this.menuLayer, e, t))
+	},
+	battleLevel: function(e, t) {
+		this.menus.push(new Prodigy.Menu.BattleBase(this.game, this.menuLayer, e, t))
+	},
+	epicRewardsMenu: function(e, t) {
+		this.menus.push(new Prodigy.Menu.EpicRewardsMenu(this.game, this.menuLayer, e, t))
+	},
+	battlePotionSelect: function(e) {
+		this.menus.push(new Prodigy.Menu.BattlePotionSelect(this.game, this.menuLayer, this.game.prodigy.player, e))
+	},
+	confirmPotionUse: function(e, t) {
+		this.menus.push(new Prodigy.Menu.ConfirmPotionUse(this.game, this.menuLayer, e, t))
+	},
+	potionPvpPopup: function(e) {
+		this.menus.push(new Prodigy.Menu.PotionPVPPopup(this.game, this.menuLayer, e))
+	},
+	epicErrorMessage: function(e, t, i) {
+		this.menus.push(new Prodigy.Menu.EpicErrorMessage(this.game, this.menuLayer, e, t, i))
+	},
+	questDescription: function(e, t) {
+		this.menus.push(new Prodigy.Menu.QuestDescription(this.game, this.menuLayer, e, t))
+	},
+	questBanner: function(e) {
+		this.menus.push(new Prodigy.Menu.QuestBanner(this.game, this.menuLayer, e))
 	}
 }, Prodigy.MenuFactory.prototype.constructor = Prodigy.MenuFactory, Prodigy.DialogueFactory = function (e) {
 	this.game = e
@@ -59120,7 +67725,7 @@ var ExternalFactory = function () {
 Prodigy.SkinFactory = function (e) {
 	this.game = e
 }, Prodigy.SkinFactory.prototype = {
-	constructor: Prodigy.SkinFactory, /* pock: Winterfest is broken! 😭 */
+	constructor: Prodigy.SkinFactory, 
 	active: [new Prodigy.Winterfest, new Prodigy.Snow, new Prodigy.Hex],
 	activeStore: function () {
 		for (var e = 0; e < this.active.length; e++) {
@@ -59367,7 +67972,7 @@ var Pathfinder = function () {
 	}, e
 }();
 Prodigy.GameObj = function (e) {
-	this.version = "version 1.30.0", this.version_definitive = "Definitive Edition version 1.0.4b", this.player = new Player, this.assets = new Prodigy.Assets, this.load = new Prodigy.Loader(e), this.graphics = new Prodigy.Controller.GraphicsController(e), this.audio = new Prodigy.Controller.AudioController(e), this.mail = new Prodigy.MailController(e), this.battle = new Prodigy.Controller.BattleController(e), this.pvp = new Prodigy.Controller.PVPController(e), this.achievements = new Prodigy.Controller.AchievementController(e), this.open = new Prodigy.MenuFactory(e), this.effects = new Prodigy.EffectFactory(e), this.event = new Prodigy.EventFactory(e), this.dialogue = new Prodigy.DialogueFactory(e), this.education = new ExternalFactory(e), this.skin = new Prodigy.SkinFactory(e), this.create = new Prodigy.Factory.AdvGameObjectFactory(e), this.animation = new Prodigy.GenAnimation(e), this.chat = new Prodigy.ChatManager(e), this.network = new NetworkManager(e), this.bounty = new Prodigy.BountyManager(e), this.affixes = new Prodigy.AffixManager(e), this.attacks = new Prodigy.Attacks(e), this.messageListener = new Prodigy.Listener.MessageListener(e), this.world = new Prodigy.World(e), this.canvas = null, this.bmd = new Phaser.BitmapData(e, null, 1280, 720), this.math = Prodigy.Math, this.dialogues = new Prodigy.Dialogues, this.hints = new Prodigy.Hints, this.debug = new Prodigy.Debug(e), console.log("%c %c %c Prodigy " + this.version + " | Definitive Edition version 1.0.4b %c %c ", "background: #555", "background: #333", "background: #111; color: #eeeeee", "background: #333", "background: #555")
+	this.version = "version 1.30.0", this.version_definitive = "Definitive Edition version 1.1.0", this.player = new Player, this.assets = new Prodigy.Assets, this.load = new Prodigy.Loader(e), this.graphics = new Prodigy.Controller.GraphicsController(e), this.audio = new Prodigy.Controller.AudioController(e), this.mail = new Prodigy.MailController(e), this.battle = new Prodigy.Controller.BattleController(e), this.pvp = new Prodigy.Controller.PVPController(e), this.achievements = new Prodigy.Controller.AchievementController(e), this.open = new Prodigy.MenuFactory(e), this.effects = new Prodigy.EffectFactory(e), this.event = new Prodigy.EventFactory(e), this.dialogue = new Prodigy.DialogueFactory(e), this.education = new ExternalFactory(e), this.skin = new Prodigy.SkinFactory(e), this.create = new Prodigy.Factory.AdvGameObjectFactory(e), this.animation = new Prodigy.GenAnimation(e), this.chat = new Prodigy.ChatManager(e), this.network = new NetworkManager(e), this.bounty = new Prodigy.BountyManager(e), this.affixes = new Prodigy.AffixManager(e), this.attacks = new Prodigy.Attacks(e), this.messageListener = new Prodigy.Listener.MessageListener(e), this.world = new Prodigy.World(e), this.canvas = null, this.bmd = new Phaser.BitmapData(e, null, 1280, 720), this.math = Prodigy.Math, this.dialogues = new Prodigy.Dialogues, this.hints = new Prodigy.Hints, this.debug = new Prodigy.Debug(e), console.log("%c %c %c Prodigy " + this.version + " | Definitive Edition version 1.1.0 %c %c ", "background: #555", "background: #333", "background: #111; color: #eeeeee", "background: #333", "background: #555")
 }, Prodigy.GameObj.prototype = {
 	constructor: Prodigy.GameObj,
 	init: function (e) {
@@ -59575,6 +68180,9 @@ Prodigy.GameObj = function (e) {
 				level: 1
 			}
 		}])
+	},
+	getEpic: function(e, t) {
+		t = Util.isDefined(t) ? t : 125, t > 129 || 125 > t || (getPet(t, 20), player().backpack.add("follow", t))
 	},
 	getBounty: function (e) {
 		e.prodigy.open.gotItem([{
