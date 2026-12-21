@@ -7,3 +7,4 @@ You can now see other players!
 
 # NOTE ON PDE2016 and PDE2016tso
 Only people 13 years or older can access online mode.
+Multiplayer is wip in pde2016.
