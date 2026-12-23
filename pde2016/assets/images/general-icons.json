@@ -14521,28 +14521,28 @@
             }
         },
         "pets/77": {
-            "frame": {
-                "x": 662,
-                "y": 797,
-                "w": 77,
-                "h": 78
-            },
-            "rotated": false,
-            "trimmed": true,
-            "spriteSourceSize": {
-                "x": 3,
-                "y": 0,
-                "w": 77,
-                "h": 78
-            },
-            "sourceSize": {
-                "w": 80,
-                "h": 80
-            },
-            "pivot": {
-                "x": 0.5,
-                "y": 0.5
-            }
+      "frame": {
+        "x": 1844,
+        "y": 2413,
+        "w": 80,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 80
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
         },
         "pets/78": {
             "frame": {
