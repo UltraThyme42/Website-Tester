@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News & Updates | Old Prodigy / Prodidows Insider Program</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts (Fredoka for playful game-like headers, Inter for clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Load Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Fredoka', 'BrianneTod', 'Pipe Dream', 'cursive', 'sans-serif'],
+          },
+          colors: {
+            prodigy: {
+              blue: '#0066cc',
+              darkBlue: '#004080',
+              gold: '#ffaa00',
+              goldHover: '#e69500',
+              sky: '#e6f2ff',
+              slate: '#0f172a'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-prodigy-gold selection:text-slate-900 flex flex-col min-h-screen">
+
+  <!-- Top Navigation Bar (Consistent with index.html and 404.html) -->
+  <header class="sticky top-0 z-40 bg-gradient-to-r from-prodigy-darkBlue via-prodigy-blue to-blue-600 text-white shadow-lg border-b border-blue-400/30 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo & Title -->
+        <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-amber-400 text-slate-900 flex items-center justify-center shadow-md group-hover:scale-105 group-hover:rotate-3 transition-transform">
+            <i data-lucide="sparkles" class="w-6 h-6 stroke-[2.5]"></i>
+          </div>
+          <div>
+            <span class="font-display text-lg sm:text-xl font-bold tracking-wide block leading-tight">
+              Old Prodigy
+            </span>
+            <span class="text-xs text-blue-200 font-medium tracking-wider uppercase block">
+              Prodidows Insider Hub
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-2">
+          <a href="index.html" class="px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition flex items-center gap-1.5">
+            <i data-lucide="home" class="w-4 h-4"></i>
+            <span>Home</span>
+          </a>
+          <a href="news.html" class="px-3.5 py-2 rounded-xl bg-white/15 text-white font-medium text-sm transition flex items-center gap-1.5 hover:bg-white/25">
+            <i data-lucide="newspaper" class="w-4 h-4"></i>
+            <span>News</span>
+          </a>
+          <a href="mods.html" class="px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition flex items-center gap-1.5">
+            <i data-lucide="wrench" class="w-4 h-4"></i>
+            <span>Mods</span>
+          </a>
+          <a href="prodidows.html" class="px-3.5 py-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/15 font-medium text-sm transition flex items-center gap-1.5">
+            <i data-lucide="monitor" class="w-4 h-4"></i>
+            <span>Prodidows</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white transition focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-prodigy-darkBlue border-t border-blue-400/20 px-4 pt-3 pb-5 space-y-2 shadow-inner">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl text-blue-100 hover:bg-white/10 font-medium">Home</a>
+      <a href="news.html" class="block px-4 py-2.5 rounded-xl bg-white/15 text-white font-semibold">News & Updates</a>
+      <a href="mods.html" class="block px-4 py-2.5 rounded-xl text-blue-100 hover:bg-white/10 font-medium">Mods Directory</a>
+      <a href="prodidows.html" class="block px-4 py-2.5 rounded-xl text-blue-100 hover:bg-white/10 font-medium">Prodidows OS</a>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-prodigy-blue via-blue-700 to-slate-900 text-white pt-10 pb-16 sm:pt-14 sm:pb-20 px-4">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-blue-400/20 blur-3xl rounded-full pointer-events-none"></div>
+    <div class="relative max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-amber-300 text-xs sm:text-sm font-semibold mb-4 backdrop-blur-sm">
+        <i data-lucide="megaphone" class="w-4 h-4"></i>
+        <span>Insider Announcements</span>
+      </div>
+      <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-3 drop-shadow-sm">
+        Insider <span class="text-amber-400">News &amp; Updates</span>
+      </h1>
+      <p class="text-blue-100 text-sm sm:text-lg max-w-xl mx-auto leading-relaxed">
+        Follow the latest development logs, new build releases, and mod updates for Old Prodigy and Prodidows.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main News Feed -->
+  <main class="flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10 pb-16 space-y-6">
+
+    <!-- Blog Posts Container (Easily add more posts to the JS array below) -->
+    <div id="newsFeed" class="space-y-6">
+      <!-- Populated dynamically via JS -->
+    </div>
+
+    <!-- Back to Hub CTA -->
+    <div class="text-center pt-4">
+      <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 font-semibold text-sm shadow-sm transition">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        <span>Back to Insider Hub</span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-8 px-4 border-t border-slate-800 mt-auto">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-bold text-white">Old Prodigy / Prodidows Insider Program</span>
+        <span class="hidden sm:inline text-slate-600">•</span>
+        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-0.5 rounded-full">News &amp; Updates</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-amber-400 transition">Home</a>
+        <a href="mods.html" class="hover:text-amber-400 transition">Mods</a>
+        <a href="prodidows.html" class="hover:text-amber-400 transition">Prodidows</a>
+        <a href="contact.html" class="hover:text-amber-400 transition">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Blog posts data — add new updates to the top of this array
+    const blogPosts = [
+      {
+        id: 1,
+        title: "Test",
+        date: "December 22, 2026",
+        category: "Announcement",
+        content: "Test"
+      }
+    ];
+
+    // Render blog posts
+    function renderNewsFeed() {
+      const container = document.getElementById('newsFeed');
+      container.innerHTML = blogPosts.map(post => `
+        <article class="bg-white rounded-3xl shadow-md border border-slate-200/80 p-6 sm:p-8 hover:shadow-lg transition-shadow">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-prodigy-blue text-xs font-bold uppercase tracking-wider">
+              <i data-lucide="tag" class="w-3.5 h-3.5"></i>
+              <span>${post.category}</span>
+            </span>
+            <time class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-400">
+              <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+              <span>${post.date}</span>
+            </time>
+          </div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 mb-3">
+            ${post.title}
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            ${post.content}
+          </p>
+        </article>
+      `).join('');
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    // Mobile Menu Toggle
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderNewsFeed();
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
