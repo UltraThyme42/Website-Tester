@@ -549,36 +549,108 @@ FirebaseCore.resetCloudDedupe = function () {
 })();
 
 (function () {
+	if (typeof Prodigy === "undefined" || !Prodigy.Menu || !Prodigy.Menu.Card) return;
+	var cardProto = Prodigy.Menu.Card.prototype;
+	if (typeof cardProto.setupStranger !== "function" || cardProto.__setupStrangerPatched) return;
+
+	var origSetupStranger = cardProto.setupStranger;
+	cardProto.setupStranger = function (e, t, i) {
+		var entry = e || this.data || this.player || {};
+		if (typeof entry !== "object") entry = {};
+		if (!entry.data || typeof entry.data !== "object") entry.data = {};
+		if (!entry.appearance || typeof entry.appearance !== "object") entry.appearance = entry.data.appearance || {};
+		if (!entry.equipment || typeof entry.equipment !== "object") entry.equipment = entry.data.equipment || {};
+		if (!entry.userID && entry.uid) entry.userID = entry.uid;
+		if (!entry.userID && entry.id) entry.userID = entry.id;
+		try {
+			return origSetupStranger.call(this, entry, t, i);
+		} catch (err) {
+			if (err && err.name === "ReferenceError") {
+				console.log("setupStranger fallback triggered for entry:", entry, err);
+				return;
+			}
+			throw err;
+		}
+	};
+	cardProto.__setupStrangerPatched = !0;
+})();
+
+(function () {
 	if (typeof Prodigy === "undefined" || !Prodigy.Container) return;
 
-	var guardListArg = function (fn) {
+	var extractList = function (payload) {
+		if (Array.isArray(payload)) return payload;
+		if (!payload || typeof payload !== "object") return null;
+		if (Array.isArray(payload.player_list)) return payload.player_list;
+		if (Array.isArray(payload.leaderboard)) return payload.leaderboard;
+		if (Array.isArray(payload.wizards)) return payload.wizards;
+		return null;
+	};
+
+	var normalizeEntry = function (item, idx) {
+		var entry = item && typeof item === "object" ? item : {};
+		if (!entry.data || typeof entry.data !== "object") entry.data = {};
+		if (!entry.appearance || typeof entry.appearance !== "object") entry.appearance = entry.data.appearance || {};
+		if (!entry.equipment || typeof entry.equipment !== "object") entry.equipment = entry.data.equipment || {};
+		if (!entry.userID && entry.uid) entry.userID = entry.uid;
+		if (!entry.username) {
+			entry.username = (entry.appearance && entry.appearance.name) || entry.name || "???";
+		}
+		if (typeof entry.place !== "number") entry.place = idx + 1;
+		return entry;
+	};
+
+	var wrapLeaderboardComplete = function (fn) {
 		if (typeof fn !== "function") return fn;
-		return function (data) {
-			if (!data) {
-				data = [];
-			} else if (Array.isArray(data)) {
-				// ok
-			} else if (typeof data === "object") {
-				if (!Array.isArray(data.wizards)) data.wizards = [];
-				if (!Array.isArray(data.leaderboard)) data.leaderboard = [];
+		return function (arg1, arg2, arg3) {
+			var ok, payload;
+
+			if (typeof arg2 === "string" || (arg3 && typeof arg3.status === "number")) {
+				payload = arg1;
+				ok = arg2 !== "error" && !!payload;
+			} else {
+				ok = !!arg1;
+				payload = arg2;
 			}
-			return fn.call(this, data);
+
+			var list = extractList(payload);
+			if (!ok || !Array.isArray(list)) {
+				return fn.call(this, !1, null);
+			}
+
+			var normalizedList = [];
+			for (var i = 0; i < list.length; i++) {
+				normalizedList.push(normalizeEntry(list[i], i));
+			}
+
+			if (!normalizedList.length) {
+				if (this.list && this.list.error) {
+					this.list.error.visible = !0;
+					this.list.error.setText("No players on the leaderboard yet.");
+				}
+				if (this.list && this.list.chars) this.list.chars.visible = !1;
+				if (this.list && this.list.bar) this.list.bar.visible = !1;
+				this.leaders = [];
+				return;
+			}
+
+			var normalized = {
+				player_position: (payload && typeof payload.player_position === "number") ? payload.player_position : 0,
+				player_list: normalizedList
+			};
+
+			return fn.call(this, !0, normalized);
 		};
 	};
 
-	if (Prodigy.Container.ArenaLeaderboard && Prodigy.Container.ArenaLeaderboard.prototype) {
-		var lbProto = Prodigy.Container.ArenaLeaderboard.prototype;
-		if (typeof lbProto.loadWizardsComplete === "function" && !lbProto.__arenaGuard) {
-			lbProto.loadWizardsComplete = guardListArg(lbProto.loadWizardsComplete);
-			lbProto.__arenaGuard = true;
-		}
-	}
-
-	if (Prodigy.Container.Arena && Prodigy.Container.Arena.prototype) {
-		var arenaProto = Prodigy.Container.Arena.prototype;
-		if (typeof arenaProto.loadWizardsComplete === "function" && !arenaProto.__arenaGuard) {
-			arenaProto.loadWizardsComplete = guardListArg(arenaProto.loadWizardsComplete);
-			arenaProto.__arenaGuard = true;
+	var targets = [Prodigy.Container.ArenaLeaderboard, Prodigy.Container.Arena];
+	for (var i = 0; i < targets.length; i++) {
+		var ctor = targets[i];
+		if (!ctor || !ctor.prototype) continue;
+		var proto = ctor.prototype;
+		if (typeof proto.loadWizardsComplete === "function" && !proto.__arenaGuard) {
+			proto.loadWizardsComplete = wrapLeaderboardComplete(proto.loadWizardsComplete);
+			proto.__arenaGuard = !0;
 		}
 	}
 })();
@@ -717,47 +789,18 @@ FirebaseCore.getFreshToken = function (cb) {
 	});
 };
 
-// Fix: arena matchmaking used playerA.id as the opponent id unconditionally, so
-// the player who happened to be "playerA" fought themselves. Use the other
-// player's id as the opponent.
-FirebaseCore.patchArenaMatchmaking = function () {
-	if (typeof Prodigy === "undefined" || !Prodigy.Container || !Prodigy.Container.Arena) return !1;
-	var proto = Prodigy.Container.Arena.prototype;
-	if (proto.__matchmakingPatched) return !0;
-	proto.messageRecieved = function (e) {
-		console.log("Arena match payload:", e);
-		if (!e || !e.playerA || !e.playerB) {
-			console.log("Invalid arena match payload:", e);
-			return;
-		}
-		if (Util.isDefined(this.timer)) window.clearInterval(this.timer);
-		this.message.setText("Match found! Connecting now...");
-		this.game.prodigy.network.sendAnalytics("PVP", "found-match", "Events");
-		var t = function (g) { g.state.start("Arena"); };
-		var i = new Player();
-		var me = this.game.prodigy.player.userID;
-		var opp = e.playerA.id !== me ? e.playerA : e.playerB;
-		if (opp.data) i.init(opp.data);
-		this.game.prodigy.pvp.start(opp.id, this.game.prodigy.player, i, t.bind(this, this.game), !0, "Arena");
-	};
-	proto.__matchmakingPatched = !0;
-	return !0;
-};
-FirebaseCore.patchArenaMatchmaking();
-
 // Point the game's ApiClient credentials at the relay and keep them fresh.
-FirebaseCore.refreshNetworkCredentials = function (game, done) {
+FirebaseCore.refreshNetworkCredentials = function (game) {
 	var net = game && game.prodigy && game.prodigy.network;
-	if (!net || !net.api || !FirebaseCore.user) return done && done(new Error("not-ready"));
+	if (!net || !net.api || !FirebaseCore.user) return;
 	net.api.userID = FirebaseCore.user.uid;
-	if (game.prodigy.player) game.prodigy.player.userID = FirebaseCore.user.uid;
-	var apply = function (n, cb) {
+	if (game && game.prodigy && game.prodigy.player) game.prodigy.player.userID = FirebaseCore.user.uid;
+	var apply = function (n) {
 		FirebaseCore.getFreshToken(function (err, token) {
 			if (token) n.api.uniqueKey = token;
-			if (cb) cb(err, token);
 		});
-};
-	apply(net, done);
+	};
+	apply(net);
 	if (!FirebaseCore._tokenTimer) {
 		FirebaseCore._tokenTimer = setInterval(function () {
 			var g = FirebaseCore.getGame();
