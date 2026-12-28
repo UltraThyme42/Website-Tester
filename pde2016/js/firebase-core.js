@@ -717,18 +717,47 @@ FirebaseCore.getFreshToken = function (cb) {
 	});
 };
 
+// Fix: arena matchmaking used playerA.id as the opponent id unconditionally, so
+// the player who happened to be "playerA" fought themselves. Use the other
+// player's id as the opponent.
+FirebaseCore.patchArenaMatchmaking = function () {
+	if (typeof Prodigy === "undefined" || !Prodigy.Container || !Prodigy.Container.Arena) return !1;
+	var proto = Prodigy.Container.Arena.prototype;
+	if (proto.__matchmakingPatched) return !0;
+	proto.messageRecieved = function (e) {
+		console.log("Arena match payload:", e);
+		if (!e || !e.playerA || !e.playerB) {
+			console.log("Invalid arena match payload:", e);
+			return;
+		}
+		if (Util.isDefined(this.timer)) window.clearInterval(this.timer);
+		this.message.setText("Match found! Connecting now...");
+		this.game.prodigy.network.sendAnalytics("PVP", "found-match", "Events");
+		var t = function (g) { g.state.start("Arena"); };
+		var i = new Player();
+		var me = this.game.prodigy.player.userID;
+		var opp = e.playerA.id !== me ? e.playerA : e.playerB;
+		if (opp.data) i.init(opp.data);
+		this.game.prodigy.pvp.start(opp.id, this.game.prodigy.player, i, t.bind(this, this.game), !0, "Arena");
+	};
+	proto.__matchmakingPatched = !0;
+	return !0;
+};
+FirebaseCore.patchArenaMatchmaking();
+
 // Point the game's ApiClient credentials at the relay and keep them fresh.
-FirebaseCore.refreshNetworkCredentials = function (game) {
+FirebaseCore.refreshNetworkCredentials = function (game, done) {
 	var net = game && game.prodigy && game.prodigy.network;
-	if (!net || !net.api || !FirebaseCore.user) return;
+	if (!net || !net.api || !FirebaseCore.user) return done && done(new Error("not-ready"));
 	net.api.userID = FirebaseCore.user.uid;
-	if (game && game.prodigy && game.prodigy.player) game.prodigy.player.userID = FirebaseCore.user.uid;
-	var apply = function (n) {
+	if (game.prodigy.player) game.prodigy.player.userID = FirebaseCore.user.uid;
+	var apply = function (n, cb) {
 		FirebaseCore.getFreshToken(function (err, token) {
 			if (token) n.api.uniqueKey = token;
+			if (cb) cb(err, token);
 		});
-	};
-	apply(net);
+};
+	apply(net, done);
 	if (!FirebaseCore._tokenTimer) {
 		FirebaseCore._tokenTimer = setInterval(function () {
 			var g = FirebaseCore.getGame();
