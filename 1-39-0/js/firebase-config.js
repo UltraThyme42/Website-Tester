@@ -9,9 +9,9 @@
 // For local development, swap in the local URL instead.
 // Smart relay resolution: try classidigy.xdijd.fyi first; if it's not working, fall back to the Render relay.
 (function () {
-	var primary = "https://classidigy.xdijd.fyi/";
-	var fallback = "https://pde2016.onrender.com/";
-	var local = "http://127.0.0.1:3100/";
+	var primary = "https://oldprodigyforrender.onrender.com/";
+	var fallback = "https://oldprodigyforrender.onrender.com/";
+	var local = "https://oldprodigyforrender.onrender.com/";
 
 	if (window.location.search.indexOf("relay=") >= 0) {
 		var match = window.location.search.match(/[?&]relay=([^&]+)/);
@@ -44,10 +44,10 @@
 })();
 
 window.FIREBASE_CONFIG = {
-	apiKey: "AIzaSyAck1pPZiPSkXGB_9AnfM4p4-5VZFtlkPE",
-	authDomain: "tytochan-9a2dd.firebaseapp.com",
-	projectId: "tytochan-9a2dd",
-	storageBucket: "tytochan-9a2dd.firebasestorage.app",
-	messagingSenderId: "232902880536",
-	appId: "1:232902880536:web:d7b3df3a49a5982974026d"
+	apiKey: "AIzaSyC86Y9VnGn9UE_OdsUpMZIfCTy2Ep_F8wk",
+	authDomain: "lithe-joy-419511.firebaseapp.com",
+	projectId: "lithe-joy-419511",
+	storageBucket: "lithe-joy-419511.firebasestorage.app",
+	messagingSenderId: "645441487224",
+	appId: "1:645441487224:web:e293fadef725a07a9b488d"
 };
