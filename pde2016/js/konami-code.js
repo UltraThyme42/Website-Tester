@@ -21,7 +21,7 @@
         id: 'track2',
         label: 'Track 2',
         title: 'Konami Egg (Alt Mix)',
-        src: 'assets/audio/music/konamiegg (1).mp3' // Replace with your second song path
+        src: 'assets/audio/music/konamiegg2.mp3' // Replace with your second song path
       }
     ];
 
